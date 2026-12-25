@@ -1,0 +1,32 @@
+name: paquete-diario
+# Prepara el paquete que descarga cada día la web (rama «paquete», un único commit con los datos del último día).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "45 12 * * *"   # todos los días 12:45 UTC, después de las demás tareas
+permissions:
+  contents: write
+concurrency:
+  group: paquete
+  cancel-in-progress: false
+jobs:
+  paquete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Recuperar caché de documentos (rama cache-docs)
+        run: git clone -q --depth 1 --branch cache-docs "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/cache-docs
+      - name: Fechas de examen (si aún no se han generado)
+        run: '[ -f data/fechas/examenes.csv ] || python3 -I scripts/fechas/examenes.py /tmp/cache-docs data 15 6'
+      - name: Construir el paquete
+        env: { EXIGE_PRIVACIDAD: "1" }
+        run: bash scripts/paquete/construir.sh /tmp/cache-docs /tmp/paquete
+      - name: Publicar en la rama paquete
+        run: |
+          cd /tmp/paquete && git init -q -b paquete
+          git config user.name "paquete-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A && git commit -qm "Paquete $(date -u +%F)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" paquete
