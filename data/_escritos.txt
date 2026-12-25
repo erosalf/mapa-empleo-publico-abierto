@@ -1,0 +1,5 @@
+data/publicaciones/bog-2021.csv
+data/publicaciones/bog-2022.csv
+data/publicaciones/bog-2023.csv
+data/publicaciones/bog-2024.csv
+data/publicaciones/bog-2026.csv
