@@ -1,0 +1,2 @@
+{"name":"buscaopo.es","short_name":"buscaopo","description":"Todas las oposiciones y el empleo público de España en un solo buscador","lang":"es","start_url":"./","display":"standalone","background_color":"#FFFFFF","theme_color":"#0F766E",
+"icons":[{"src":"marca/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"marca/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"marca/icon-512-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"},{"src":"marca/favicon.svg","sizes":"any","type":"image/svg+xml"}]}

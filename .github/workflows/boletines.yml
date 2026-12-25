@@ -1,0 +1,57 @@
+name: boletines-autonomicos-y-provinciales
+# En un repositorio público los minutos son gratis; aun así, rondas cortas para no cargar las webs oficiales.
+# Una sola tarea recoge las fuentes una tras otra. Las cargas largas (minutos altos) se lanzan a mano.
+on:
+  workflow_dispatch:
+    inputs:
+      minutos:
+        description: "Minutos de descarga por fuente"
+        default: "2"
+      total:
+        description: "Minutos en total (máximo 50)"
+        default: "20"
+      fuentes:
+        description: "Fuentes separadas por comas (vacío = las diarias)"
+        default: ""
+  schedule:
+    - cron: "20 9 * * 1-5"   # lunes a viernes 09:20 UTC: fuentes rápidas
+    - cron: "20 9 * * 0"     # domingo 09:20 UTC: CIDO (se recorre entero) y webs propias
+permissions:
+  contents: write
+concurrency:
+  group: boletines
+  cancel-in-progress: false
+jobs:
+  boletines:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      DIARIAS: bocyl,boja,bocm,doe,docm,bocan,dog,dogv,boib,bon,bor,bome,bop_cordoba,bop_badajoz,bop_granada,bop_coruna,boa,bog
+      REPO: "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+      FUENTES: ${{ github.event.inputs.fuentes }}
+      MINUTOS: ${{ github.event.inputs.minutos || '1.5' }}
+      TOTAL: ${{ github.event.inputs.total || '18' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Descargar y emparejar
+        run: |
+          if [ "${{ github.event.schedule }}" = "20 9 * * 0" ]; then FUENTES=cido,webs; MINUTOS=25; TOTAL=45; fi
+          bash scripts/boletines/ronda.sh "$REPO" "$MINUTOS" "$TOTAL" "${FUENTES:-$DIARIAS}"
+      - name: Publicar datos
+        if: always()
+        run: |
+          mkdir -p /tmp/salida && cp -r salida/. /tmp/salida/ && ls -R /tmp/salida | head -50
+          cat /tmp/salida/_log_*.txt > /tmp/_boletines.log 2>/dev/null || true
+          git config user.name "boletines-bot"; git config user.email "actions@users.noreply.github.com"
+          for intento in 1 2 3; do
+            git fetch -q origin "${{ github.ref_name }}" && git checkout -q -f -B publicar FETCH_HEAD
+            mkdir -p data/publicaciones; cp /tmp/salida/publicaciones/*.csv data/publicaciones/ 2>/dev/null || true
+            cp /tmp/_boletines.log data/_boletines.log; cp /tmp/salida/webs_empleo.csv data/ 2>/dev/null || true
+            git add data
+            git diff --cached --quiet && break
+            git commit -qm "Boletines autonómicos y provinciales: actualización $(date -u +%F)"
+            git push -q origin "HEAD:${{ github.ref_name }}" && break
+            sleep 10
+          done

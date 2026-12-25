@@ -1,0 +1,43 @@
+name: inventario
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * 1"   # lunes 04:17 UTC
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install openpyxl==3.1.5
+      - name: Descargar fuentes
+        run: bash scripts/fetch_sources.sh raw
+      - name: Diagnóstico de formato
+        run: python3 -I scripts/inspect_raw.py raw > data/_diagnostico.txt 2>&1 || true
+      - name: Descargar INVENTE (API IGAE)
+        run: python3 -I scripts/fetch_invente.py raw || echo "FALLO invente" >> raw/_errores.txt
+      - name: Construir inventario
+        run: python3 -I scripts/build_inventory.py raw data 2> data/_build.log; cat data/_build.log
+      - name: Guardar resultados
+        run: |
+          cp raw/_sha256.txt raw/_fecha_descarga.txt data/ 2>/dev/null || true
+          rm -f data/_errores.txt; cp raw/_errores.txt data/ 2>/dev/null || true
+          git config user.name "inventario-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Inventario: actualización $(date -u +%F)"
+          git push
+      - name: Guardar ficheros originales en la rama fuentes
+        run: |
+          cd raw
+          git init -q -b fuentes
+          git config user.name "inventario-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A && git commit -qm "Fuentes descargadas $(date -u +%F)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" fuentes
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: raw, path: raw, retention-days: 3 }

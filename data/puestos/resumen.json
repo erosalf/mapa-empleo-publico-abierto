@@ -1,0 +1,115 @@
+{
+ "publicaciones": 403156,
+ "publicaciones_con_puesto": 327412,
+ "convocatorias_empleo": 274301,
+ "convocatorias_con_puesto": 247802,
+ "cobertura_convocatorias": 0.9034,
+ "puestos_catalogo": 218,
+ "por_boletin": {
+  "boa": {
+   "convocatorias": 112,
+   "con_puesto": 101,
+   "cobertura": 0.902
+  },
+  "boc-canarias": {
+   "convocatorias": 1599,
+   "con_puesto": 1404,
+   "cobertura": 0.878
+  },
+  "bocm": {
+   "convocatorias": 10902,
+   "con_puesto": 2118,
+   "cobertura": 0.194
+  },
+  "bocyl": {
+   "convocatorias": 4504,
+   "con_puesto": 4045,
+   "cobertura": 0.898
+  },
+  "boe": {
+   "convocatorias": 43251,
+   "con_puesto": 40435,
+   "cobertura": 0.935
+  },
+  "bog": {
+   "convocatorias": 278,
+   "con_puesto": 249,
+   "cobertura": 0.896
+  },
+  "boib": {
+   "convocatorias": 5492,
+   "con_puesto": 4723,
+   "cobertura": 0.86
+  },
+  "boja": {
+   "convocatorias": 7671,
+   "con_puesto": 6659,
+   "cobertura": 0.868
+  },
+  "bome": {
+   "convocatorias": 198,
+   "con_puesto": 155,
+   "cobertura": 0.783
+  },
+  "bon": {
+   "convocatorias": 1297,
+   "con_puesto": 887,
+   "cobertura": 0.684
+  },
+  "bop-06": {
+   "convocatorias": 2262,
+   "con_puesto": 2094,
+   "cobertura": 0.926
+  },
+  "bop-14": {
+   "convocatorias": 2057,
+   "con_puesto": 1741,
+   "cobertura": 0.846
+  },
+  "bop-15": {
+   "convocatorias": 550,
+   "con_puesto": 404,
+   "cobertura": 0.735
+  },
+  "bop-18": {
+   "convocatorias": 897,
+   "con_puesto": 813,
+   "cobertura": 0.906
+  },
+  "bor": {
+   "convocatorias": 969,
+   "con_puesto": 850,
+   "cobertura": 0.877
+  },
+  "cido": {
+   "convocatorias": 178886,
+   "con_puesto": 169437,
+   "cobertura": 0.947
+  },
+  "docm": {
+   "convocatorias": 706,
+   "con_puesto": 582,
+   "cobertura": 0.824
+  },
+  "doe": {
+   "convocatorias": 1593,
+   "con_puesto": 1355,
+   "cobertura": 0.851
+  },
+  "dog": {
+   "convocatorias": 3302,
+   "con_puesto": 2640,
+   "cobertura": 0.8
+  },
+  "dogv": {
+   "convocatorias": 7607,
+   "con_puesto": 7049,
+   "cobertura": 0.927
+  },
+  "web": {
+   "convocatorias": 168,
+   "con_puesto": 61,
+   "cobertura": 0.363
+  }
+ }
+}

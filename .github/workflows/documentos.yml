@@ -1,0 +1,75 @@
+name: documentos-de-convocatorias
+on:
+  workflow_dispatch:
+    inputs:
+      minutos_boe:
+        description: "Minutos para leer textos del BOE (la carga inicial se reparte entre ejecuciones)"
+        default: "20"
+      minutos_webs:
+        description: "Minutos para leer las webs de los procesos"
+        default: "10"
+      minutos_anuncios:
+        description: "Minutos para leer anuncios de otros boletines"
+        default: "10"
+  schedule:
+    - cron: "10 11 * * 1,3,5"   # lunes, miércoles y viernes 11:10 UTC, después de fichas-y-publicaciones
+permissions:
+  contents: write
+concurrency:
+  group: documentos
+  cancel-in-progress: false
+jobs:
+  documentos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Recuperar caché (rama cache-docs)
+        run: |
+          git clone -q --depth 1 --branch cache-docs "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" cache-git \
+            && mv cache-git cache-docs && rm -rf cache-docs/.git || { mkdir -p cache-docs; echo "sin caché previa"; }
+      - name: BOE, documentos de cada convocatoria (incremental)
+        run: python3 -I scripts/documentos/boe.py cache-docs data "${{ github.event.inputs.minutos_boe || '8' }}" 6
+      - name: Anuncios del año en otros boletines (bases, temario y solicitud)
+        continue-on-error: true
+        run: |
+          pip install -q pypdf openpyxl
+          python3 -I scripts/documentos/anuncios.py cache-docs data "$(date -u +%Y)" "${{ github.event.inputs.minutos_anuncios || '6' }}" 8
+      - name: Webs de los procesos y ejercicios anteriores
+        continue-on-error: true
+        run: python3 -I scripts/documentos/webs.py cache-docs data "${{ github.event.inputs.minutos_webs || '4' }}" 8
+      - name: Construir documentos por convocatoria
+        run: python3 -I scripts/documentos/construir.py cache-docs data 2> data/_documentos.log; cat data/_documentos.log
+      - name: Temarios, temas de cada oposición y afinidad entre ellas
+        continue-on-error: true
+        run: |
+          python3 -I scripts/temarios/boe.py cache-docs/temarios data 4 6
+          python3 -I scripts/temarios/analizar.py cache-docs/temarios data cache-docs/anuncios 2>> data/_documentos.log
+          python3 -I scripts/documentos/listado.py data "$(date -u +%Y)" 2>> data/_documentos.log
+      - name: Fechas de examen anunciadas en el BOE
+        continue-on-error: true
+        run: python3 -I scripts/fechas/examenes.py cache-docs data 4 6 2>> data/_documentos.log; tail -5 data/_documentos.log
+      - name: Guardar caché
+        if: always()
+        run: |
+          cd cache-docs && rm -rf .git && git init -q -b cache-docs
+          git config user.name "documentos-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A && git commit -qm "Caché documentos $(date -u +%F)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" cache-docs
+      - name: Publicar datos
+        run: |
+          mkdir -p /tmp/salida && cp -r data/documentos data/_documentos.log /tmp/salida/ && { cp -r data/temarios /tmp/salida/ || true; } && { cp -r data/fechas /tmp/salida/ || true; }
+          git config user.name "documentos-bot"; git config user.email "actions@users.noreply.github.com"
+          for intento in 1 2 3; do
+            git fetch -q origin "${{ github.ref_name }}" && git checkout -q -f -B publicar FETCH_HEAD
+            rm -rf data/documentos && cp -r /tmp/salida/documentos /tmp/salida/_documentos.log data/
+            [ -d /tmp/salida/temarios ] && rm -rf data/temarios && cp -r /tmp/salida/temarios data/
+            [ -d /tmp/salida/fechas ] && rm -rf data/fechas && cp -r /tmp/salida/fechas data/
+            git add -A data/documentos data/_documentos.log data/temarios data/fechas 2>/dev/null || git add -A data/documentos data/_documentos.log data/temarios 2>/dev/null || git add -A data/documentos data/_documentos.log
+            git diff --cached --quiet && break
+            git commit -qm "Documentos y temarios de convocatorias: actualización $(date -u +%F)"
+            git push -q origin "HEAD:${{ github.ref_name }}" && break
+            sleep 10
+          done

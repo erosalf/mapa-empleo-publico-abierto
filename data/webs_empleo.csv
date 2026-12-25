@@ -1,0 +1,882 @@
+uid,nombre,tipo,web,pagina_empleo,deteccion,revisado,n_enlaces
+es-dir3-A01006828,Consejo Audiovisual de Andalucía,otro_ente_publico,https://consejoaudiovisualdeandalucia.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-A01010292,Agencia de Vivienda y Rehabilitación de Andalucía,agencia,https://www.juntadeandalucia.es/organismos/fomentoinfraestructurasyordenaciondelterritorio/consejeria/adscritos/avra.html,https://www.juntadeandalucia.es/organismos/avra/estructura/transparencia/empleo-publico/ofertas-empleo.html,conocida,2026-12-17,10
+es-dir3-A01010294,Agencia de Medio Ambiente y Agua de Andalucía,agencia,http://www.agenciamedioambienteyagua.es/,http://www.agenciamedioambienteyagua.es/organismos/amaya/estructura/transparencia/empleo-publico/ofertas-empleo.html,conocida,2026-12-17,6
+es-dir3-A01014082,Agencia Andaluza de Instituciones Culturales,agencia,http://www.juntadeandalucia.es/cultura/aaiicc/,http://www.juntadeandalucia.es/organismos/aaic/estructura/transparencia/empleo-publico/ofertas-empleo.html,conocida,2026-12-17,9
+es-dir3-A01014085,Instituto Andaluz del Patrimonio Histórico,organismo_publico,http://www.iaph.es/,http://www.iaph.es/organismos/iaph/estructura/transparencia/empleo-publico/ofertas-empleo.html,enlace en portada,2026-12-17,0
+es-dir3-A01014191,Instituto Andaluz de la Mujer,organismo_publico,http://www.juntadeandalucia.es/institutodelamujer/,,web no responde (0),2026-12-17,0
+es-dir3-A01023755,Consorcio de Transporte Metropolitano del Área de Málaga,consorcio,http://www.ctmam.es,https://ctmam.es/oferta-de-empleo-publico/,conocida,2026-12-17,36
+es-dir3-A01023772,Consorcio de Transporte Metropolitano de la Costa de Huelva,consorcio,https://www.cthu.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-A01023773,Consorcio de Transporte Metropolitano del Área de Almería,consorcio,https://www.ctal.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-A01023775,Consorcio de Transporte Metropolitano del Área de Córdoba,consorcio,https://www.ctco.es/,https://www.ctco.es/?op=ofertasempleo,enlace en portada,2026-12-17,0
+es-dir3-A01023776,Consorcio de Transporte Metropolitano del Área de Granada,consorcio,https://ctagr.es/,https://ctagr.es/consorcio-de-transporte/oferta-publica-de-empleo,conocida,2026-12-17,15
+es-dir3-A01023777,Consorcio de Transporte Metropolitano del Área de Jaén,consorcio,http://www.ctja.es/index.php,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-A01023778,Consorcio de Transporte Metropolitano del Campo de Gibraltar,consorcio,http://www.ctmcg.es,http://www.ctmcg.es/?op=din&id=25,conocida,2026-12-17,1
+es-dir3-A01034449,Agencia Tributaria de Andalucía,agencia,https://www.juntadeandalucia.es/organismos/atrian,https://www.juntadeandalucia.es/organismos/atrian/servicios/ofertas-empleo-publico.html,conocida,2026-12-17,4
+es-dir3-A02003507,Corporación Aragonesa de Radio y Televisión,entidad_derecho_publico,https://www.cartv.es/,https://www.cartv.es/cartv/ofertas-empleo,conocida,2026-12-17,0
+es-dir3-A02003515,Instituto Aragonés de Ciencias de la Salud,entidad_derecho_publico,http://iacs.es/,http://iacs.es/instituto-aragones-ciencias-la-salud/trabaja-con-nosotros/,conocida,2026-12-17,8
+es-dir3-A02003516,Banco de Sangre y Tejidos de Aragón,entidad_derecho_publico,http://www.bancosangrearagon.org/,,web no responde (403),2026-12-17,0
+es-dir3-A02022708,Comunidad de Trabajo de los Pirineos,consorcio,https://ctp.org/,https://ctp.org/es/transparencia/informacion-institucional-corporativa-y-politica/#empleo,enlace en portada,2026-12-17,23
+es-dir3-A02024835,Fundación Goya en Aragón,fundacion,https://www.fundaciongoyaenaragon.es,https://www.fundaciongoyaenaragon.es/ofertas-empleo,conocida,2026-12-17,0
+es-dir3-A02047992,Centro Europeo de Empresas e Innovación de Aragón,sociedad_mercantil,http://www.ceeiaragon.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-A03005861,Servicio de Salud del Principado de Asturias,servicio_de_salud,http://www.asturias.es/portal/site/astursalud/menuitem.461040ff6bd06c3bee65750268414ea0/?vgnextoid=b1ee15b3fb010110VgnVCM1000008614e40aRCRD,,web no responde (404),2026-12-17,0
+es-dir3-A03028333,Real Instituto de Estudios Asturianos,organismo_publico,http://ridea.org/,,web no responde (0),2026-12-17,0
+es-dir3-A03033929,Consorcio de Transportes de Asturias,consorcio,https://www.ctaconecta.com/,https://www.ctaconecta.com/es/oep2024/,conocida,2026-12-17,14
+es-dir3-A04035970,Ente Público de Radiotelevisión de las Islas Baleares,organismo_publico,https://ib3.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-A05003608,Servicio Canario de la Salud,servicio_de_salud,http://www3.gobiernodecanarias.org/sanidad/scs/,http://www3.gobiernodecanarias.org/sanidad/scs/organica.jsp?idCarpeta=b8cf85ba-fc1a-11dd-a72f-93771b0e33f6,conocida,2026-12-17,6
+es-dir3-A05003618,Instituto Canario de Investigaciones Agrarias,organismo_autonomo,http://www.icia.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-A06004074,Instituto Cántabro de Estadística,sociedad_mercantil,https://www.icane.es/,https://www.icane.es/formacion-empleo,conocida,2026-12-17,3
+es-dir3-A06009278,Hospital Comarcal de Laredo,organismo_autonomo,http://www.hospitaldelaredo.es,http://www.hospitaldelaredo.es/nuestro-hospital/recursos-humanos-i,conocida,2026-12-17,1
+es-dir3-A06022006,Fundación Marqués de Valdecilla,fundacion,http://www.fmdv.org/inicio,https://empleo.fmdv.org/oposiciones/,conocida,2026-12-17,37
+es-dir3-A07008874,Servicio Público de Empleo de Castilla y León,servicio_publico_empleo,http://www.empleo.jcyl.es/,https://empleo.jcyl.es/web/es/empleo-castilla-leon.html,conocida,2026-12-17,9
+es-dir3-A07011783,Agencia para la Calidad del Sistema Universitario de Castilla y León,agencia,https://www.acsucyl.es/,https://empleo.jcyl.es/,enlace en portada,2026-12-17,7
+es-dir3-A09006203,Ports de la Generalitat de Catalunya,organismo_publico,http://ports.gencat.cat/,https://ports.gencat.cat/ofertes-treball/,conocida,2026-12-17,2
+es-dir3-A09006560,Consorci Hospitalari de Vic,consorcio,http://www.chv.cat/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-A09006562,Consorci Sanitari de Barcelona,consorcio,http://www.csb.cat/,https://www.csb.cat/gestio-administrativa/recursos-humans-del-csb/,conocida,2026-12-17,2
+es-dir3-A09006566,Consorci Sanitari del Maresme,consorcio,http://www.csdm.es/,,web no responde (0),2026-12-17,0
+es-dir3-A09006567,Consorci Sanitari Integral,consorcio,https://www.csi.cat/,https://www.csi.cat/treballeu-al-csi/,enlace en portada,2026-12-17,1
+es-dir3-A09019059,Instituto de Bioingeniería de Cataluña,fundacion,http://www.ibecbarcelona.eu,https://ibecbarcelona.eu/careers-at-ibec/,conocida,2026-12-17,0
+es-dir3-A13013764,Hospital Universitario de Fuenlabrada,organismo_publico,http://www.madrid.org/cs/Satellite?language=es&pagename=HospitalFuenlabrada/Page/HFLA_home,,web no responde (404),2026-12-17,0
+es-dir3-A13037474,Canal de Isabel II,entidad_derecho_publico,https://www.cyii.es/,https://www.cyii.es/empleo,conocida,2026-12-17,2
+es-dir3-A13043482,Fundación para la Investigación Biomédica del Hospital Universitario la Paz,fundacion,https://idipaz.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-A15023907,Grupo 9 de Universidades,fundacion,https://www.uni-g9.net,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-A16003586,Consorcio de Transportes de Bizkaia,consorcio,https://www.ctb.eus/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-A16005973,Fundación Vasca de Innovación e Investigación Sanitarias,fundacion,http://www.bioef.org/,,web no responde (403),2026-12-17,0
+es-dir3-A16005975,Osakidetza-Servicio Vasco de Salud,servicio_de_salud,https://www.osakidetza.euskadi.eus/ataria/,https://www.osakidetza.euskadi.eus/enplegu-publikorako-eskaintza/webosk00-procon/eu/,conocida,2026-12-17,0
+es-dir3-A16011779,Autoridad Vasca de Protección de Datos,organismo_publico,https://www.avpd.eus/,https://www.avpd.eus/webavpd01-emppub/eu/,enlace en portada,2026-12-17,0
+es-dir3-A17016016,Agencia de Desarrollo Económico de La Rioja,agencia,http://www.ader.es/index.php?id=316,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-A17016057,Servicio Riojano de Salud,servicio_de_salud,https://www.riojasalud.es/,https://www.riojasalud.es/profesionales/rrhh,conocida,2026-12-17,6
+es-dir3-A17018826,Instituto de Estudios Riojanos,organismo_autonomo,http://www.larioja.org/ier,,web no responde (403),2026-12-17,0
+es-dir3-A17020034,"Consorcio para el Servicio de Extinción de Incendios, Salvamento y Protección Civil de La Rioja",consorcio,https://www.larioja.org/ceis/es,,web no responde (403),2026-12-17,10
+es-dir3-A18023791,Parque Marítimo del Mediterráneo,sociedad_mercantil,http://www.elparque.ceuta.si/,,web no responde (0),2026-12-17,0
+es-dir3-A18038452,Instituto de Estudios Ceutíes,sociedad_mercantil,https://www.ieceuties.org/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-A19009501,Fundación Melilla Ciudad Monumental,fundacion,https://melillamonumental.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-E00122806,Consejo Superior de Deportes,organismo_autonomo,http://csd.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-E00125801,Centro de Estudios y Experimentación de Obras Públicas,organismo_autonomo,http://www.cedex.es,,web no responde (503),2026-12-17,0
+es-dir3-E00125901,Centro Nacional de Informacion Geografica,organismo_autonomo,https://www.cnig.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-E00130502,Dirección General de Tráfico,organismo_publico,http://dgt.es/,http://dgt.es/menusecundario/seleccion-y-formacion/seleccion-de-personal-interino/,conocida,2026-12-17,4
+es-dir3-E04865601,Agencia Estatal de Seguridad Aerea,agencia,http://www.seguridadaerea.es/,,web no responde (0),2026-12-17,0
+es-dir3-E04905001,"Instituto de Vivienda, Infraestructura y Equipamiento de la Defensa",organismo_autonomo,http://www.invied.mde.es/,http://www.invied.mde.es/04-prestaciones/compensacion-economica/index.html,conocida,2026-12-17,2
+es-dir3-E04978901,Agencia Estatal de Seguridad Ferroviaria,agencia,https://www.seguridadferroviaria.es/,,web no responde (404),2026-12-17,0
+es-dir3-EA0000845,Sepes Entidad Pública Empresarial de Suelo,entidad_publica_empresarial,https://www.sepes.es,,web no responde (0),2026-12-17,0
+es-dir3-EA0001277,Puertos del Estado,entidad_derecho_publico,http://www.puertos.es/,http://www.puertos.es/institucional/recursos-humanos/ofertas-de-empleo,conocida,2026-12-17,0
+es-dir3-EA0001296,Autoridad Portuaria de Alicante,autoridad_portuaria,https://www.puertoalicante.com/es/,https://www.puertoalicante.com/autoridad-portuaria/ofertas-de-empleo/,conocida,2026-12-17,65
+es-dir3-EA0001297,Autoridad Portuaria de Almería,autoridad_portuaria,http://www.apalmeria.com/,https://apalmeria.com/autoridad-portuaria/empleo-publico-e-igualdad/,conocida,2026-12-17,21
+es-dir3-EA0001299,Autoridad Portuaria de la Bahía de Algeciras,autoridad_portuaria,http://www.apba.es,http://www.apba.es/anuncios/14,conocida,2026-12-17,1
+es-dir3-EA0001302,Autoridad Portuaria de Barcelona,autoridad_portuaria,https://www.portdebarcelona.cat/,https://www.portdebarcelona.cat/ca/coneix-el-port/autoritat-portuaria/treballa-amb-nosaltres,conocida,2026-12-17,1
+es-dir3-EA0001303,Autoridad Portuaria de Bilbao,autoridad_portuaria,https://sedebilbaoport.gob.es/,,web no responde (302),2026-12-17,0
+es-dir3-EA0001304,Autoridad Portuaria de Cartagena,autoridad_portuaria,https://www.apc.es/webapc/,https://www.apc.es/webapc/?uri=nm:oid:Z6_I8C61OK0N0UB20Q0Q4I0G806V1&st=,enlace en portada,2026-12-17,31
+es-dir3-EA0001306,Autoridad Portuaria de Ceuta,autoridad_portuaria,http://www.puertodeceuta.com/,http://www.puertodeceuta.com/autoridad-portuaria/convocatorias-de-empleo/,conocida,2026-12-17,1
+es-dir3-EA0001307,Autoridad Portuaria de Ferrol-San Cibrao,autoridad_portuaria,http://www.apfsc.com/,https://www.apfsc.com/autoridad-portuaria/empleo/,conocida,2026-12-17,0
+es-dir3-EA0001308,Autoridad Portuaria de Gijón,autoridad_portuaria,https://www.puertogijon.es/,https://www.puertogijon.es/informacion/convocatorias-de-empleo/,conocida,2026-12-17,0
+es-dir3-EA0001310,Autoridad Portuaria de A Coruña,autoridad_portuaria,http://www.puertocoruna.com/gl,https://www.puertocoruna.com/gl/ofertas-de-empleo,enlace en portada,2026-12-17,19
+es-dir3-EA0001313,Autoridad Portuaria de Marín y Ria de Pontevedra,autoridad_portuaria,http://www.apmarin.com/es_home.php,https://www.apmarin.com:443/es/paginas/empleo,conocida,2026-12-17,6
+es-dir3-EA0001314,Autoridad Portuaria de Melilla,autoridad_portuaria,https://www.puertodemelilla.es/,https://www.puertodemelilla.es/index.php/informacion/recursos-humanos-y-organizacion,conocida,2026-12-17,0
+es-dir3-EA0001318,Autoridad Portuaria de Santander,autoridad_portuaria,http://www.puertosantander.es/ing/home.aspx,,web no responde (404),2026-12-17,0
+es-dir3-EA0001320,Autoridad Portuaria de Tarragona,autoridad_portuaria,https://www.portdetarragona.cat/ca/autoritat-portuaria-tarragona,,web no responde (0),2026-12-17,0
+es-dir3-EA0001321,Autoridad Portuaria de Valencia,autoridad_portuaria,https://www.valenciaport.com/,https://www.valenciaport.com/autoridad-portuaria/empleo/,conocida,2026-12-17,14
+es-dir3-EA0001323,Autoridad Portuaria de Vilagarcia de Arousa,autoridad_portuaria,http://www.portovilagarcia.es,http://www.portovilagarcia.es/empleo-p%C3%BAblico,conocida,2026-12-17,50
+es-dir3-EA0002581,Enaire,entidad_publica_empresarial,http://www.enaire.es/,https://empleo.enaire.es/empleo/,conocida,2026-12-17,1
+es-dir3-EA0003338,Administrador de Infraestructuras Ferroviarias (ADIF),entidad_publica_empresarial,https://www.adif.es/,,web no responde (403),2026-12-17,0
+es-dir3-EA0008223,Adif-Alta Velocidad,entidad_publica_empresarial,https://www.adifaltavelocidad.es/,,web no responde (403),2026-12-17,0
+es-dir3-EA0008224,"Aena, S.M.E., S.A.",sociedad_mercantil,http://www.aena.es,https://empleo.aena.es/empleo/,conocida,2026-12-17,0
+es-dir3-EA0008342,"Ingenieria de Sistemas para la Defensa de España, S.A.",sociedad_mercantil,http://www.isdefe.es/,,web no responde (403),2026-12-17,0
+es-dir3-EA0008344,Fundación de los Ferrocarriles Españoles,fundacion,http://www.ffe.es/,http://www.ffe.es/fundacion/oferta-de-empleo.asp,conocida,2026-12-17,3
+es-dir3-EA0008368,Fundación Victimas del Terrorismo,fundacion,https://fundacionvt.org/,https://fundacionvt.org/contratos-personal/,conocida,2026-12-17,7
+es-dir3-EA0019768,Biblioteca Nacional de España,organismo_autonomo,https://bne.es,,web no responde (403),2026-12-17,0
+es-dir3-EA0019807,Instituto Nacional de las Artes Escénicas y de la Música,organismo_autonomo,https://www.culturaydeporte.gob.es/cultura/artesescenicas/portada.html,https://www.culturaydeporte.gob.es/cultura/artesescenicas/sc/empleo-publico.html,conocida,2026-12-17,15
+es-dir3-EA0019850,Instituto de la Cinematografía y de las Artes Audiovisuales,organismo_autonomo,http://www.mecd.gob.es/cultura-mecd/areas-cultura/cine/inicio.html,,web no responde (0),2026-12-17,0
+es-dir3-EA0020816,Centro Nacional de Inteligencia,organismo_publico,https://www.cni.es,https://www.cni.es/trabaja-con-nosotros,conocida,2026-12-17,0
+es-dir3-EA0021762,Museo Nacional del Prado,entidad_derecho_publico,https://www.museodelprado.es/,,web no responde (403),2026-12-17,0
+es-dir3-EA0022002,Agencia Estatal Comisión Española para la Lucha Antidopaje en el Deporte (CELAD),agencia,https://www.celad.gob.es/,https://www.celad.gob.es/plataforma-digital/empleo-publico/,conocida,2026-12-17,1
+es-dir3-EA0022023,Fundación Lázaro Galdiano,fundacion,http://www.flg.es,http://www.flg.es/empleos,conocida,2026-12-17,6
+es-dir3-EA0022362,Fondo Español de Garantia Agraria,organismo_autonomo,https://www.fega.es/es/PwfGcp/es/el_fega/index.jsp,,web no responde (404),2026-12-17,0
+es-dir3-EA0022992,Instituto de Estudios Fiscales,organismo_autonomo,http://www.ief.es,,web no responde (500),2026-12-17,0
+es-dir3-EA0023053,Comisionado para el Mercado de Tabacos,organismo_autonomo,https://www.hacienda.gob.es/es-ES/Areas%20Tematicas/CMTabacos/Paginas/hometabacos.aspx,https://www.hacienda.gob.es/es-es/empleo%20publico/paginas/default.aspx,enlace en portada,2026-12-17,7
+es-dir3-EA0023061,"Parque Móvil del Estado, O.A.",organismo_autonomo,https://www.hacienda.gob.es/es-ES/Areas%20Tematicas/ParqueMovil/Paginas/Parque%20Movil%20del%20Estado.aspx,https://www.hacienda.gob.es/es-es/empleo%20publico/paginas/default.aspx,enlace en portada,2026-12-17,7
+es-dir3-EA0023070,Fabrica Nacional de Moneda y Timbre-Real Casa de la Moneda,entidad_publica_empresarial,http://www.fnmt.es/,https://www.fnmt.es/ofertas-de-empleo,conocida,2026-12-17,4
+es-dir3-EA0023194,"Agencia Efe, S.A., S.M.E.",sociedad_mercantil,https://efe.com/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0023200,Autoridad Independiente de Responsabilidad Fiscal,autoridad_independiente,https://www.airef.es/es,https://www.airef.es/es/gestion-de-personal/,conocida,2026-12-17,5
+es-dir3-EA0023232,"Hipódromo de la Zarzuela, S.A., S.M.E.",sociedad_mercantil,https://www.hipodromodelazarzuela.es/,https://www.hipodromodelazarzuela.es/informacion-corporativa#job-offers,conocida,2026-12-17,33
+es-dir3-EA0023236,"Informa, D_b, S.A., S.M.E.",sociedad_mercantil,https://www.informa.es/,https://empleo.informa.es/,conocida,2026-12-17,1
+es-dir3-EA0023252,"Navantia, S.A., S.M.E.",sociedad_mercantil,https://www.navantia.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0023253,"Cofivacasa, S.A., S.M.E.",sociedad_mercantil,https://www.cofivacasa.com/,https://cofivacasa.com/empleo-publico/,conocida,2026-12-17,12
+es-dir3-EA0023284,"Sociedad Anónima de Electrónica Submarina, S.M.E.",sociedad_mercantil,http://www.electronica-submarina.com/,https://electronica-submarina.com/ofertas-de-empleo/,conocida,2026-12-17,1
+es-dir3-EA0023286,"Sociedad Estatal Loterías y Apuestas del Estado, S.M.E., S.A.",sociedad_mercantil,https://www.loteriasyapuestas.es/,,web no responde (403),2026-12-17,0
+es-dir3-EA0023306,Sociedad Estatal de Participaciones Industriales,entidad_derecho_publico,http://www.sepi.es/,http://www.sepi.es/es/empleo-publico,conocida,2026-12-17,4
+es-dir3-EA0023307,"Sociedad Estatal Correos y Telegrafos, S.A.",sociedad_mercantil,https://www.correos.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0023645,"Empresa de Transformación Agraria, S.A., S.M.E., M.P.",sociedad_mercantil,http://www.tragsa.es,http://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Paginas/ofertas-especificas.aspx?ori=/es,enlace en portada,2026-12-17,94
+es-dir3-EA0023785,"Enusa Industrias Avanzadas, S.A., S.M.E.",sociedad_mercantil,http://www.enusa.es/,https://www.enusa.es/trabaja-con-nosotros/,conocida,2026-12-17,0
+es-dir3-EA0024012,Consorcio de la Zona Franca de Barcelona,consorcio,https://zfbarcelona.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0024109,Consorcio de la Zona Franca de Santander,consorcio,http://www.zonafrancasantander.es,http://www.zonafrancasantander.es/economica-presupuestario/#personal,conocida,2026-12-17,6
+es-dir3-EA0024162,Consorcio de la Zona Franca de Vigo,consorcio,https://www.zfv.es/portal/index.html,,web no responde (0),2026-12-17,0
+es-dir3-EA0028512,Agencia Estatal de Administración Tributaria,agencia,https://agenciatributaria.gob.es,,web no responde (0),2026-12-17,0
+es-dir3-EA0038492,Casa Asia,organismo_publico,https://www.casaasia.cat,,web no responde (403),2026-12-17,0
+es-dir3-EA0038886,Instituto de Turismo de España,organismo_autonomo,http://www.tourspain.es,http://www.tourspain.es/es/trabaja-con-nosotros/,conocida,2026-12-17,3
+es-dir3-EA0038894,"Paradores de Turismo de España, S.M.E., S.A. (PARADORES)",sociedad_mercantil,https://www.paradores.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0038898,Centro Español de Metrología,organismo_autonomo,http://www.cem.es/,http://www.cem.es/novedades-procesos-selectivos,enlace en portada,2026-12-17,0
+es-dir3-EA0038967,"Compañia Española de Financiacion del Desarrollo Cofides, S.A.",sociedad_mercantil,https://www.cofides.es/,https://www.cofides.es/empleo,conocida,2026-12-17,2
+es-dir3-EA0040767,Centro de Estudios Políticos y Constitucionales,organismo_autonomo,https://www.cepc.gob.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0040772,Centro de Investigaciones Sociológicas,organismo_autonomo,http://www.cis.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0040819,Agencia Estatal Boletín Oficial del Estado,agencia,https://boe.es,https://boe.es/transparencia/empleo/,conocida,2026-12-17,11
+es-dir3-EA0041157,Centro Nacional de Investigación sobre la Evolución Humana,consorcio,http://www.cenieh.es/,http://www.cenieh.es/sobre-el-cenieh/empleo,enlace en portada,2026-12-17,1
+es-dir3-EA0041187,Agencia Estatal de Investigacion,agencia,https://www.aei.gob.es/,https://www.aei.gob.es/sobre-aei/ofertas-empleo,conocida,2026-12-17,52
+es-dir3-EA0041203,Instituto Español de Oceanografia,organismo_autonomo,http://www.ieo.es,https://ieo.csic.es/transferencia/talento-formacion-y-empleo/,enlace en portada,2026-12-17,1
+es-dir3-EA0041268,Agencia Estatal Consejo Superior de Investigaciones Científicas,agencia,http://www.csic.es/,http://www.csic.es/es/formacion-y-empleo,enlace en portada,2026-12-17,1
+es-dir3-EA0041447,Fondo de Garantia Salarial,organismo_autonomo,https://www.mites.gob.es/fogasa/default.html,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0041501,Instituto Nacional de Seguridad y Salud en el Trabajo,organismo_autonomo,https://www.insst.es/,https://www.insst.es/el-instituto/trabaja-con-nosotros,conocida,2026-12-17,21
+es-dir3-EA0041513,Servicio Publico de Empleo Estatal,servicio_publico_empleo,https://www.sepe.es/,https://www.sepe.es/HomeSepe/prestaciones-desempleo/subsidio-desempleo.html,conocida,2026-12-17,0
+es-dir3-EA0041831,Fundación Estatal para la Formación en el Empleo,fundacion,http://www.fundaciontripartita.org/,http://www.fundaciontripartita.org/transparencia/trabaja-con-nosotros,conocida,2026-12-17,3
+es-dir3-EA0042022,Museo Nacional de Arte Romano,organismo_publico,http://museoarteromano.mcu.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0042027,Museo Nacional y Centro de Investigación de Altamira,organismo_publico,https://www.cultura.gob.es/mnaltamira/home.html,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0042032,Museo Nacional de Arqueología Subacuática,organismo_publico,http://museoarqua.mcu.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0042033,Museo Nacional de Escultura,organismo_publico,https://www.cultura.gob.es/mnescultura/inicio.html,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0042072,Gerencia de Informatica de la Seguridad Social,organismo_publico,http://www.seg-social.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0042131,Instituto Nacional de la Seguridad Social,entidad_derecho_publico,https://www.seg-social.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0042298,Tesoreria General de la Seguridad Social,entidad_derecho_publico,https://portal.seg-social.gob.es/,https://portal.seg-social.gob.es/wps/portal/importass/importass/Colectivos/Empleo+del+hogar,conocida,2026-12-17,0
+es-dir3-EA0042447,Instituto Nacional de Investigación y Tecnología Agraria y Alimentaria (INIA),organismo_autonomo,http://www.inia.es,,web no responde (0),2026-12-17,0
+es-dir3-EA0042459,Instituto Geologico y Minero de España,organismo_autonomo,http://www.igme.es/,https://sede.csic.gob.es/tramites/convocatorias-de-personal,enlace en portada,2026-12-17,0
+es-dir3-EA0042627,Instituto de Salud Carlos III,organismo_autonomo,http://www.isciii.es,https://www.isciii.es/trabaja-isciii,conocida,2026-12-17,0
+es-dir3-EA0042823,Instituto Nacional de Estadística,organismo_autonomo,http://www.ine.es,http://www.ine.es/infografias/tasasepa/index.html?lang=es,enlace en portada,2026-12-17,0
+es-dir3-EA0042926,Instituto de Crédito Oficial,entidad_publica_empresarial,http://www.ico.es,http://www.ico.es/trabaja-con-nosotros,conocida,2026-12-17,0
+es-dir3-EA0042931,Comision Nacional de los Mercados y la Competencia,entidad_derecho_publico,https://www.cnmc.es/en,https://www.cnmc.es/en/somos-cnmc/sobre-nosotros/trabaja-con-nosotros,conocida,2026-12-17,11
+es-dir3-EA0042970,Comisión Nacional del Mercado de Valores,entidad_derecho_publico,https://www.cnmv.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0043046,Consorcio de Compensacion de Seguros,consorcio,https://www.consorseguros.es/web/inicio,https://www.consorseguros.es/la-entidad/ofertas-de-empleo,conocida,2026-12-17,20
+es-dir3-EA0043127,Agencia Española de Seguridad Alimentaria y Nutrición,agencia,https://www.aesan.gob.es/AECOSAN/web/home/aecosan_inicio.htm,,web no responde (403),2026-12-17,0
+es-dir3-EA0043203,Instituto de las Mujeres,organismo_autonomo,http://www.inmujer.es,,web no responde (0),2026-12-17,0
+es-dir3-EA0043227,Universidad Internacional Menendez Pelayo,universidad,https://www.uimp.es/,https://www.uimp.es/institucional/administracion-electronica/ofertas-de-empleo.html,conocida,2026-12-17,2
+es-dir3-EA0043299,Agencia Estatal de Meteorologia,agencia,https://www.aemet.es/,https://www.aemet.es/es/empleo_y_becas,conocida,2026-12-17,4
+es-dir3-EA0043368,Fundación Biodiversidad,fundacion,http://fundacion-biodiversidad.es/en,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0043369,Organismo Autonomo Parques Nacionales,organismo_autonomo,https://www.miteco.gob.es/es/parques-nacionales-oapn/quienes-somos/,https://www.miteco.gob.es/es/ministerio/empleo-publico.html,conocida,2026-12-17,7
+es-dir3-EA0043782,Confederación Hidrográfica del Miño-Sil,organismo_autonomo,https://www.chminosil.es/gl/,https://www.chminosil.es/gl/emprego-publico,enlace en portada,2026-12-17,18
+es-dir3-EA0043834,Mancomunidad de los Canales del Taibilla,mancomunidad,https://www.mct.es/web/mct/inicio,https://www.mct.es/web/mct/ofertas-de-empleo,conocida,2026-12-17,5
+es-dir3-EA0044067,Agencia Española de Medicamentos y Productos Sanitarios,agencia,http://www.aemps.gob.es/,https://www.aemps.gob.es/la-aemps/empleo-publico/,conocida,2026-12-17,3
+es-dir3-EA0044546,Trabajo Penitenciario y Formacion para el Empleo,entidad_derecho_publico,http://oatpfe.es/,http://oatpfe.es/inicio,enlace en portada,2026-12-17,0
+es-dir3-EA0044847,Servicio Español para la Internacionalización de la Educación,organismo_autonomo,http://sepie.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-EA0045227,Sociedad de Salvamento y Seguridad Marítima (SASEMAR),entidad_publica_empresarial,http://www.salvamentomaritimo.es/,http://www.salvamentomaritimo.es/conocenos/nuestra-empresa/trabaja-con-nosotros,enlace en portada,2026-12-17,0
+es-dir3-EA0045628,Agencia Estatal Agencia Española de Cooperación Internacional para el Desarrollo (AECID),agencia,http://www.aecid.es,https://www.aecid.es/empleo,conocida,2026-12-17,1
+es-dir3-EA0045705,Instituto Cervantes,entidad_derecho_publico,https://cervantes.org/,https://cervantes.org/es/sobre-nosotros/servicios/empleo-becas,conocida,2026-12-17,0
+es-dir3-EA0046214,"Empresa Nacional de Residuos Radiactivos, S.A., S.M.E.",sociedad_mercantil,http://www.enresa.es/,https://www.enresa.es/empleo-trabaja-con-nosotros/,conocida,2026-12-17,210
+es-dir3-EA0052052,Agencia Estatal Agencia Espacial Española,agencia,https://www.aee.gob.es/,https://www.aee.gob.es/EmpleoPublico.html,conocida,2026-12-17,21
+es-dir3-EA0054627,Agencia Española de Supervisión de Inteligencia Artificial,agencia,https://aesia.digital.gob.es/,https://aesia.digital.gob.es/es/personal-laboral,conocida,2026-12-17,3
+es-dir3-EA0056927,Agencia Estatal de Administración Digital,agencia,https://administracionelectronica.gob.es/pae_Home.html#.WcACpPNJbcc,https://administracionelectronica.gob.es/estrategias/racionaliza-comparte/kit-subsecretaria/kit-subsecretaria/sigp,enlace en portada,2026-12-17,0
+es-dir3-I00000001,Defensor del Pueblo,institucion_estatutaria,https://www.defensordelpueblo.es,https://www.defensordelpueblo.es/area-de-empleo/,conocida,2026-12-17,1
+es-dir3-I00000021,Tribunal de Cuentas,institucion_estatutaria,http://www.tcu.es/tribunal-de-cuentas/es/,,web no responde (0),2026-12-17,0
+es-dir3-I00000041,Consejo General del Poder Judicial,institucion_estatutaria,http://www.poderjudicial.es/,http://www.poderjudicial.es/cgpj/es/Servicios/Empleo-Publico/,conocida,2026-12-17,0
+es-dir3-I00000061,Senado de España,institucion_estatutaria,http://www.senado.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-I00000081,Asamblea de Madrid,institucion_estatutaria,http://www.asambleamadrid.es/,,web no responde (307),2026-12-17,0
+es-dir3-I00000121,Agencia Española de Protección de Datos,agencia,https://www.aepd.es/,https://www.aepd.es/la-agencia/empleo-publico,conocida,2026-12-17,2
+es-dir3-I00000128,Tribunal Constitucional,institucion_estatutaria,https://www.tribunalconstitucional.es/es/Paginas/default.aspx,https://www.tribunalconstitucional.es/es/convocatorias/Paginas/Empleo-temporal.aspx,enlace en portada,2026-12-17,2
+es-dir3-I00000161,Asamblea de Extremadura,institucion_estatutaria,https://www.asambleaex.es,https://www.asambleaex.es/convocatorias/?cat=52,conocida,2026-12-17,0
+es-dir3-I00000163,Consejo de Estado,institucion_estatutaria,https://www.consejo-estado.es/,,web no responde (403),2026-12-17,0
+es-dir3-I00000175,Parlamento de Andalucía,institucion_estatutaria,http://www.parlamentodeandalucia.es,https://www.parlamentodeandalucia.es/web/guest/oposiciones,conocida,2026-12-17,8
+es-dir3-I00000179,Casa S.M. el Rey,institucion_estatutaria,http://www.casareal.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-I00000181,Corts Valencianes,sociedad_mercantil,http://www.cortsvalencianes.es,,web no responde (0),2026-12-17,0
+es-dir3-I00000201,Parlamento de las Illes Balears,institucion_estatutaria,http://www.parlamentib.es/,http://www.parlamentib.es/PageHandler/Despeses_Personal,enlace en portada,2026-12-17,0
+es-dir3-I00000225,Consorcio Provincial de Bomberos de Alicante,consorcio,https://consorciobomberosalicante.es/,https://consorciobomberosalicante.es/,conocida,2026-12-17,1
+es-dir3-I00000227,Consorcio Hospitalario Provincial de Castellón,consorcio,http://www.hospitalprovincial.es/,https://www.hospitalprovincial.es/landing/trabajo/,conocida,2026-12-17,0
+es-dir3-I00000228,Cortes de Castilla y León,institucion_estatutaria,https://www.ccyl.es,https://www.ccyl.es/Transparencia/InfoAdministrativaIndex,conocida,2026-12-17,2
+es-dir3-I00000229,Defensor del Pueblo Andaluz,institucion_estatutaria,https://www.defensordelpuebloandaluz.es/,https://www.defensordelpuebloandaluz.es/dpa_por_temas/trabajo-y-empleo-publico,conocida,2026-12-17,6
+es-dir3-I00000241,Parlamento de Cantabria,institucion_estatutaria,http://parlamento-cantabria.es,http://parlamento-cantabria.es/informacion-general/estatuto-de-personal,conocida,2026-12-17,0
+es-dir3-I00000261,Cortes de Aragón,institucion_estatutaria,http://www.cortesaragon.es/,,web no responde (0),2026-12-17,0
+es-dir3-I00000276,Cortes de Castilla-La Mancha,institucion_estatutaria,https://www.ccyl.es/,https://www.ccyl.es/Transparencia/InfoAdministrativaIndex,conocida,2026-12-17,2
+es-dir3-I00000282,Juntas Generales de Gipuzkoa,institucion_estatutaria,https://www.bngipuzkoa.eus,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-I00000293,Parlamento Vasco,institucion_estatutaria,https://www.legebiltzarra.eus/portal/es,https://www.legebiltzarra.eus/portal/es/servicios-administrativos/empleo-publico,enlace en portada,2026-12-17,27
+es-dir3-I00000322,El Justicia de Aragón,institucion_estatutaria,http://www.eljusticiadearagon.com/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-I00000344,Parlamento de Galicia,institucion_estatutaria,https://www.parlamentodegalicia.gal/,,web no responde (403),2026-12-17,0
+es-dir3-I00000422,Consejo Económico y Social de Castilla y León,institucion_estatutaria,https://www.cescyl.es/,https://www.cescyl.es/es/actualidad/actualidad-cescyl/diagnostico-empleo-juvenil-castilla-leon,enlace en portada,2026-12-17,6
+es-dir3-I00000423,Procurador del Común de Castilla y León,institucion_estatutaria,https://www.procuradordelcomun.org/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-I00000425,Consejo Consultivo de Castilla y León,institucion_estatutaria,http://www.cccyl.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-I00000606,Federación Española de Municipios y Provincias,fundacion,http://www.femp.es/,http://www.femp.es/ofertas-empleo,conocida,2026-12-17,3
+es-dir3-I00000607,Ararteko. Defensor del Pueblo del País Vasco,institucion_estatutaria,http://www.ararteko.net,,web no responde (0),2026-12-17,0
+es-dir3-I00000687,Parlamento de Canarias,institucion_estatutaria,https://www.parcan.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-I00000747,Congreso de los Diputados,institucion_estatutaria,https://www.congreso.es/,,web no responde (403),2026-12-17,0
+es-dir3-I00000748,Junta Electoral Central,sociedad_mercantil,http://www.juntaelectoralcentral.es/cs/jec/inicio,,web no responde (403),2026-12-17,0
+es-dir3-I00000749,Cortes Generales,institucion_estatutaria,http://www.cortesgenerales.es/,,web no responde (302),2026-12-17,0
+es-dir3-I00000847,Sindicatura de Comptes de la Comunitat Valenciana,institucion_estatutaria,http://www.sindicom.gva.es,,web no responde (403),2026-12-17,0
+es-dir3-I00000927,Parlamento de Navarra,institucion_estatutaria,https://www.parlamentodenavarra.es/es,,web no responde (403),2026-12-17,0
+es-dir3-I00001007,Comunidad de Villa y Tierra de Pedraza,institucion_estatutaria,https://www.comunidadpedraza.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-I00001108,Federación Andaluza de Municipios y Provincias,sociedad_mercantil,https://www.famp.es/es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-I00001328,Consello de Contas de Galicia,institucion_estatutaria,https://www.ccontasgalicia.es/gl,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-I00001484,Federación Gallega de Municipios y Provincias,institucion_estatutaria,https://www.fegamp.gal,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-I00003093,Consejo General de la Abogacía Española,organismo_publico,http://www.abogacia.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-I00004100,Consejo Economico y Social de las Islas Baleares,institucion_estatutaria,http://ces.illesbalears.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-I00004160,Bc3 Basque Centre For Climate Change,fundacion,http://www.bc3research.org,https://www.bc3research.org/en/careers/,conocida,2026-12-17,0
+es-dir3-I00004180,Fundación para la Investigación Biomédica del Hospital Universitario la Paz,fundacion,https://idipaz.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-I00004200,Consejo de la Juventud de España,organismo_publico,http://www.cje.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-I00004260,Fundacion para la Gestion de la Investigacion Biomedica de Cadiz,fundacion,https://fundacioncadiz.es/,https://inibica.es/ofertas-de-empleo/,conocida,2026-12-17,8
+es-dir3-I00004660,Fundació Sant Hospital,fundacion,http://www.fsh.cat/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-I00004860,Consejo de Seguridad Nuclear,organismo_publico,https://www.csn.es/home,https://www.csn.es/trabaja-con-nosotros,conocida,2026-12-17,7
+es-dir3-I00005080,Fundación Andaluza Beturia para la Investigación en Salud (FABIS),fundacion,http://www.fabis.org/,https://fundacionfabis.org/empleo/,conocida,2026-12-17,23
+es-dir3-I00005280,Autoridad Independiente de Protección del Informante,autoridad_independiente,https://www.proteccioninformante.gob.es/,,web no responde (0),2026-12-17,0
+es-dir3-I00005320,Fundación Dialnet,fundacion,http://www.fundaciondialnet.es/,,web no responde (0),2026-12-17,0
+es-dir3-L02000001,Diputación Foral de Álava,diputacion,http://www.araba.eus,https://enplegupublikoa.araba.eus/eu,conocida,2026-12-17,1
+es-dir3-L02000002,Diputación Provincial de Albacete,diputacion,http://www.dipualba.es/Main/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L02000003,Diputación Provincial de Alacant/Alicante,diputacion,http://www.diputacionalicante.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L02000004,Diputación Provincial de Almería,diputacion,http://www.dipalme.org/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L02000005,Diputación Provincial de Ávila,diputacion,http://www.diputacionavila.es/,https://www.diputacionavila.es/recursos-humanos/oferta-de-empleo-publico/,conocida,2026-12-17,20
+es-dir3-L02000006,Diputación Provincial de Badajoz,diputacion,https://www.dip-badajoz.es/,https://www.dip-badajoz.es/empleo/index.php,conocida,2026-12-17,0
+es-dir3-L02000008,Diputación Provincial de Barcelona,diputacion,https://www.diba.cat/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L02000009,Diputación Provincial de Burgos,diputacion,http://www.burgos.es/,http://www.burgos.es/ayuntamientos/servicios/formacion-empleo-y-desarrollo-local,enlace en portada,2026-12-17,0
+es-dir3-L02000010,Diputación Provincial de Cáceres,diputacion,https://www.dip-caceres.es/,https://www.dip-caceres.es/servicios/empleo-publico/,enlace en portada,2026-12-17,1
+es-dir3-L02000011,Diputación Provincial de Cádiz,diputacion,http://www.dipucadiz.es/index.html,http://www.dipucadiz.es/accesos-corporativos/,enlace en portada,2026-12-17,3
+es-dir3-L02000012,Diputación Provincial de Castelló/Castellón,diputacion,http://www.dipcas.es/,https://www.dipcas.es/va/borses-de-treball.html,conocida,2026-12-17,2
+es-dir3-L02000013,Diputación Provincial de Ciudad Real,diputacion,http://www.dipucr.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L02000014,Diputación Provincial de Córdoba,diputacion,https://www.dipucordoba.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L02000015,"Diputación Provincial de Coruña, A",diputacion,https://www.dacoruna.gal/portada/,https://www.dacoruna.gal/recursos-humanos,conocida,2026-12-17,2
+es-dir3-L02000016,Diputación Provincial de Cuenca,diputacion,http://www.dipucuenca.es,https://www.dipucuenca.es/convoca.-portal-de-empleo-p%C3%BAblico-y-bolsas-de-trabajo,enlace en portada,2026-12-17,1
+es-dir3-L02000017,Diputación Provincial de Girona,diputacion,http://www.ddgi.cat/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L02000018,Diputación Provincial de Granada,diputacion,http://www.dipgra.es,http://www.dipgra.es/diputacion/delegaciones/fondos-europeos-desarrollo-industria-y-empleo/,conocida,2026-12-17,0
+es-dir3-L02000019,Diputación Provincial de Guadalajara,diputacion,http://www.dguadalajara.es/web/guest;jsessionid=40ED6743B6B417D2D7F513D505E6F1FF,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L02000020,Diputación Foral de Gipuzkoa,diputacion,https://www.gipuzkoa.eus,https://egoitza.gipuzkoa.eus/eu/enplegu-publikoa,conocida,2026-12-17,0
+es-dir3-L02000021,Diputación Provincial de Huelva,diputacion,http://www.diphuelva.es/,http://www.diphuelva.es/empleopublico/,enlace en portada,2026-12-17,5
+es-dir3-L02000022,Diputación Provincial de Huesca,diputacion,http://www.dphuesca.es/,https://www.dphuesca.es/-/la-diputaci%C3%B3n-invita-a-descubrir-el-universo-m%C3%A1s-personal-de-eva-armis%C3%A9n-con-la-exposici%C3%B3n-inventario-,conocida,2026-12-17,0
+es-dir3-L02000023,Diputación Provincial de Jaén,diputacion,http://www.dipujaen.es/,http://www.dipujaen.es/diputacion/dipujaen/conoce-diputacion/areas-organismos-empresas/areaD/recursos-humanos/ofertas-de-empleo/,conocida,2026-12-17,6
+es-dir3-L02000024,Diputación Provincial de León,diputacion,http://www.dipuleon.es/frontdipuleon/home.do?action=viewCategory&id=10000,,web no responde (404),2026-12-17,0
+es-dir3-L02000025,Diputación Provincial de Lleida,diputacion,http://www.diputaciolleida.cat/,https://seuelectronica.diputaciolleida.cat/ofertaPublicaCategoriaPublic/categories/borsa_treball,conocida,2026-12-17,11
+es-dir3-L02000027,Diputación Provincial de Lugo,diputacion,https://www.deputacionlugo.gal/gl,https://www.deputacionlugo.gal/temas/emprego/home/,conocida,2026-12-17,0
+es-dir3-L02000029,Diputación Provincial de Málaga,diputacion,http://www.malaga.es/,,web no responde (202),2026-12-17,0
+es-dir3-L02000032,Diputación Provincial de Ourense,diputacion,https://www.depourense.gal/,https://www.depourense.gal/gl/emprego,conocida,2026-12-17,4
+es-dir3-L02000034,Diputación Provincial de Palencia,diputacion,https://www.diputaciondepalencia.es/,https://www.diputaciondepalencia.es/servicios/empleo,conocida,2026-12-17,5
+es-dir3-L02000036,Diputación Provincial de Pontevedra,diputacion,https://www.depo.gal/,https://www.depo.gal/emprego-e-desenvolvemento-economico,conocida,2026-12-17,3
+es-dir3-L02000037,Diputación Provincial de Salamanca,diputacion,http://www.dipsanet.es/,http://www.dipsanet.es/lasalina/temas/Empleo,conocida,2026-12-17,4
+es-dir3-L02000040,Diputación Provincial de Segovia,diputacion,http://www.dipsegovia.es/,https://www.dipsegovia.es/ayuntamientos/formacion-y-empleo,conocida,2026-12-17,2
+es-dir3-L02000041,Diputación Provincial de Sevilla,diputacion,https://www.dipusevilla.es/,https://www.dipusevilla.es/temas/empleo-y-formacion/,conocida,2026-12-17,0
+es-dir3-L02000042,Diputación Provincial de Soria,diputacion,http://www.dipsoria.es/,https://www.dipsoria.es/areas-diputacion/personal-y-recursos-humanos/ofertas-empleo,conocida,2026-12-17,3
+es-dir3-L02000043,Diputación Provincial de Tarragona,diputacion,http://www.diputaciodetarragona.cat/,http://www.diputaciodetarragona.cat/formacio,enlace en portada,2026-12-17,0
+es-dir3-L02000044,Diputación Provincial de Teruel,diputacion,http://www.dpteruel.es/,https://www.dpteruel.es/DPTweb/la-diputacion/convocatorias-y-oposiciones/,enlace en portada,2026-12-17,7
+es-dir3-L02000045,Diputación Provincial de Toledo,diputacion,http://www.diputoledo.es,,web no responde (0),2026-12-17,0
+es-dir3-L02000046,Diputación Provincial de Valencia,diputacion,http://www.dival.es/,http://www.dival.es/va/servicios/empleo-publico,enlace en portada,2026-12-17,1
+es-dir3-L02000047,Diputación Provincial de Valladolid,diputacion,http://www.diputaciondevalladolid.es,https://www.diputaciondevalladolid.es/empleo-publico,enlace en portada,2026-12-17,7
+es-dir3-L02000048,Diputación Foral de Bizkaia,diputacion,http://www.bizkaia.net/home2,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L02000049,Diputación Provincial de Zamora,diputacion,https://www.diputaciondezamora.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L02000050,Diputación Provincial de Zaragoza,diputacion,http://www.dpz.es/,,web no responde (0),2026-12-17,0
+es-dir3-L03070001,Consell Insular de Formentera,cabildo_consell_insular,http://www.conselldeformentera.cat/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L03070006,Consejo Insular de Ibiza,cabildo_consell_insular,https://www.conselldeivissa.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L03070008,Consell Insular de Mallorca,cabildo_consell_insular,https://www.web.conselldemallorca.cat,,web no responde (0),2026-12-17,0
+es-dir3-L03070009,Consell Insular de Menorca,cabildo_consell_insular,http://www.cime.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L03350002,Cabildo Insular de Fuerteventura,cabildo_consell_insular,http://www.cabildofuer.es/cabildo/,https://www.cabildofuer.es/cabildo/atencion-al-ciudadano/ofertas-de-empleo-2/,conocida,2026-12-17,72
+es-dir3-L03350004,Cabildo Insular de Gran Canaria,cabildo_consell_insular,http://www.grancanaria.com,,web no responde (302),2026-12-17,0
+es-dir3-L03350007,Cabildo Insular de Lanzarote,cabildo_consell_insular,http://www.cabildodelanzarote.com/,https://www.cabildodelanzarote.com/area-de-empleo,enlace en portada,2026-12-17,9
+es-dir3-L03380003,Cabildo Insular de la Gomera,cabildo_consell_insular,http://www.cabildogomera.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L03380005,Cabildo Insular de El Hierro,cabildo_consell_insular,http://www.elhierro.es/,http://www.elhierro.es/es/economia-y-empleo?tema=70&etiqueta=10,conocida,2026-12-17,3
+es-dir3-L03380010,Excmo. Cabildo Insular de la Palma,cabildo_consell_insular,http://www.cabildodelapalma.es/portal/principal.jsp?codResi=1,,web no responde (404),2026-12-17,0
+es-dir3-L03380011,Cabildo Insular de Tenerife,cabildo_consell_insular,http://www.tenerife.es/portalcabtfe/index.php?lang=es,https://www.tenerife.es/economia-empresas-empleo-y-turismo,enlace en portada,2026-12-17,0
+es-dir3-L05030003,Mancomunitat de Serveis Socials de la Marina Alta,mancomunidad,https://www.massma.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05030004,"Mancomunidad de Municipios ""Bajo Segura""",mancomunidad,https://www.mancomunidadbajosegura.com,,web no responde (0),2026-12-17,112
+es-dir3-L05030011,Mancomunidad de Servicios Sociales Mariola,mancomunidad,https://www.mancomunitatserveissocialsmariola.es,,web no responde (0),2026-12-17,0
+es-dir3-L05030016,"Mancomunitat de Serveis Socials i Turisme de Pego, l'Atzúvia i les Valls",mancomunidad,https://www.pegoilesvalls.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05030017,Mancomunitat Comarcal de la Marina Alta,mancomunidad,https://www.macma.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05030019,Mancomunitat de L'Alt Vinalopó,mancomunidad,https://www.biar.es,https://www.biar.es/category/ajuntament/personal-va/,conocida,2026-12-17,4
+es-dir3-L05030027,"Mancomunidad de Calpe, Murla y Vall de Laguar-Pozo Lucifer",mancomunidad,https://www.ajcalp.es,https://www.ajcalp.es/es/portal-de-transparencia/personal-y-empleo,conocida,2026-12-17,3
+es-dir3-L05050020,"Mancomunidad de Servicios ""Casagrande""",mancomunidad,https://www.ayto.lasnavasdelmarques.es,,web no responde (0),2026-12-17,0
+es-dir3-L05060016,Mancomunidad Integral Lácara Los Baldíos,mancomunidad,https://www.lacaralosbaldios.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05070002,"Mancomunidad ""Es Raiguer""",mancomunidad,https://www.mancomunitatdesraiguer.net,,web no responde (0),2026-12-17,0
+es-dir3-L05090014,"Mancomunidad ""Desfiladero y Bureba""",mancomunidad,https://www.pancorbo.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05100002,Mancomunidad Integral de Municipios del Valle del Alagón,mancomunidad,https://www.mancomunidadvalledelalagon.es,https://www.mancomunidadvalledelalagon.es/empleo-publico,conocida,2026-12-17,2
+es-dir3-L05100003,Mancomunidad Intermunicipal de la Vera,mancomunidad,https://www.mancomunidadvera.es,,web no responde (0),2026-12-17,0
+es-dir3-L05100005,Mancomunidad del Valle del Jerte,mancomunidad,https://www.mancomunidadvalledeljerte.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05100012,"Mancomunidad Integral ""Sierra de Montánchez""",mancomunidad,https://www.mancomunidadsierrademontanchez.es,https://www.mancomunidadsierrademontanchez.es/empleo-publico,conocida,2026-12-17,1
+es-dir3-L05100016,Mancomunidad Integral de Municipios Sierra de Gata,mancomunidad,https://www.sierradegata.es,https://www.sierradegata.es/empleo-publico,conocida,2026-12-17,1
+es-dir3-L05100017,"Mancomunidad Integral ""Rivera de Fresnedosa""",mancomunidad,https://www.riveradefresnedosa.es,,web no responde (0),2026-12-17,0
+es-dir3-L05100018,Mancomunidad Integral de Villuercas-Ibores-Jara,mancomunidad,https://www.villuercasiboresjara.es,https://www.villuercasiboresjara.es/empleo-publico1,conocida,2026-12-17,30
+es-dir3-L05100019,"Mancomunidad de Municipios ""Zona Centro""",mancomunidad,https://www.mzonacentro.es,https://www.mzonacentro.es/servicios/agentes-de-empleo-y-desarrollo-local/,conocida,2026-12-17,2
+es-dir3-L05100021,"Mancomunidad Integral ""Comarca de Las Hurdes""",mancomunidad,https://www.mancomunidadhurdes.org,,web no responde (0),2026-12-17,0
+es-dir3-L05100025,"Mancomunidad de Municipios ""Riberos del Tajo""",mancomunidad,https://www.riberosdeltajo.es,https://www.riberosdeltajo.es/directorio-de-personal,conocida,2026-12-17,0
+es-dir3-L05100039,"Mancomunidad ""Comarca de Trujillo""",mancomunidad,https://www.comarcatrujillo.es,https://www.comarcatrujillo.es/agencia-de-empleo-y-desarrollo-local,conocida,2026-12-17,0
+es-dir3-L05110002,Mancomunidad de Municipios de la Comarca del Campo de Gibraltar,mancomunidad,https://www.mancomunidadcg.es,https://www.mancomunidadcg.es/servicios/empleo/,conocida,2026-12-17,5
+es-dir3-L05110003,Mancomunidad de Municipios de la Sierra de Cádiz,mancomunidad,https://www.mmsierradecadiz.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05120003,Mancomunidad Espadán-Mijares,mancomunidad,https://www.espadan-mijares.es,https://www.espadan-mijares.es/es/agencia-de-empleo-y-desarrollo-local,enlace en portada,2026-12-17,0
+es-dir3-L05120005,"Mancomunidad ""Castelló Nord""",mancomunidad,https://www.santmateu.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05120006,Mancomunidad Intermunicipal del Alto Palancia,mancomunidad,https://www.altopalancia.es,,web no responde (0),2026-12-17,0
+es-dir3-L05120007,Mancomunidad Comarcal Els Ports,mancomunidad,https://www.mancomunitatelsports.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05120008,"Mancomunidad ""Baix Maestrat""",mancomunidad,https://www.baixmaestrat.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05120009,"Mancomunitat ""Plana Alta""",mancomunidad,https://www.planaalta.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05120010,"Mancomunitat ""Alt Maestrat""",mancomunidad,https://www.mancomunitataltmaestrat.es,https://www.mancomunitataltmaestrat.es/es/empleo-y-desarrollo-local,enlace en portada,2026-12-17,0
+es-dir3-L05120011,Mancomunidad de Penyagolosa-Pobles del Nord,mancomunidad,https://www.penyagolosanord.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05120013,Mancomunidad de la Plana de l'Arc,mancomunidad,https://www.mplanadelarc.es,,web no responde (0),2026-12-17,0
+es-dir3-L05150012,"Mancomunidade de Concellos ""SERRA DO BARBANZA""",mancomunidad,https://www.serradobarbanza.dicoruna.es,,web no responde (0),2026-12-17,0
+es-dir3-L05180025,Mancomunidad del Marquesado del Zenete,mancomunidad,https://www.marquesadozenete.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05190001,Mancomunidad de Aguas del Sorbe,mancomunidad,https://www.aguasdelsorbe.es,https://www.aguasdelsorbe.es/newsDetails.php?id=685,enlace en portada,2026-12-17,0
+es-dir3-L05190003,"Mancomunidad de Municipios ""La Alcarria""",mancomunidad,https://www.malcarria.es,,web no responde (0),2026-12-17,0
+es-dir3-L05190009,"Mancomunidad ""La Sierra""",mancomunidad,https://www.sierraaltotajo.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05190011,Mancomunidad de recogida de residuos sólidos de Brihuega y Alaminos,mancomunidad,https://www.dguadalajara.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05190015,"Mancomunidad de Municipios ""Villas Alcarreñas""",mancomunidad,https://www.dguadalajara.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05190019,"Mancomunidad ""Vega del Henares""",mancomunidad,https://www.vegahenares.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05200003,"Mancomunidad ""Leintz Udal Euskaltegia""",mancomunidad,https://www.udaleuskaltegia.eus,,web no responde (0),2026-12-17,0
+es-dir3-L05200019,Debagoieneko Mankomunitatea,mancomunidad,https://www.debagoiena.eus,,web no responde (0),2026-12-17,0
+es-dir3-L05210006,Mancomunidad Intermunicipal Sierra Minera,mancomunidad,https://www.mancomunidadsierraminera.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05210013,Mancomunidad de Islantilla,mancomunidad,https://www.islantilla.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05210022,Mancomunidad de Servicios de la Provincia de Huelva,mancomunidad,https://www.mashuelva.es,,web no responde (0),2026-12-17,0
+es-dir3-L05220005,Mancomunidad de Servicios de los Municipios del Alto Valle del Aragón,mancomunidad,https://www.mavaragon.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05220007,Mancomunidad Forestal de Aragüés del Puerto-Jasa,mancomunidad,https://www.araguesdelpuerto.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05240035,Mancomunidad de Municipios del Sur de León (MANSURLE),mancomunidad,https://www.mansurle.es,https://www.mansurle.es/tablon-de-anuncios/ofertas-de-empleo.html,conocida,2026-12-17,4
+es-dir3-L05280009,Mancomunidad de Municipios del Alto Henares,mancomunidad,https://www.altohenares.es,https://www.altohenares.es/actualidad/programa-publico-de-empleo-formacion-para-la-activacion-profesional--2025,conocida,2026-12-17,0
+es-dir3-L05280023,Mancomunidad Intermunicipal del Sudeste de la Comunidad de Madrid (MISECAM),mancomunidad,https://www.misecam.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05280033,"Mancomunidad ""Los Olmos""",mancomunidad,https://www.villardelolmo.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05280038,Mancomunidad del Embalse del Atazar,mancomunidad,https://www.embalsedelatazar.es,https://embalsedelatazar.es/programa-publico-de-empleo-formacion-convocatoria-2026/,conocida,2026-12-17,0
+es-dir3-L05280044,"Mancomunidad Intermunicipal de Servicios Sociales ""Las Cañadas""",mancomunidad,https://www.mancomunidadlascanadas.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05280056,Mancomunidad del Servicio de Urgencias y Rescate del Este de Madrid (SUREM),mancomunidad,https://www.madrid.org,,web no responde (0),2026-12-17,0
+es-dir3-L05280057,Mancomunidad del Sur,mancomunidad,https://www.mancomunidaddelsur.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05290001,Mancomunidad de Municipios de la Costa del Sol Occidental,mancomunidad,https://www.mancomunidad.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05290004,Mancomunidad de Municipios de la Sierra de las Nieves,mancomunidad,https://www.sierradelasnieves.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05310003,Mancomunidad de Mairaga-Zona Media/Erdi Aldea,mancomunidad,https://www.mairaga.es,https://mairaga.es/inicio-2/instancia-general-instantzia-orokorra-2/,conocida,2026-12-17,3
+es-dir3-L05310004,Mancomunidad de la Comarca de Pamplona,mancomunidad,https://www.mcp.es,https://www.mcp.es/ofertas-de-empleo,enlace en portada,2026-12-17,9
+es-dir3-L05310030,"Mancomunidad Deportiva ""Navarra Sur""",mancomunidad,https://www.mdnavarrasur.com,https://www.mdnavarrasur.com/tag/empleo/,conocida,2026-12-17,3
+es-dir3-L05310046,Mancomunidad de Servicios Sociales de la Zona de Peralta,mancomunidad,https://www.mssbperalta.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05320010,Mancomunidade Intermunicipal Voluntaria da Terra de Celanova,mancomunidad,https://www.terradecelanova.es,https://www.terradecelanova.es/es/empleo-y-desarrollo-local.htm,conocida,2026-12-17,0
+es-dir3-L05330010,"Mancomunidad ""Comarca de la Sidra""",mancomunidad,https://www.lacomarcadelasidra.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05330019,Mancomunidad de los Concejos de Llanes y Ribadedeva,mancomunidad,https://www.ayuntamientodellanes.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05340005,Mancomunidad del Canal del Pisuerga,mancomunidad,https://www.iterodelavega.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05340010,Mancomunidad de Campos,mancomunidad,https://www.mazariegos.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05340011,"Mancomunidad ""Villas de Tierra de Campos""",mancomunidad,https://www.frechilla.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05340017,Mancomunidad del Boedo-Ojeda,mancomunidad,https://www.herreradepisuerga.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05340022,"Mancomunidad ""Zona Norte del Cerrato""",mancomunidad,https://www.villahan.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05350002,Mancomunidad Intermunicipal del Sureste de Gran Canaria,mancomunidad,https://www.surestegc.org,,web no responde (0),2026-12-17,0
+es-dir3-L05350005,Mancomunidad de Ayuntamientos del Norte de Gran Canaria,mancomunidad,https://www.mancomunidaddelnorte.org,https://www.mancomunidaddelnorte.org/proyectos_empleo.html,conocida,2026-12-17,0
+es-dir3-L05370002,"""Mancomunidad del Azud""",mancomunidad,https://www.calvarrasadeabajo.es,https://calvarrasadeabajo.es/corporacion-municipal-y-personal-del-ayuntamiento/,conocida,2026-12-17,0
+es-dir3-L05370005,Mancomunidad de Entresierras,mancomunidad,https://www.entresierras.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05370035,"Mancomunidad ""Rutas de Alba""",mancomunidad,https://www.villaalbadetormes.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05390021,"Mancomunidad ""Altamira-Los Valles""",mancomunidad,https://www.mancomunidadaltamiralosvalles.es,https://www.mancomunidadaltamiralosvalles.es/la-mancomunidad-altamira-los-valles-clausura-el-taller-de-inteligencia-emocional-y-bienestar-personal/,conocida,2026-12-17,0
+es-dir3-L05400001,Mancomunidad de Municipios del Río Pirón (MAMPI),mancomunidad,https://www.mancomunidadpiron.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05400005,"Mancomunidad ""La Atalaya""",mancomunidad,https://www.mancomunidadlaatalaya.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05400006,"Mancomunidad ""Hontanares""",mancomunidad,https://www.riaza.es,https://www.riaza.es/empleo1,conocida,2026-12-17,1
+es-dir3-L05400007,"Mancomunidad ""Nordeste""",mancomunidad,https://www.mancomunidadnordeste.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05400010,Mancomunidad de Pinares,mancomunidad,https://www.aguilafuente.es,https://www.aguilafuente.es/empleo,conocida,2026-12-17,1
+es-dir3-L05400011,Mancomunidad de Municipios del Malucas (Mandem),mancomunidad,https://www.navalmanzano.es,https://www.navalmanzano.es/empresa-y-empleo,conocida,2026-12-17,0
+es-dir3-L05400013,"Mancomunidad ""Cega""",mancomunidad,https://www.remondo.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05400019,"Mancomunidad ""Nuestra Señora de Hornuez""",mancomunidad,https://www.mancomunidadhornuez.es,https://www.mancomunidadhornuez.es/aedl,conocida,2026-12-17,2
+es-dir3-L05400020,"Mancomunidad de Municipios ""Riberas del Voltoya""",mancomunidad,https://www.riberasdelvoltoya.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05420006,"Mancomunidad ""MIO CID""",mancomunidad,https://www.sanestebandegormaz.org,https://www.sanestebandegormaz.org/empleo-san-esteban-de-gormaz,conocida,2026-12-17,0
+es-dir3-L05450001,Mancomunidad de Aguas del Río Algodor,mancomunidad,https://www.algodor.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05450003,Mancomunidad de Servicios de la Sagra Baja,mancomunidad,https://www.mancomunidadsagrabaja.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05460001,"Mancomunitat Intermunicipal d'Alcàntera de Xúquer, Càrcer, Cotes i Sellent per a l'Abastiment d'Aigües Potables i Altres Serveis",mancomunidad,https://www.mancarcer.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05460005,Mancomunitat de Municipis de la Safor,mancomunidad,https://www.mancomunitatsafor.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05460009,Mancomunidad Alto Turia,mancomunidad,https://www.altoturia.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05460018,Mancomunidad del Interior Tierra del Vino,mancomunidad,https://www.tierradelvino.es,https://www.tierradelvino.es/listado/ofertas-empleo,conocida,2026-12-17,6
+es-dir3-L05460022,Mancomunitat de Serveis de Benestar Social la Comuna,mancomunidad,https://www.mancomunitatlacomuna.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05480006,Mancomunidad de Municipios de Lea Artibai/Lea Artibaiko Udalerrien Amankomunazgoa,mancomunidad,https://www.lea-artibai.org,,web no responde (0),2026-12-17,0
+es-dir3-L05480009,Txorierriko Zerbitzuen Mankomunitatea-Mancomunidad de Servicios del Txorierri,mancomunidad,https://www.txorierri.eu,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05480017,Mancomunidad Mungialde Servicios Sociales,mancomunidad,https://www.mungialde.eus,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05490009,"Mancomunidad ""Tierra del Vino""",mancomunidad,https://www.mancomunidadtierradelvino.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05490013,"Mancomunidad ""La Guareña""",mancomunidad,https://www.bovedadetoro.com,,web no responde (0),2026-12-17,0
+es-dir3-L05490014,"Mancomunidad ""Tierras de Aliste""",mancomunidad,https://www.tierrasdealiste.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L05500006,"Mancomunidad ""Ribera Izquierda del Ebro""",mancomunidad,https://www.mrie.es,https://mrie.es/administracion/procesos-selectivos/,conocida,2026-12-17,6
+es-dir3-L06020002,Comarca de Tarazona y el Moncayo,comarca,https://www.tarazonayelmoncayo.es,https://www.tarazonayelmoncayo.es/bolsa-de-empleo-de-tecnico-ocupacional/,conocida,2026-12-17,4
+es-dir3-L06020003,Comarca de Alto Gállego,comarca,https://www.comarcaaltogallego.es,https://www.comarcaaltogallego.es/procesos-de-selecci%C3%B3n,conocida,2026-12-17,76
+es-dir3-L06020006,Comarca de Campo de Borja,comarca,https://www.campodeborja.es,https://campodeborja.es/empleo-publico/,conocida,2026-12-17,61
+es-dir3-L06020007,Comarca de Aranda,comarca,https://www.comarcadelaranda.com,https://www.comarcadelaranda.com/index.php/empleo-publico/,conocida,2026-12-17,3
+es-dir3-L06020008,Comarca de Cinca Medio,comarca,https://www.cincamedio.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L06020009,Comarca de Matarraña/Matarranya,comarca,https://www.matarranya.org,,web no responde (0),2026-12-17,0
+es-dir3-L06020012,Comarca de Andorra-Sierra de Arcos,comarca,https://www.andorrasierradearcos.com,https://andorrasierradearcos.com/empleo/,conocida,2026-12-17,3
+es-dir3-L06020013,Comarca de Maestrazgo,comarca,https://www.comarcamaestrazgo.org,https://comarcamaestrazgo.org/aedl-empleo/,conocida,2026-12-17,0
+es-dir3-L06020014,Comarca de Ribera Baja del Ebro,comarca,https://www.riberabaja.es,https://www.riberabaja.es/areas-comarcales/promocion-empleo,conocida,2026-12-17,3
+es-dir3-L06020015,"Comarca de Ribagorza, La",comarca,https://www.cribagorza.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L06020016,Comarca de Valdejalón,comarca,https://www.valdejalon.es,https://valdejalon.es/oficina-virtual/empleo/,conocida,2026-12-17,2
+es-dir3-L06020019,Comarca de Bajo Cinca/Baix Cinca,comarca,https://www.bajocinca.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L06020024,Comarca de Campo de Cariñena,comarca,https://www.campodecarinena.org,,web no responde (0),2026-12-17,0
+es-dir3-L06020026,Comarca de Bajo Aragón-Caspe/Baix Aragó-Casp,comarca,https://www.comarcabajoaragoncaspe.com,,web no responde (0),2026-12-17,0
+es-dir3-L06020027,Comarca de Bajo Martín,comarca,https://www.comarcabajomartin.com,,web no responde (406),2026-12-17,0
+es-dir3-L06020028,Comarca de Sierra de Albarracín,comarca,https://www.comarcadelasierradealbarracin.es,https://comarcadelasierradealbarracin.es/empleo-y-desarrollo/,conocida,2026-12-17,1
+es-dir3-L06020029,Comarca de Ribera Alta del Ebro,comarca,https://www.rialebro.net,https://rialebro.net/ventanilla/empleo/,conocida,2026-12-17,0
+es-dir3-L06020031,Comarca de Cuencas Mineras,comarca,https://www.ccuencasmineras.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L06090002,Consell Comarcal de Conca de Barberà,comarca,https://www.concadebarbera.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L06090004,Consejo Comarcal de Baix Ebre,comarca,https://www.baixebre.cat,https://www.baixebre.cat/tipus-convocatoria/treballa-amb-nosaltres/,conocida,2026-12-17,13
+es-dir3-L06090008,Consell Comarcal de Priorat,comarca,https://www.priorat.cat,https://www.priorat.cat/serveis/ocupacio-i-empresa/borsa-de-treball-comarcal,conocida,2026-12-17,3
+es-dir3-L06090019,Consell Comarcal del Baix Empordà,comarca,https://www.baixemporda.cat,https://www.baixemporda.cat/ca/arees/recursos-humans/contractacio-de-personal/,conocida,2026-12-17,2
+es-dir3-L06090022,Consell Comarcal de Selva,comarca,https://www.selva.cat,https://ocupacio.selva.cat,enlace en portada,2026-12-17,3
+es-dir3-L06090027,Consell Comarcal de Baix Penedès,comarca,https://www.baixpenedes.cat,https://www.baixpenedes.cat/recerca/convocatoria-mitjancant-concurs-oposicio-la-creacio-duna-borsa-de-treball-denginyerses-grup-a1,enlace en portada,2026-12-17,0
+es-dir3-L06090034,Consell Comarcal de Ribera D'Ebre,comarca,https://www.riberaebre.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-L06090035,Consell Comarcal de Alta Ribagorça,comarca,https://www.ccar.ddl.net,,web no responde (0),2026-12-17,0
+es-dir3-L06090036,Consell Comarcal de Segarra,comarca,https://www.ccsegarra.cat,https://ccsegarra.cat/arees/promocio-economica/ofertes-treball-formatives/,enlace en portada,2026-12-17,0
+es-dir3-L06160007,Consejo Comarcal de Cuadrilla de Gorbeialdea/ Gorbeialdeko Kuadrilla,comarca,https://www.gorbeialdea.eus,,web no responde (0),2026-12-17,0
+es-dir3-LA0000021,Instituto Municipal de Deportes de Córdoba (IMDECO),organismo_autonomo,https://www.imdcordoba.es,https://www.imdcordoba.es/convocatoria/,conocida,2026-12-17,0
+es-dir3-LA0000025,Organismo Autónomo de Turismo,organismo_autonomo,https://www.arona.travel,,web no responde (302),2026-12-17,0
+es-dir3-LA0000027,Patronato Deportivo Municipal de Toledo,organismo_autonomo,https://www.patronatodeportivotoledo.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0000030,Patronato Municipal de Música,organismo_autonomo,https://www.gamil.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0000038,Salut Pública de la Diputació de Girona (DIPSALUT),organismo_autonomo,https://www.dipsalut.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0000039,Xarxa Local de Municipis de la Diputació de Girona (XALOC),organismo_autonomo,https://www.xalocgirona.cat,https://www.xalocgirona.cat/seu-electronica/informacio-publica/seu-electronica-ofertes-treball-xaloc?view=general,enlace en portada,2026-12-17,2
+es-dir3-LA0000043,Entidad Pública Empresarial Aparcamientos Municipales,entidad_publica_empresarial,https://www.aytolucena.es,https://empleo.eprinsa.es/lucena/empleo,conocida,2026-12-17,0
+es-dir3-LA0000044,Suelo y Vivienda de Lucena S.A.,sociedad_mercantil,https://www.suvilusa.com,https://www.suvilusa.com/oferta-de-empleo/,conocida,2026-12-17,0
+es-dir3-LA0000047,Aguas de Lucena S.L.,sociedad_mercantil,https://www.aytolucena.es,https://empleo.eprinsa.es/lucena/empleo,conocida,2026-12-17,0
+es-dir3-LA0000050,Agencia de Defensa del Territorio de Mallorca,agencia,https://www.conselldemallorca.net,https://www.conselldemallorca.net/economia-i-ocupacio,conocida,2026-12-17,2
+es-dir3-LA0000052,Centro Ocupacional de Pando,organismo_autonomo,https://www.ayto-langreo.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0000056,Patronato Municipal de las Artes Escénicas e Imagen,organismo_autonomo,https://www.teatroprincipalzaragoza.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0000057,Instituto Municipal de Empleo y Fomento Empresarial,organismo_autonomo,https://www.zaragozadinamica.es,https://web.zaragozadinamica.es/categoria/zaragoza-dinamica/empleo-publico/,conocida,2026-12-17,0
+es-dir3-LA0000058,Patronato Municipal de Educación y Bibliotecas,organismo_autonomo,https://www.zaragoza.es,https://www.zaragoza.es#mapa_web_K4SPIZKQ20,conocida,2026-12-17,5
+es-dir3-LA0000059,Patronato Municipal de Turismo,organismo_autonomo,https://www.zaragoza.es,https://www.zaragoza.es#mapa_web_FEGJ8FRREL,conocida,2026-12-17,5
+es-dir3-LA0000083,Instituto Municipal de Deportes del Ayuntamiento de Segovia,organismo_autonomo,https://www.segovia.es,https://www.segovia.es/portal/segovia-si,conocida,2026-12-17,1
+es-dir3-LA0000159,Consorcio Provincial de Servicios de Atención Ciudadana,consorcio,https://www.dipualba.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0000165,Fondo para la Etnografía y el Desarrollo de la Artesanía Canaria,organismo_autonomo,https://www.fedac.org,https://fedac.org/empleo-en-el-sector-publico/,enlace en portada,2026-12-17,17
+es-dir3-LA0000166,Instituto Insular de Deportes de Gran Canaria,organismo_autonomo,https://www.grancanariadeportes.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0000167,Turismo de Gran Canaria,organismo_autonomo,https://www.turismograncanaria.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0000168,Valora Gestion Tributaria,organismo_autonomo,https://www.grancanaria.com,,web no responde (302),2026-12-17,0
+es-dir3-LA0000170,Instituto de Atención Social y Sociosanitaria,organismo_autonomo,https://www.instituto-as.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0000181,Patronato Municipal de Turismo de Castelló de la Plana,organismo_autonomo,https://www.castello.es,,web no responde (403),2026-12-17,0
+es-dir3-LA0000221,Consorcio para la Gestión de Residuos Urbanos de la Provincia de Guadalajara,consorcio,https://www.cgruguadalajara.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0000584,Instituto Municipal de la Vivienda (AYTO. MALAGA),organismo_autonomo,https://www.malaga.eu,,web no responde (0),2026-12-17,0
+es-dir3-LA0000593,"Empresa Municipal de Iniciativas y Actividades Empresariales de Málaga, S.A.",sociedad_mercantil,https://www.promalaga.es,https://www.promalaga.es/promalaga-abre-el-plazo-de-inscripcion-para-una-bolsa-de-empleo-temporal-de-personal-tecnico-de-infraestructuras/,conocida,2026-12-17,1
+es-dir3-LA0000595,"Parque del Oeste y Limpiezas Municipales, S.A.M.",sociedad_mercantil,https://www.limposam.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0001121,Patronato de la Universidad Popular Municipal de Albacete,organismo_autonomo,https://www.upalbacete.es,https://www.upalbacete.es/es/informacion-general/empleo-publico,enlace en portada,2026-12-17,3
+es-dir3-LA0001142,Excmo. Ayuntamiento de Málaga,organismo_local,https://www.malaga.eu,,web no responde (0),2026-12-17,0
+es-dir3-LA0001381,Centro Informático Provincial de Salamanca,organismo_autonomo,https://www.lasalina.es,https://www.lasalina.es/lasalina/temas/Empleo,conocida,2026-12-17,4
+es-dir3-LA0001521,Casal Municipal del Pensionista de Llançà,organismo_local,https://www.llanca.net,,web no responde (0),2026-12-17,0
+es-dir3-LA0001530,Patronato Municipal de Deportes de Llançà,organismo_autonomo,https://www.llanca.net,,web no responde (0),2026-12-17,0
+es-dir3-LA0001536,"Museo de la Acuarela ""J. MARTÍNEZ LOZANO""",organismo_local,https://www.llanca.net,,web no responde (0),2026-12-17,0
+es-dir3-LA0001575,Consorcio para la Protección y la Gestión del Espacio de Interes Natural de la Alta Garrotxa,consorcio,https://www.altagarrotxa.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0001707,Patronato Municipal de Deportes,organismo_autonomo,https://www.huesca.es,https://www.huesca.es/ayuntamiento/organizacion-administrativa/empleado-publico/oposiciones-y-oferta-publica-de-empleo,conocida,2026-12-17,4
+es-dir3-LA0001723,Consorcio del Estany de Banyoles,consorcio,https://www.consorcidelestany.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0001724,"Sociedad Municipal de Distribución Eléctrica de Tírvia, Sl",sociedad_mercantil,https://www.tirvia.ddl.net,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0001776,Fundación Pública Palacio de Villalón (MUSEO CARMEN THYSSEN MÁLAGA),fundacion,https://www.carmenthyssenmalaga.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0001826,Fundación Municipal de Formación y Empleo,fundacion,https://www.aytojerez.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0001974,Fundación de la Comunidad Valenciana el Olmo,fundacion,https://www.arasdelosolmos.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0001975,Servicios y Suministros Municipales Aras Sl,sociedad_mercantil,https://www.sersuma.es,,web no responde (500),2026-12-17,0
+es-dir3-LA0002292,"Sociedad Insular para la Promoción de las Personas con Discapacidad, S.L.",sociedad_mercantil,https://www.tenerife.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0002410,Ayuntamiento de Valdesalor,organismo_local,https://www.ayto-caceres.es,https://www.ayto-caceres.es/ayuntamiento/ofertas-de-empleo/,conocida,2026-12-17,1
+es-dir3-LA0002456,Museu D'Historia de Cambrils,organismo_local,https://www.cambrils.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0002457,Agencia de Desarrollo del Berguedà,agencia,https://www.adbergueda.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0002461,"Patronat Municipal de Turisme, de Cambrils",organismo_local,https://www.cambrils.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0002464,Patronat Municipal Escola de Musica de Cambrils,organismo_local,https://www.cambrils.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0002504,O.A. Gerencia Municipal de Urbanismo,organismo_autonomo,https://www.urbanismosantacruz.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0002612,Servicio de Deportes y Calidad de Vida,organismo_autonomo,https://www.aytosc.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0002624,Marratxí Xxi,sociedad_mercantil,https://www.marratxi21.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0002625,Instituto Municipal de la Comunicación de Marratxí,organismo_autonomo,https://www.marratxi.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0002806,Gerencia de Urbanismo y Medio Ambiente,organismo_autonomo,https://www.urbanismo-sevilla.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0002807,Instituto Municipal de Deportes,organismo_autonomo,https://www.imd.sevilla.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0003179,Instituto de Estudios Ceuties,organismo_autonomo,https://www.ieceuties.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0003346,"Progrés Selvatà, Sociedad Limitada Municipal (PROSEL, SL MUNICIPAL)",sociedad_mercantil,https://www.laselvadelcamp.cat,https://laselvadelcamp.cat/borsa-de-treball/,conocida,2026-12-17,0
+es-dir3-LA0003348,Organismo Autónomo. Radio-Tv la Selva,organismo_autonomo,https://www.laselvadelcamp.cat,https://laselvadelcamp.cat/borsa-de-treball/,conocida,2026-12-17,0
+es-dir3-LA0003349,Patronato Municipal de Deportes del Ayuntamiento de Tomelloso,organismo_autonomo,https://www.aytotomelloso.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0003353,"Fundación Pública Municipal ""EL VILAR""",fundacion,https://www.laselvadelcamp.cat,https://laselvadelcamp.cat/borsa-de-treball/,conocida,2026-12-17,0
+es-dir3-LA0003535,Organismo Autónomo de Gestión Recaudatoria,organismo_autonomo,https://www.oagrc.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0003739,Instituto de Estudios Turolenses,organismo_autonomo,https://www.dpteruel.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0003943,Patronato Provincial de Turismo de la Provincia de Cádiz,organismo_autonomo,https://www.cadizturismo.com,,web no responde (403),2026-12-17,0
+es-dir3-LA0003945,Fundación Provincial de Cultura,fundacion,https://www.dipucadiz.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0004004,"Consorcio Urbanístico Intermunicipal para Gestión Poligono Industrial de León, Onzonilla y Santovenia de la Valdoncina",consorcio,https://www.aytoleon.es,https://www.aytoleon.es/es/Transparencia/Institucional/Organizacionempleopublico/Paginas/default.aspx,conocida,2026-12-17,3
+es-dir3-LA0004050,Gerencia Municipal de Urbanismo del Ayuntamiento de Mairena del Aljarafe,organismo_autonomo,https://www.mairenadelaljarafe.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0004051,Instituto Municipal de Dinamizacion Ciudadana,organismo_autonomo,https://www.mairenadelaljarafe.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0004085,Consorcio R.S.U. Ciudad Real,consorcio,https://www.rsuciudadreal.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0004087,Entidad Publica Empresarial Centros Turisticos,organismo_publico,https://www.centrosturisticos.com,https://www.centrosturisticos.com/lista-empleos/,conocida,2026-12-17,24
+es-dir3-LA0004190,La Sinarquense   S.L.U.,sociedad_mercantil,https://www.lasinarquense.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0004192,Consorcio de Aguas de la Zona Gaditana,consorcio,https://www.cazg.es,https://www.cazg.es/empleo-publico/,conocida,2026-12-17,2
+es-dir3-LA0004199,"Instituto Municipal de Promoción Económica, Formación y Empleo",organismo_autonomo,https://www.impefe.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0004209,Patronato Municipal de Deportes,organismo_autonomo,https://www.ayto-ciudadreal.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0004219,Patronato Municipal de Personas con Discapacidad,organismo_autonomo,https://www.ayto-ciudadreal.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0004287,Consorcio Provincial para la Gestion Medioambiental y Tratamiento de Residuos Solidos (SEGOVIA),consorcio,https://www.dipsegovia.es,https://www.dipsegovia.es/ayuntamientos/formacion-y-empleo,conocida,2026-12-17,2
+es-dir3-LA0004454,Gerencia Municipal de Urbanismo,organismo_autonomo,https://www.ayto-algeciras.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0004455,Fundacion Municipal Universitaria,fundacion,https://www.ayto-algeciras.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0004483,Organismo Autonomo Local Patronato Municipal Prodis,organismo_autonomo,https://www.ecija.es,https://www.ecija.es/servicios/formacion-y-planes-de-empleo/,conocida,2026-12-17,0
+es-dir3-LA0004485,Organismo Autonomo Lcal Patronato Municipal de Deportes,organismo_autonomo,https://www.ecija.es,https://www.ecija.es/servicios/formacion-y-planes-de-empleo/,conocida,2026-12-17,0
+es-dir3-LA0004546,Empresa Provincial de Vivienda y Suelo de Cádiz S.A.,sociedad_mercantil,https://www.vivecadiz.es,https://www.vivecadiz.es/recursos-humanos,conocida,2026-12-17,1
+es-dir3-LA0004547,Consorcio Serra de Tramuntana Patrimonio Mundial,consorcio,https://www.conselldemallorca.net,https://www.conselldemallorca.net/economia-i-ocupacio,conocida,2026-12-17,2
+es-dir3-LA0004562,Consorcio para la Gestión de la Promoción del Aeropuerto de León,consorcio,https://www.dipuleon.es,https://www.dipuleon.es/anuncios-y-convocatorias/empleo/,conocida,2026-12-17,10
+es-dir3-LA0004755,Instituto Municipal de Servicios Sociales,organismo_autonomo,https://www.calanda.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0004770,Patronato Municipal Sagrado Corazón de Jesús de Bocairent,organismo_autonomo,https://www.bocairent.es,https://www.bocairent.es/va/aviso/oberta-borsa-treball-lajuntament-bocairent,conocida,2026-12-17,4
+es-dir3-LA0004787,Residencia Hogar Marta López,fundacion,https://www.aytocastellote.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0004807,Instituto Leones de Cultura,organismo_local,https://www.dipuleon.es,https://www.dipuleon.es/anuncios-y-convocatorias/empleo/,conocida,2026-12-17,10
+es-dir3-LA0004878,Consorcio de Viviendas de Gran Canaria,consorcio,https://www.grancanaria.com,,web no responde (302),2026-12-17,0
+es-dir3-LA0004879,Consorcio de Emergencias de Gran Canaria,consorcio,https://www.emergencias.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0004880,Autoridad Única del Transporte de Gran Canaria,organismo_local,https://www.autgc.net,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0004956,O.A. Suma Gestion Tributaria Diputacion de Alicante,organismo_autonomo,https://www.suma.es,https://www.suma.es/empleo,conocida,2026-12-17,11
+es-dir3-LA0004976,O.A. Patronato Provincial de Turismo,organismo_autonomo,https://www.costablanca.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0004999,Fundacion Municipal de Servicios Sociales,fundacion,https://www.barbastro.org,https://www.barbastro.org/sede-electronica/empleo-publico,conocida,2026-12-17,57
+es-dir3-LA0005035,Residencia de Ancianos San Gregorio de Buñuel,organismo_local,https://www.bunuel.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005038,Hospital Residencia de Ancianos Nuestra Señora de la Concepción de Garachico,organismo_autonomo,https://www.garachico.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005098,Museo de Arte Contemporaneo Esteban Vicente,organismo_publico,https://www.museoestebanvicente.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005116,Consorcio del Parque Periurbano de la Corchuela,consorcio,https://www.sevilla.org,https://www.sevilla.org/servicios/empleo,conocida,2026-12-17,0
+es-dir3-LA0005117,Consorcio del Teatro de la Maestranza y Salas del Arenal,consorcio,https://www.teatrodelamaestranza.es,https://www.teatrodelamaestranza.es/es/bolsa-trabajo/,conocida,2026-12-17,3
+es-dir3-LA0005148,Organismo Autonomo Municipal de Deportes,organismo_autonomo,https://www.aytoescorial.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0005158,"Organismo Autónomo ""HERRI ANTZOKIA""",organismo_autonomo,https://www.ordizia.eus,https://www.ordizia.eus/zure-zerbitzura/lan-eskaintza,conocida,2026-12-17,6
+es-dir3-LA0005170,Residencia Geriatrica Nuestra Señora de la Luz,organismo_local,https://www.lossilos.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005171,Consorcio Provincial de Prevención y Extinción de Incendios y Protección Civil de Córdoba,consorcio,https://www.dipucordoba.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005172,Consorcio Provincial Residuos Burgos,consorcio,https://www.conrebur.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0005173,Consorcio Camino del Cid,consorcio,https://www.diputaciondeburgos.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0005175,Instituto para el Deporte y Juventud,organismo_local,https://www.diputaciondeburgos.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0005177,Residencia Municipal de la Tercera Edad San Benito Abad,organismo_local,https://www.yepes.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005180,Consorcio de Bomberos de la Provincia de Cadiz,consorcio,https://www.cbpc.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0005243,Organismo Autónomo Patronat D'Apostes,organismo_autonomo,https://www.diba.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0005253,Consorcio del Museo Municipal de la Cuchillería de Albacete,consorcio,https://www.museocuchilleria.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0005260,Consorcio Agrupación Nº 8 - Teruel,consorcio,https://www.consorcio8teruel.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005371,Patronat Municipal de la Cova-Museu de la Font Major,organismo_autonomo,https://www.esplugadefrancoli.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005377,Junta Municipal de Aguas,organismo_autonomo,https://www.aguastudela.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005415,Patronato Municipal de Deportes,organismo_autonomo,https://www.aytomoguer.es,https://www.aytomoguer.es/es/servicios/empleo-y-empresas/,enlace en portada,2026-12-17,1
+es-dir3-LA0005450,Agua y Residuos del Campo de Gibraltar,sociedad_mercantil,https://www.arcgisa.es,https://www.arcgisa.es/empleo.jsp,enlace en portada,2026-12-17,0
+es-dir3-LA0005476,Mancomunidad de Servicios Garachico - el Tanque,mancomunidad,https://www.garachico.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005484,Consejo Insular de Aguas de la Gomera,organismo_autonomo,https://www.aguasgomera.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0005598,Organismo Autònomo Institut del Teatre,organismo_autonomo,https://www.diba.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0005650,Patronato Municipal de Deportes,organismo_autonomo,https://www.ogijares.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005651,Patronato Municipal de Cultura,organismo_autonomo,https://www.ogijares.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005697,Escola de Música de Sant Feliu de Guíxols,organismo_local,https://www.guixols.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005698,Emissora Municipal de Sant Feliu de Guíxols,organismo_autonomo,https://www.guixols.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005700,Instituto Municipal para la Promoción de la Actividad Física y el Deportes de Las Palmas de Gran Canaria,organismo_autonomo,https://www.laspalmasgc.es,https://www.laspalmasgc.es/es/areas-tematicas/empleo/,conocida,2026-12-17,2
+es-dir3-LA0005704,Fundación Centro Europeo de Empresas e Innovación de Albacete,fundacion,https://www.ceeialbacete.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005706,Fundacion Jardin Botanico de Castilla La Mancha,fundacion,https://www.jardinbotanico-clm.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005753,"Centre Sanitari del Solsonès, Fpc",entidad_derecho_publico,https://www.cssolsones.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0005758,Pasaiako Udal Musikal Fundazioa,organismo_local,https://www.pasaia.net,,web no responde (0),2026-12-17,0
+es-dir3-LA0005759,Pasaiako Udal Euskaltegia,fundacion,https://www.pasaia.net,,web no responde (0),2026-12-17,0
+es-dir3-LA0005760,Pasaiako Zaharren Udal Egoitza,fundacion,https://www.pasaia.net,,web no responde (0),2026-12-17,0
+es-dir3-LA0005761,Consorci de Benestar Social Gironès-Salt,consorcio,https://www.cbs.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0005896,Xarxa Audiovisual Local Sl,sociedad_mercantil,https://www.laxarxa.cat,https://www.laxarxa.cat/properament/noticia/jo-tania-un-combat-en-8-assalts-el-repte-mes-personal-d-una-campiona-de-boxa-,conocida,2026-12-17,0
+es-dir3-LA0005919,Consorcio Aguas del Poniente,consorcio,https://www.aytoroquetas.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0005948,Consorcio para el Desarrollo de la Vega Sierra Elvira,consorcio,https://www.consvega.com,https://consvega.com/empleo/,conocida,2026-12-17,0
+es-dir3-LA0005962,Consorcio Servicio contra Incendios y de Salvamento Provincia de Ciudad Real,consorcio,https://www.sciscr.es,https://www.sciscr.es,conocida,2026-12-17,2
+es-dir3-LA0005995,Palacio de Congresos de Huesca S.A.,sociedad_mercantil,https://www.huesca.es,https://www.huesca.es/ayuntamiento/organizacion-administrativa/empleado-publico/oposiciones-y-oferta-publica-de-empleo,conocida,2026-12-17,4
+es-dir3-LA0006002,Consorcio para la Gestión de Residuos del Vallés Oriental,consorcio,https://www.cresidusvo.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0006007,San Martin Egoitza,organismo_local,https://www.onati.eus,https://www.xn--oati-gqa.eus/es/tramites/oferta-de-empleo-publico,enlace en portada,2026-12-17,54
+es-dir3-LA0006010,Patronato Provincial de Turismo de Zamora,organismo_autonomo,https://www.zamoradipu.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0006011,Agencia de Desarrollo Local de Santa Pola,agencia,https://www.adlsantapola.es,https://www.adlsantapola.es/es/servicios/empleo,conocida,2026-12-17,2
+es-dir3-LA0006088,Polideportivo Municipal de Derio,organismo_autonomo,https://www.deriokoudala.net,,web no responde (0),2026-12-17,0
+es-dir3-LA0006090,Centro Especial de Empleo Calamonte,organismo_autonomo,https://www.calamonte.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0006141,Serveis Ambientals del Vallès Oriental,sociedad_mercantil,https://www.savosa.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0006171,Consorci del Centre de Documentacio I Museu Tèxtil de Terrassa,consorcio,https://www.diba.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0006173,Patronato Municipal de Fiestas de Castelló de la Plana,organismo_autonomo,https://www.juntafestes.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0006174,"Consorcio Provincial para el Mantenimiento y Conservación de las Instalaciones de Agua, Saneamiento y Depuración en los Municipios de la Provincia de Málaga",consorcio,https://www.malaga.es,,web no responde (202),2026-12-17,0
+es-dir3-LA0006328,Consorcio de Residuos Solidos del Poniente Almeriense,consorcio,https://www.elejido.es,,web no responde (0),2026-12-17,3
+es-dir3-LA0006329,Patronato Municipal de Deportes,organismo_autonomo,https://www.benalupcasasviejas.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0006358,Consorcio Gestion Extinción de Incendios y Salvamiento del Poniente Almeriense,consorcio,https://www.aytoroquetas.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0006426,Lekeitioko Udal Kirol Erakundea,organismo_autonomo,https://www.lekeitio.eus,,web no responde (0),2026-12-17,0
+es-dir3-LA0006427,Centro Especial de Empleo de Valdelacalzada,organismo_publico,https://www.valdelacalzada.e,,web no responde (0),2026-12-17,0
+es-dir3-LA0006735,Patronato Municipal del Museo de Granollers,organismo_autonomo,https://www.ajuntament.granollers.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0006770,Fundación Pública Urats-Gain Z.E,fundacion,https://www.aretxabaleta.eus,https://www.aretxabaleta.eus/eu/sailak/enplegua-garapena,conocida,2026-12-17,1
+es-dir3-LA0006798,Instituto Municipal de Mercados de Barcelona,organismo_autonomo,https://www.mercatsbcn.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0006809,"Fundacion Publica Municipal ""PATRONATO CULTURAL PARERA""",fundacion,https://www.santsadurni.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0006837,Centre de Cultura Contemporània de Barcelona,organismo_local,https://www.diba.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0006838,Consorci del Patrimoni de Sitges,consorcio,https://www.diba.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0006839,Consorci de la Serralada de Marina,consorcio,https://www.diba.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0006840,"Consorci D'Estudis, Mediació I Conciliació a D'Administració Local",consorcio,https://www.diba.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0006841,Consorci del Parc Agrari del Baix Llobregat,consorcio,https://www.diba.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0006845,Centro de Día Nuestra Sra. del Castellar,organismo_autonomo,https://www.torresdeberrellen.net,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0006928,Lekeitioko Udal Kultur Erakundea,organismo_autonomo,https://www.lekeitio.eus,,web no responde (0),2026-12-17,0
+es-dir3-LA0006943,Consorcio Localret,consorcio,https://www.localret.cat,https://seu-e.cat/ca/web/localret/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal,enlace en portada,2026-12-17,29
+es-dir3-LA0007001,Consorcio para la Gestión de Residuos del Vallés Occidental,consorcio,https://www.ccvoc.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0007091,Institut Municipal de Formació Vilafranca,organismo_autonomo,https://www.vilafranca.org,https://seu.vilafranca.cat/informacio-administrativa/ofertes-de-treball,enlace en portada,2026-12-17,3
+es-dir3-LA0007118,Fundació del Castell de Calafell,fundacion,https://www.calafell.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0007119,Patronat Municipal de Turisme de Calafell,organismo_local,https://www.calafell.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0007275,Patronato de la Escuela Municipal de Musica de Ribaforada,organismo_autonomo,https://www.ribaforada.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0007281,"Sociedad Mpal. de Aparcamientos y Servicios, S.A.",sociedad_mercantil,https://www.smassa.eu,,web no responde (0),2026-12-17,0
+es-dir3-LA0007338,Fundación Deportiva Municipal,fundacion,https://www.moncada.es,https://www.moncada.es/va/noticia/ocupacio-publica,conocida,2026-12-17,55
+es-dir3-LA0007455,Consorci Universitat Internacional Menéndez Pelayo de Barcelona,consorcio,https://www.cuimpb.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0007498,Aguas de Langreo,sociedad_mercantil,https://www.fcc.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0007541,Organismo Autónomo Centro de la Tercera Edad de Castejón de Sos,organismo_autonomo,https://www.castejondesos.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0007558,Figueres de Serveis SA (FISERSA),organismo_autonomo,https://www.fisersa.cat,https://www.fisersa.cat/ca/seleccio-de-personal-2026_15.html,conocida,2026-12-17,0
+es-dir3-LA0007562,Organismo Autónomo Encargado de Gestionar la Residencia de Mayores Santa Ana,organismo_autonomo,https://www.conquista.es,https://conquista.es/empleo-ejecutado-correcta-y-satisfactoriamente-contrato-con-cargo-al-programa-de-empleo-diputacion-contrata-de-la-diputacion-provincial-de-cordoba-2026/,conocida,2026-12-17,0
+es-dir3-LA0007882,Consorcio para el Desarrollo Económico de la Vega Baja (CONVEGA),consorcio,https://www.convega.com,https://convega.com/ofertas-de-empleo/,conocida,2026-12-17,0
+es-dir3-LA0007888,Patronato Municipal de Deportes,organismo_autonomo,https://www.noain.es,https://noain.es/bolsa-de-empleo-del-ayuntamiento-del-valle-de-elorz/,conocida,2026-12-17,0
+es-dir3-LA0007900,Patronato de Cultura Etxe Zaharra,organismo_autonomo,https://www.culturanoain.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0007905,Patronato Municipal de Cultura de Zizur Mayor,organismo_autonomo,https://www.zizurmayor.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0007908,Patronato de Deportes Ardoi,organismo_autonomo,https://www.zizurmayor.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0007959,Platges de Montgat,sociedad_mercantil,https://www.montgat.cat,https://www.montgat.cat/ajuntament/organitzacio-administrativa/personal-tecnic-superior,conocida,2026-12-17,0
+es-dir3-LA0007974,Fundacion de Medios de Comunicacion Municipal de Aguimes,fundacion,https://www.aguimes.es,https://aguimes.es/empleo-3,conocida,2026-12-17,0
+es-dir3-LA0007996,Patronato Municipal de Deportes Puertollano,organismo_autonomo,https://www.pmdpuertollano.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0008181,Institut Municipal de Patrimoni Cultural de Vilanova I la Geltrú,organismo_autonomo,https://www.ipac.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0008361,"Parque Cementerio de Malaga, S.A.",sociedad_mercantil,https://www.parcemasa.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0008365,Sociedad para el Desarrollo de la Provincia de Burgos (SODEBUR),sociedad_mercantil,https://www.sodebur.es,https://sodebur.es/ofertas-de-empleo/,conocida,2026-12-17,8
+es-dir3-LA0008477,Empresa Municipal de Cementerios y Servicios Funerarios de Granada SA,sociedad_mercantil,https://www.emucesa.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0008566,Consorcio Feria del Olivo de Montoro,consorcio,https://www.feriadelolivo.es,,web no responde (500),2026-12-17,0
+es-dir3-LA0008650,Valles Oriental Television Slu,sociedad_mercantil,https://www.votv.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0008660,"Empresa Municipal de Aguas y Alcantarillado, S.A.",sociedad_mercantil,https://www.emaya.es,https://www.emaya.es/trabaja-con-nosotros/concursos-oposició/,enlace en portada,2026-12-17,0
+es-dir3-LA0008662,Sociedad Municipal de Aparcamientos y Proyectos de Palma,sociedad_mercantil,https://www.smap.palma.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0008665,Consorcio para la Gestión de Residuos Zona V5,consorcio,https://www.consorciresidus.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0008666,Consorcio de Residuos Valencia Interior,consorcio,https://www.consorciovalenciainterior.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0008687,Servicio Municipal Lagunak,organismo_autonomo,https://www.baranain.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0008714,Consorcio Urbanistico Can Filua,consorcio,https://www.staperpetua.cat,https://www.staperpetua.cat/ajuntament/oferta-publica-docupacio/borsa-de-treball-funcionament,conocida,2026-12-17,0
+es-dir3-LA0008715,Centro Atlantico de Arte Moderno,sociedad_mercantil,https://www.caam.net,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0008716,Fundación Canaria Orquesta Filarmónica,fundacion,https://www.ofgrancanaria.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0008738,"Empresa Municipal D'Aigües de Vilafranca, S.A.U.",sociedad_mercantil,https://www.aiguesdevilafranca.cat,,web no responde (302),2026-12-17,0
+es-dir3-LA0008739,"Fundació Vinseum, Museu de Les Cultures del VI de Catalunya",fundacion,https://www.vinseum.cat,,web no responde (403),2026-12-17,0
+es-dir3-LA0008740,Fundació Festa Major de Vilafranca del Penedès,fundacion,https://www.contem.es,https://www.contem.es/borsa-de-treball/,conocida,2026-12-17,1
+es-dir3-LA0008741,"Serveis Municipals de Comunicació, S.L.",sociedad_mercantil,https://www.rtvvilafranca.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0008757,Consell Iniciatives Locals per al Medi Ambient de les Comarquesgironines (CILMA),organismo_local,https://www.cilma.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0008773,Consorcio para la Gestión del Circuito Permanente de Velocidad,consorcio,https://www.circuitoalbacete.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0008919,Entidad Municipàl Dependiente del Ayuntamiento de Mostoles (EMPESA),sociedad_mercantil,https://www.mostolesdesarrollo.es,https://www.mostolesdesarrollo.es/programas-mixtos-de-empleo-formacion/,conocida,2026-12-17,0
+es-dir3-LA0009211,Instituto Provincial de Desarrollo Economico,organismo_local,https://www.cpde.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0009226,Consorcio Orquesta de Córdoba,consorcio,https://www.orquestadecordoba.org,https://orquestadecordoba.org/empleo/,conocida,2026-12-17,51
+es-dir3-LA0009275,Organismo Autónomo Insular de Gestión de Tributos,organismo_autonomo,https://www.redtributarialanzarote.es,https://redtributarialanzarote.es/empleo-publico/,conocida,2026-12-17,10
+es-dir3-LA0009277,Consorci Institut de Ciències Polítiques i Socials,consorcio,https://www.diba.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0009287,"Granollers Mercat, E.P.E.",organismo_publico,https://www.ajuntament.granollers.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0009304,Fundació Promediterrània,fundacion,https://www.palamos.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0009318,Consorcio Provincial Residuos Solidos,consorcio,https://www.zamoradipu.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0009390,"Mataró Audiovisual, E.P.E.",organismo_publico,https://www.m1tv.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0009409,OOAA Museo Archivo Ayuntamiento de Sant Andreu de Llavaneres,organismo_local,https://www.ajllvaneres.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0009410,Red Avinyó Telecomunicaciones (XAT),organismo_publico,https://www.avinyo.cat,https://www.avinyo.cat/serveis-i-tramits/processos-de-seleccio,conocida,2026-12-17,0
+es-dir3-LA0009616,Instituto Municipal de Turismo de Córdoba (IMTUR),organismo_autonomo,https://www.turismodecordoba.org,https://www.turismodecordoba.org/ofertas-de-empleo,conocida,2026-12-17,5
+es-dir3-LA0009798,Consorci Museu D'art Contemporani de Mataro,consorcio,https://www.ajmataro.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0009850,Consorcio Transversal Xarxa D'activitats Culturals,consorcio,https://www.ajmataro.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0009948,"Agencia de Desarrollo del Bidasoa, S.A. (Bidasoa Bizirik / Bidasoa Activa)",sociedad_mercantil,https://www.bidasoa-activa.com,https://www.bidasoa-activa.com/es/quienes-somos/trabaja-en-bidasoa-activa/,conocida,2026-12-17,0
+es-dir3-LA0010072,Consejo Insular de la Energía de Gran Canaria,sociedad_mercantil,https://www.energiagrancanaria.com,https://www.energiagrancanaria.com/empleo/,conocida,2026-12-17,36
+es-dir3-LA0010656,"Promocion Exterior de Lanzarote, S.A.",sociedad_mercantil,https://www.turismolanzarote.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0010669,C.Pacto. Territorial Creación de Empleo (PACTEM-NORD),consorcio,https://www.consorci.info,https://www.consorci.info/renovando-compromisos-locales-por-el-empleo.html,conocida,2026-12-17,3
+es-dir3-LA0010880,"Consorcio para la Recuperación Económica y de la Actividad de la Marina Alta ""CREAMA""",consorcio,https://www.creama.org,https://creama.org/el-taller-de-empleo-marina-alta-xv-de-creama-en-las-especialidades-de-admon-visita-las-instalaciones-de-balearia/,conocida,2026-12-17,1
+es-dir3-LA0010893,"Creacción Agencia de Emprendimiento, Innovación y Conocimiento, Sl",sociedad_mercantil,https://www.creaccio.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0010933,Fundación Canaria para el Fomento del Transporte Especial Adaptado,fundacion,https://www.fundacionpmr.es,https://fundacionpmr.es/empleo-fundacion-gran-canaria-accesible-5-convocatorias/,conocida,2026-12-17,1
+es-dir3-LA0011032,Ardepinsa,sociedad_mercantil,https://www.ardepinsa.es,https://www.ardepinsa.es/listado-definitivode-la-bolsa-de-trabajo-temporal-de-peon-ordinario/,conocida,2026-12-17,4
+es-dir3-LA0011079,"Instituto Leonés de Desarrollo Económico, Formación y Empleo  (ILDEFE)",sociedad_mercantil,https://www.ildefe.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0011105,"Aguas de Burgos, S.A.",sociedad_mercantil,https://www.aguasdeburgos.com,https://www.aguasdeburgos.com/empleo/,conocida,2026-12-17,8
+es-dir3-LA0011121,Fundación Pública para la Prestación del Servicio de Museo Municipal,fundacion,https://www.museudelsuro.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0011130,Organismo Autónomo Local Espartinas,organismo_autonomo,https://www.espartinas.es,https://www.espartinas.es/es/empleo/,conocida,2026-12-17,2
+es-dir3-LA0011206,Fundación de la Comunitat Valenciana Agencia Provincial de la Energía de Alicante,fundacion,https://www.alicantenergia.es,https://alicantenergia.es/la-agencia/ofertas-de-empleo/,conocida,2026-12-17,8
+es-dir3-LA0011207,Fundación de la Comunitat Valenciana Instituto de Ecología Litoral,fundacion,https://www.ecologialitoral.com,,web no responde (202),2026-12-17,0
+es-dir3-LA0011209,"Empresa Provincial Alicante Natura Red Ambiental de la Provincia de Alicante, S.A,.",sociedad_mercantil,https://www.alicantenatura.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0011211,"Geonet Territorial, Sau",sociedad_mercantil,https://www.geonet.es,https://www.geonet.es#empleo,conocida,2026-12-17,1
+es-dir3-LA0011249,"Autobuses de Córdoba, S.A.M. (AUCORSA)",sociedad_mercantil,https://www.aucorsa.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0011259,"Coressa (Corporació d'empreses i Serveis de Sant Boi, S.A.)",sociedad_mercantil,https://www.coressa.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0011260,Desarrollo Urbanístico de el Ejido,sociedad_mercantil,https://www.elejido.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0011261,Igualssom Srl,sociedad_mercantil,https://www.coressa.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0011262,CLAUS SA,sociedad_mercantil,https://www.coressa.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0011264,Acosol. Mancomunidad de Municipios de la Costa del Sol Occidental,sociedad_mercantil,https://www.acosol.es,https://www.acosol.es/ofertas-empleo/,conocida,2026-12-17,23
+es-dir3-LA0011414,Instituto Municipal de Promoción y Fomento del Ayuntamiento de Puerto Real,organismo_autonomo,https://www.puertoreal.es,https://puertoreal.es/atencion-a-la-ciudadania/servicios-municipales/recursos-humanos/,conocida,2026-12-17,4
+es-dir3-LA0011418,Gestion Integral del Agua de Huelva,organismo_autonomo,https://www.giahsa.com,https://www.giahsa.com/web/giahsa/transparencia/ofertas-de-empleo,conocida,2026-12-17,101
+es-dir3-LA0011450,Entidad Pública Empresarial de Gestión de Empresas y Servicios Públicos del Ayuntamiento de Candelaria,entidad_publica_empresarial,https://www.candelaria.es,https://www.candelaria.es/pagina-principal-empleo-publico/,conocida,2026-12-17,1
+es-dir3-LA0011451,Viviendas y Servicios Municipales de Candelaria Slu,sociedad_mercantil,https://www.candelaria.es,https://www.candelaria.es/pagina-principal-empleo-publico/,conocida,2026-12-17,1
+es-dir3-LA0011452,Serveis Ambientals de Castelldefels,sociedad_mercantil,https://www.sac.es,https://www.sac.es/ofertes-de-treball/ofertes-de-treball.html,conocida,2026-12-17,0
+es-dir3-LA0011520,Consorcio para a Xestión Do Ciclo Urbano Da Auga Do Louro,consorcio,https://www.consorciodolouro.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0011522,Instituto Municipal de Empleo y Promoción Económica,organismo_autonomo,https://www.ayto-alcorcon.es,https://www.ayto-alcorcon.es/es/concejalia-de-formacion-y-empleo,enlace en portada,2026-12-17,0
+es-dir3-LA0011566,"El Vendrell Comunicació, Slm",sociedad_mercantil,https://www.rtvelvendrell.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0011568,"Aigües del Vendrell, S.A.",sociedad_mercantil,https://www.aiguesdetomovi.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0011569,Prosceni el Vendrell Slm,sociedad_mercantil,https://www.elvendrell.net,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0011622,Entitat Pública Empresarial Local Nostraigua,organismo_publico,https://www.nostraigua.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0011756,Aguas Municipales de Jávea S.A.U.,sociedad_mercantil,https://www.amjasa.com,https://amjasa.com/amjasa-ampliara-su-plantilla-a-traves-de-una-oferta-publica-de-empleo,conocida,2026-12-17,1
+es-dir3-LA0012040,Agrupación Europea de Cooperación Territorial León-Bragança,organismo_publico,https://www.dipuleon.es,https://www.dipuleon.es/anuncios-y-convocatorias/empleo/,conocida,2026-12-17,10
+es-dir3-LA0012220,Patronato San Marcos,organismo_autonomo,https://www.beasdesegura.es,https://www.beasdesegura.es/blog/2026/08/12/bases-de-seleccion-de-personal-laboral-fijo-de-una-plaza-de-monitor-a-de-turismo/,conocida,2026-12-17,3
+es-dir3-LA0012240,"Spm Promociones Municipales de Sant Cugat del Vallèss,.A.",sociedad_mercantil,https://www.promusa.cat,,web no responde (403),2026-12-17,0
+es-dir3-LA0012266,Patronato Municipal de Turismo de L'ampolla,organismo_autonomo,https://www.ampolla.cat,https://www.ampolla.cat/lajuntament/juntes-de-govern-local,conocida,2026-12-17,0
+es-dir3-LA0012286,Consorci Segre- Rialb,consorcio,https://www.segrerialb.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0012300,Premià Serveis Muncipals S.L.U.,sociedad_mercantil,https://www.premiadema.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0012320,Poble Net Serveis Municipals de Neteja i Manteniment S.L.,sociedad_mercantil,https://www.elpoblenoudebenitatxell.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0012626,Pompiers Emergencias Slu,sociedad_mercantil,https://www.pompiers.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0012627,Consorcio Transfronterizo Bidasoa Txingudi,consorcio,https://www.bidasoa-activa.com,https://www.bidasoa-activa.com/es/quienes-somos/trabaja-en-bidasoa-activa/,conocida,2026-12-17,0
+es-dir3-LA0012673,Fundació Privada Hospital de Sant Jaume i Santa Magdalena de Mataró,fundacion,https://www.fundaciohospital.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0012674,"Empresa Malagueña de Transporte, S.A.M.",sociedad_mercantil,https://www.emtsam.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0012680,"Empresa Municipal de Aguas de Málaga, S.A.",sociedad_mercantil,https://www.emasa.es,https://www.emasa.es/oferta-publica,conocida,2026-12-17,15
+es-dir3-LA0012689,"Sociedad de Gestión de Recursos Municipales de Moya, S.L.",sociedad_mercantil,https://www.villademoya.es,https://empleo.villademoya.es,conocida,2026-12-17,0
+es-dir3-LA0012691,Aparcamientos Despí SA  (Adsa),sociedad_mercantil,https://www.ad-sa.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0012692,Servicios Ambientales Val D'aran (SAVA),sociedad_mercantil,https://www.aran.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0012725,"Sociedad Mercantil Escuelas Artísticas Villa de Moya, S.L.",sociedad_mercantil,https://www.villademoya.es,https://empleo.villademoya.es,conocida,2026-12-17,0
+es-dir3-LA0012760,"Sociedad Municipal de Viviendas de Málaga, S.L.",sociedad_mercantil,https://www.malaga.eu,,web no responde (0),2026-12-17,0
+es-dir3-LA0012940,Universidad Popular Helenides de Salmanina,fundacion,https://www.casardecaceres.com,https://www.casardecaceres.com/secciones_1/economia_hacienda_empleo_turismo_y_medio_ambiente_1627,conocida,2026-12-17,0
+es-dir3-LA0012942,Patronato Municipal de Turismo de la Cerdanya,organismo_autonomo,https://www.cerdanya.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0013016,Consorci de Pobles Menuts Dels Ports,consorcio,https://www.castellfort.es,https://www.castellfort.es/es/empleo,conocida,2026-12-17,0
+es-dir3-LA0013018,"Sociedad de Desarrollo de Santa Cruz de Tenerife, S.A.U.",sociedad_mercantil,https://www.sociedad-desarrollo.com,https://sociedad-desarrollo.com/empleo/,conocida,2026-12-17,5
+es-dir3-LA0013023,"Pla de Besòs, S.A.",sociedad_mercantil,https://www.sant-adria.net,,web no responde (0),2026-12-17,0
+es-dir3-LA0013025,"Estacionaments Urbans de Sant Adrià de Besos, Sau",sociedad_mercantil,https://www.eusab.net,https://eusab.net/treballa-amb-nosaltres/,conocida,2026-12-17,8
+es-dir3-LA0013136,"Lloret Futur, S.A.",sociedad_mercantil,https://www.lloret.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0013142,"Consorcio de Residuos Plan Zonal 5, Área de Gestión V4",consorcio,https://www.conriv.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0013203,Aguas de Ceuta Empresa Municipal SA,sociedad_mercantil,https://www.acemsa.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0013204,Aparcamientos Municipales y Gestion Vial de Ceuta SA,sociedad_mercantil,https://www.amgevicesa.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0013205,Empresa Municipal de la Vivienda de Ceuta SA,sociedad_mercantil,https://www.emvicesa.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0013207,Obras Infraestructuras y Medio Ambiente de Ceuta Sau,sociedad_mercantil,https://www.obimasa.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0013208,Parque Marítimo del Mediterráneo Sa,sociedad_mercantil,https://www.parquemaritimo.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0013209,Procesa Sociedad de Desarrollo de Ceuta,sociedad_mercantil,https://www.procesa.es,https://procesa.es/empleo-y-formacion/,conocida,2026-12-17,0
+es-dir3-LA0013210,Puerta de África SA,sociedad_mercantil,https://www.ceutapuertadeafrica.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0013211,Radio Television Ceuta Sau,sociedad_mercantil,https://www.rtvce.es,https://www.rtvce.es/actualidad/sociedad/ccoo-solicita-ciudad-reforzar-dotacion-personal-servicio-emergencias-112/20261204114858105531.html,conocida,2026-12-17,2
+es-dir3-LA0013213,Entidad Pública Empresarial Tudela-Cultura,entidad_publica_empresarial,https://www.tudela.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0013293,"Prat Comunicació, S.L.",sociedad_mercantil,https://www.elpratcomunicacio.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0013353,"Empresa Municipal de Recaudación de San Bartolomé de Tirajana, S.A.",sociedad_mercantil,https://www.emursa.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0013382,Aguas de Guadix S.A.,sociedad_mercantil,https://www.aguasdeguadix.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0013416,"Sociedad Municipal del Suelo y Vivienda de Valladolids,.L.",sociedad_mercantil,https://www.smviva.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0013458,"Empresa Municipal de Suelo y Vivienda, S.L.",sociedad_mercantil,https://www.lalinea.es,https://lalinea.es/instituto-municipal-de-empleo-y-formacion/,conocida,2026-12-17,0
+es-dir3-LA0013479,Tugasa Turismo Gaditano,entidad_publica_empresarial,https://www.tugasa.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0013534,Manresana de Equipamientos  Escènics S.L.,sociedad_mercantil,https://www.mees.cat,https://www.mees.cat/corporatiu/treballa-amb-nosaltres,conocida,2026-12-17,16
+es-dir3-LA0013573,Sociedad Municipal Zaragoza Vivienda S.L.U.,sociedad_mercantil,https://www.zaragozavivienda.es,https://www.zaragozavivienda.es/M13_OFERTAS-EMPLEO/index.asp,conocida,2026-12-17,5
+es-dir3-LA0013574,Zaragoza Cultural S.A.U.,sociedad_mercantil,https://www.zaragozacultural.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0013575,Zaragoza Deporte S.A.U.,sociedad_mercantil,https://www.zaragozadeporte.com,https://www.zaragozadeporte.com/Empleo,conocida,2026-12-17,8
+es-dir3-LA0013628,Aguas de Blanes SA,sociedad_mercantil,https://www.aiguesdeblanes.cat,https://aiguesdeblanes.cat/cat/convocatories-de-seleccio-de-personal.html,conocida,2026-12-17,35
+es-dir3-LA0013631,Entidad Publica Empresarial Local Cugat.Cat(epel. Cugat.Cat).,entidad_publica_empresarial,https://www.cugat.cat,https://www.cugat.cat/podcasts/autentics/,conocida,2026-12-17,1
+es-dir3-LA0013632,Fundación Canaria de las Artes Escénicas y de la Música de Gran Canaria,fundacion,https://www.teatrocuyas.com,https://teatrocuyas.com/procesos-selectivos/,enlace en portada,2026-12-17,2
+es-dir3-LA0013736,"Comaigua Sl,",sociedad_mercantil,https://www.baixcamp.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0013778,Fundacion Salamanca Ciudad de Cultura y Saberes,fundacion,https://www.ciudaddecultura.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0013873,Consorcio Gestión de Residuos Urbanos de Osona,consorcio,https://www.ccosona.cat,https://www.ccosona.cat/el-consell/treballa-amb-nosaltres,conocida,2026-12-17,0
+es-dir3-LA0013877,"Recogida de Residuos de Osona, Sl",sociedad_mercantil,https://www.ccosona.cat,https://www.ccosona.cat/el-consell/treballa-amb-nosaltres,conocida,2026-12-17,0
+es-dir3-LA0014008,Toninaina,fundacion,https://www.incaciutat.com,https://incaciutat.com/tae-control-intern,conocida,2026-12-17,3
+es-dir3-LA0014293,E.P.E. de Serveis i Obres,entidad_publica_empresarial,https://www.nostreserveis.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0014440,"Institución Ferial de Canarias, Infecar",organismo_publico,https://www.infecar.es,https://infecar.es/trabaja-con-nosotros/,conocida,2026-12-17,1
+es-dir3-LA0014441,"Sociedad de Promoción Económica de Gran Canaria, Spegc",sociedad_mercantil,https://www.spegc.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0014694,Font del Ferro S.L.,sociedad_mercantil,https://www.fontdelferro.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0014697,"Depuradoras de Osona, Sl",sociedad_mercantil,https://www.depuradoresosona.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0015017,Mataderos Insulares de Gran Canaria S.L.U.,sociedad_mercantil,https://www.mataderograncanaria.com,https://mataderograncanaria.com/departamento-de-recursos-humanos/,conocida,2026-12-17,0
+es-dir3-LA0015033,Consorcio de Residuos de Gipuzkoa,consorcio,https://www.ghk.eus,,web no responde (0),2026-12-17,0
+es-dir3-LA0015034,"Consorcio de Residuos de Gipuzkoa, S.A.U.",consorcio,https://www.ghk.eus,,web no responde (0),2026-12-17,0
+es-dir3-LA0015041,Genera Mijtà Propi Ripollet Sl,sociedad_mercantil,https://www.ripolletgenera.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0015190,Instituto Zubiaurre-Elkargune,organismo_local,https://www.elkarguneazkoitia.eus,,web no responde (0),2026-12-17,0
+es-dir3-LA0015191,Residencia San Jose,fundacion,https://www.azkoitia.eus,https://www.azkoitia.eus/udala/lan-eskaintza,conocida,2026-12-17,1
+es-dir3-LA0015313,O.A.L. RESIDENCIA TERCERA EDAD DAROCA,organismo_autonomo,https://www.daroca.es,https://daroca.es/ayuntamiento/servicios-municipales/agencia-de-empleo-y-desarrollo-local/,conocida,2026-12-17,1
+es-dir3-LA0015746,"Neteja, Manteniment i Servicis de Mislata S.A.",sociedad_mercantil,https://www.nemasa.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0015766,Entidad Pública Empresarial Agramunt Serveis,entidad_publica_empresarial,https://www.agramunt.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0015855,"Mogoda Serveis, Sam",sociedad_mercantil,https://www.staperpetua.cat,https://www.staperpetua.cat/ajuntament/oferta-publica-docupacio/borsa-de-treball-funcionament,conocida,2026-12-17,0
+es-dir3-LA0016026,Empresa Municipal de Suelo y Vivienda de Toledo,sociedad_mercantil,https://www.emvtoledo.net,,web no responde (0),2026-12-17,0
+es-dir3-LA0016055,Fundació Castell de Capdepera,fundacion,https://www.ajcapdepera.net,https://www.ajcapdepera.net/ca/ofertes-de-treball,conocida,2026-12-17,0
+es-dir3-LA0016375,Promocions Municipals Santjustenques S.A.,sociedad_mercantil,https://www.promunsa.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0016435,Consorcio Escolar Junta Económica de Centros Escolares de Campezo,consorcio,https://www.campezo.eus,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0016555,Sociedad para el Desarrollo de las Comunicaciones de Gran Canaria,sociedad_mercantil,https://www.sodetegc.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0016855,Residencia Municipal de Castro-Urdiales,organismo_autonomo,https://www.castro-urdiales.net,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0017495,"Aigües de Montblanc, Sl",sociedad_mercantil,https://www.aiguamontblanc.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0017535,Museo de Herramientas Antiguas del Campo y de Oficios Tradicionales de Campllong,organismo_autonomo,https://www.campllong.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0017695,"Promocions Econòmiques Valls, SA",sociedad_mercantil,https://www.provalls.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0017955,"Ferrocarril Metropolità de Barcelona, S.A.",sociedad_mercantil,https://www.tmb.cat,https://www.tmb.cat/ca/treball-i-practiques/estat-processos-seleccio,conocida,2026-12-17,31
+es-dir3-LA0018515,Hub Empresa Municipal de San Fernando Mp S.A.,sociedad_mercantil,https://www.esisa.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0018955,Prat Espais Slu,sociedad_mercantil,https://www.pratespais.com,https://www.pratespais.com/ca/ofertes-de-treball,conocida,2026-12-17,12
+es-dir3-LA0019435,"Aguas de Mataró, SA",sociedad_mercantil,https://www.aiguesmataro.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0019955,Consorcio Sierra Nevada Vega Sur,consorcio,https://www.sierranevadavegasur.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0020275,Patronato Nuestra Señora de Guadalupe,organismo_autonomo,https://www.almazan.es,https://almazan.es/informacion-municipal/empleo,conocida,2026-12-17,2
+es-dir3-LA0020355,"Comu Sant Quirze del Vallès, Sl",sociedad_mercantil,https://www.santquirzevalles.cat,https://www.santquirzevalles.cat/ajuntament/treballa-a-lajuntament/oferta-ocupacio-publica,conocida,2026-12-17,0
+es-dir3-LA0020615,"Societat Urbanística Metropolitana de Rehabilitació i Gestió, SA (REGESA)",sociedad_mercantil,https://www.regesa.cat,https://www.regesa.cat/amb/administracio-metropolitana/empleatspublics-i-retribucions/indicadors-d-ocupacio-publica.html,enlace en portada,2026-12-17,5
+es-dir3-LA0020776,Set-Comunicació,organismo_autonomo,https://www.ser.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0020795,Urduliz Urbanismo Sozietatea,sociedad_mercantil,https://www.urduliz.eus,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0020796,Uribekostako Behargintza,sociedad_mercantil,https://www.urkobe.net,https://www.urkobe.net/empleo-publico.php?lang=eu,enlace en portada,2026-12-17,0
+es-dir3-LA0020855,Consorci de L'habitatge de L'àrea Metropolitana de Barcelona,consorcio,https://www.amb.cat,https://www.amb.cat/web/amb/administracio-metropolitana/empleatspublics-i-retribucions/indicadors-d-ocupacio-publica.html,enlace en portada,2026-12-17,5
+es-dir3-LA0020938,Patronato Escuela Municipal de Musica,organismo_autonomo,https://www.morella.net,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0020955,Empresa de Servicios de Paiporta Espai,entidad_publica_empresarial,https://www.paiporta.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0021215,Onaigua,organismo_publico,https://www.ccosona.cat,https://www.ccosona.cat/el-consell/treballa-amb-nosaltres,conocida,2026-12-17,0
+es-dir3-LA0021615,Concejo de Artica,organismo_local,https://www.berrioplano.es,https://www.berrioplano.es/ayuntamiento/empleo-publico/,enlace en portada,2026-12-17,49
+es-dir3-LA0022175,"Empresa Municipal de Distribución de Energia Eléctrica de Ponts, Sl",sociedad_mercantil,https://www.ponts.cat,https://www.ponts.cat/millenari-st-pere/memoria-col-lectiva-record-personal,conocida,2026-12-17,0
+es-dir3-LA0022195,"Ponts Comercializadora Municipal de Distribución de Energía Eléctrica, Slu",sociedad_mercantil,https://www.ponts.cat,https://www.ponts.cat/millenari-st-pere/memoria-col-lectiva-record-personal,conocida,2026-12-17,0
+es-dir3-LA0022276,Entidad Ferial de Zafra,otro_ente_publico,https://www.zafra.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0022395,"Molivers Societat Municipal, SL",sociedad_mercantil,https://www.molivers.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0022655,Saneamientos de Córdoba S.A.,sociedad_mercantil,https://www.sadeco.es,https://www.sadeco.es/sadeco/empleo/,conocida,2026-12-17,4
+es-dir3-LA0022818,Oficina Técnica de Urbanismo y Desarrollo Territorial Sostenible,otro_ente_publico,https://www.mancomunidadvalledelalagon.es,https://www.mancomunidadvalledelalagon.es/empleo-publico,conocida,2026-12-17,2
+es-dir3-LA0023137,"Mercats de Tarragona, S.A.",sociedad_mercantil,https://www.mercatsdetarragona.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0023215,Empresa de Servicios Municipales de Alcorcón,sociedad_mercantil,https://www.esmasaalcorcon.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0023316,"Empresa Municipal de Vivienda, Suelo y Equipamiento de Sevilla SA",sociedad_mercantil,https://www.emvisesa.org,https://www.emvisesa.org/conocenos/oferta-publica-de-empleo/,enlace en portada,2026-12-17,1
+es-dir3-LA0023676,Energias de Panticosa SL,sociedad_mercantil,https://www.energiasdepanticosa.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0023677,Energias de Panticosa Comercialziaodra SL,sociedad_mercantil,https://www.energiasdepanticosa.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0024135,"Fomento de la Rehabilitación Urbana de Manresa, SA",sociedad_mercantil,https://www.forumsa.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0024495,"TECSAL, SA",sociedad_mercantil,https://www.tecsalsa.cat,https://tecsalsa.cat/treballa-amb-nosaltres/,conocida,2026-12-17,44
+es-dir3-LA0024615,Patronat de les Completes del Santíssim Misteri de Cervera,organismo_autonomo,https://www.cerverapaeria.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0024695,Empresa Municipal de Aguas de Córdoba S.A.,sociedad_mercantil,https://www.emacsa.es,https://emacsa.es/ofertas-de-empleo/,conocida,2026-12-17,8
+es-dir3-LA0024795,Patronato Municipal Residencia de Ancianos el Perpetuo Socorro,organismo_autonomo,https://www.mirafloresdelasierra.es,https://www.mirafloresdelasierra.es/informacion-de-interes/empleo-publico/,conocida,2026-12-17,200
+es-dir3-LA0024915,Sociedad Municipal de Turismo y Promoción de Olmedo,sociedad_mercantil,https://www.olmedo.gob.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0024975,"Vilassar de Dalt Aigües, Epel - Vida",entidad_publica_empresarial,https://www.vilassardedalt.cat,https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/processos-seleccio-de-personal,conocida,2026-12-17,68
+es-dir3-LA0025295,Instituto de la Juventud de Menorca,entidad_publica_empresarial,https://www.injovemenorca.com,https://www.injovemenorca.com/Publicacions/llistat.aspx?tipo=07&portada=SI&menu=Treballar,conocida,2026-12-17,5
+es-dir3-LA0025733,"Societat Municipal d'Aigües de Moià, SA",sociedad_mercantil,https://www.aiguesmoia.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0026155,"Llinars Cultural, SL",sociedad_mercantil,https://www.llinarsdelvalles.cat,https://www.llinarsdelvalles.cat/ajuntament/lajuntament/organitzacio-de-lajuntament/personal-de-lajuntament,conocida,2026-12-17,0
+es-dir3-LA0026355,"Bressolgramenet, S.A.",sociedad_mercantil,https://www.gramenet.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0026356,"Serveis Municipals Sant Quirze, SL",sociedad_mercantil,https://www.sqvaigua.cat,https://sqvaigua.cat/contractacio/treballa-amb-nosaltres/,conocida,2026-12-17,1
+es-dir3-LA0026475,Residència Josep Baulida,organismo_autonomo,https://www.hrbaulida.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0026495,Gestion Municipal de Servicios de Guijuelo SL,sociedad_mercantil,https://www.guijuelo.es,https://www.guijuelo.es/bolsa-de-empleo-municipal/,conocida,2026-12-17,0
+es-dir3-LA0026635,Patronato Centro Cultural Teatro Prendes,organismo_autonomo,https://www.ayto-carreno.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0026998,Zuera de Gestion Local S.A.,sociedad_mercantil,https://www.zueradegestion.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0027320,Consorci Per al Desenvolupament del Baix Ebre I Montsià,consorcio,https://www.leader.cat,https://www.leader.cat,enlace en portada,2026-12-17,0
+es-dir3-LA0029098,"Empresa Municipal de Turismo de Santander, M.P., S.A.",sociedad_mercantil,https://www.santanderdestino.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0029178,"Societat Municipal de Distribució Elèctrica de Llavorsí, SL",sociedad_mercantil,https://www.smdellavorsi.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0029220,Consorcio Rector del Centro Asociado de la UNED en Ceuta,consorcio,https://www.ceuta.uned.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0029338,Patronato Municipal Escuela de Música Juan Francés de Iribarren,organismo_autonomo,https://www.sanguesa.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0029438,Consorcio para el Tratamiento y Reciclado de Residuos Urbanos en la Provincia de Soria,consorcio,https://www.soria.es,https://www.soria.es/empleo-publico/,enlace en portada,2026-12-17,42
+es-dir3-LA0029498,"Aigües del Prat, S.A.",sociedad_mercantil,https://www.aiguesdelprat.cat,https://www.aiguesdelprat.cat/ofertes-de-treball,conocida,2026-12-17,82
+es-dir3-LA0029619,Surposa,sociedad_mercantil,https://www.surposa.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0030218,"Empresa Pública de Vivienda, Suelo y Equipamientos, S.L.",sociedad_mercantil,https://www.ayuntamientodebaza.es,https://ayuntamientodebaza.es/c-i-gobernacion-y-personal/,conocida,2026-12-17,0
+es-dir3-LA0030498,Personas y Ciudad S.A.U.,sociedad_mercantil,https://www.personasyciudad.es,https://www.personasyciudad.es/empleo/,conocida,2026-12-17,0
+es-dir3-LA0030658,Asociacion de Ciudades de la Ruta Betica Romana,fundacion,https://www.beticaromana.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0030958,Oficina Técnica de Urbanismo y Desarrollo Territorial Sostenible,fundacion,https://www.riveradefresnedosa.es,https://www.riveradefresnedosa.es/ofertas-de-empleo,conocida,2026-12-17,8
+es-dir3-LA0031158,"Empresa Mixta de Aguas de Altafulla, SA",sociedad_mercantil,https://www.aiguesaltafulla.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0031478,Organismo Autónomo Patronato de Pisos Tutelados para la Tercera Edad de la Mancomunidad de Servicios Generales de Malerreka,organismo_autonomo,https://www.malerreka.eus,,web no responde (0),2026-12-17,0
+es-dir3-LA0031578,Empresa Municipal del Suelo y de la Vivienda de San Roque S.A.,sociedad_mercantil,https://www.sanroque.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0031678,Organismo Autónomo para la Gestión del Suministro de Agua en Alta de la Mancomunidad de Servicios Generales de Malerreka,organismo_autonomo,https://www.malerreka.eus,,web no responde (0),2026-12-17,0
+es-dir3-LA0032098,"Limpieza de Málaga, S.A.M.",sociedad_mercantil,https://www.limpiezademalaga.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0032478,Promoció I Desenvolupament de Forcall Slu,sociedad_mercantil,https://www.forcall.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0032479,"Empresa Municipal de Suelo, Vivienda y Servicios de Cabanillas del Campo, S.A.",sociedad_mercantil,https://www.suvicasa.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0032699,Empresa Pública de Servicios del Ayuntamiento de los Realejos S.L,sociedad_mercantil,https://www.losrealejos.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0032704,Entidade Pública Empresarial Augas de Ames Epel,organismo_publico,https://www.augasdeames.gal,https://www.augasdeames.gal/oep-gl.html,conocida,2026-12-17,3
+es-dir3-LA0032879,Aigües de Cullera Proyectos Estratégicos,sociedad_mercantil,https://www.aiguescullera.es,https://www.aiguescullera.es/empleo,conocida,2026-12-17,0
+es-dir3-LA0033219,Orientacion y Asesoramiento Local de Huetor Tajar,organismo_autonomo,https://www.oalhuetortajar.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0033379,Teumo Serveis Publics S.L.,sociedad_mercantil,https://www.teumoserveis.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0033399,"Chiclana Natural, S.A.",sociedad_mercantil,https://www.chiclananatural.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0033459,Fundación Llar de la Gent Gran de Montmeló,fundacion,https://www.montmelo.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0033462,Fundació Llar de la Gent Gran de Montmeló,fundacion,https://www.montmelo.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0033540,Fundación Canaria Ciudad de Gáldar,fundacion,https://www.galdar.es,https://www.galdar.es/empleo/,conocida,2026-12-17,0
+es-dir3-LA0033620,"Brg, Serveis, Mp., Slu",sociedad_mercantil,https://www.brgserveis.cat,https://brgserveis.cat/empresa/treballa-amb-nosaltres-2/,conocida,2026-12-17,2
+es-dir3-LA0033859,"Aguas Torrelavega, S.A",sociedad_mercantil,https://www.aguastorrelavega.com,https://aguastorrelavega.com/category/oferta-publica-de-empleo-division-aguas-torrelavega/,conocida,2026-12-17,18
+es-dir3-LA0033999,"Organismo Autónomo ""SOINU ATADIA""",organismo_autonomo,https://www.leioa.eus,,web no responde (0),2026-12-17,0
+es-dir3-LA0034439,Residencia Local Santa María de Cabañas,organismo_local,https://www.residencia.laalmunia.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0034479,Organismo Autónomo Residencia Fundación Magallón Social,fundacion,https://www.magallon.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0034559,Auxiliar de Servicios de Pinto Sau,sociedad_mercantil,https://www.aserpinto.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0034781,Corporación de Empresas Municipales de Sevilla,sociedad_mercantil,https://www.desevilla.org,,web no responde (0),2026-12-17,0
+es-dir3-LA0034782,Fundación contra el Terrorismo y la Violencia Alberto Jiménez Becerril,fundacion,https://www.sevilla.org,https://www.sevilla.org/servicios/empleo,conocida,2026-12-17,0
+es-dir3-LA0034799,"Limpieza y Mantenimiento de Carmona, Slu",sociedad_mercantil,https://www.limancar.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0034939,Servicio de Gestión Medioambiental de Orihuela S.L.,sociedad_mercantil,https://www.ecoplanservicios.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0034940,Roche Sociedad Anónima Municipal (ROSAM),sociedad_mercantil,https://www.rosam.es,https://rosam.es/category/empleopublico/,conocida,2026-12-17,0
+es-dir3-LA0035099,Uryula Historica S.L,sociedad_mercantil,https://www.uryula.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0035100,Orihuela Cultural S.L.U,sociedad_mercantil,https://www.orihuelacultural.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0035240,Patronato Deportivo Municipal Madridejos,organismo_autonomo,https://www.madridejos.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0035241,Patronato Municipal Cultura y Turismo de Madridejos,organismo_autonomo,https://www.madridejos.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0035559,Necropolis de Valladolid Nevasa S.A.,sociedad_mercantil,https://www.nevasa.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0035779,Sociedad Municipal para el Desarrollo Económico de Bollullos de la Mitación Sodemi,sociedad_mercantil,https://www.bollullosm.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0036039,Fundació Turisme I Fires de Manresa,fundacion,https://www.firamanresa.com,,web no responde (0),2026-12-17,0
+es-dir3-LA0036311,"Agencia para la Renovacion Urbana de la Bahia de Pasaia Badia Berri, S.A.",sociedad_mercantil,https://www.oarsoaldea.eus,https://www.oarsoaldea.eus/oarsolan_enplegu_inklusiorako_zentroa,conocida,2026-12-17,0
+es-dir3-LA0036400,Patronato Municipal de la Vivienda,organismo_autonomo,https://www.alhaurinelgrande.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0036401,"Organismo Autónomo Desarrollo Local ""Fahala""",organismo_autonomo,https://www.alhaurinelgrande.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0036539,Empresa Mixta de Abastecimiento y Saneamiento de los Municipios de la Laguna y Tacoronte,sociedad_mercantil,https://www.teidagua.es,,web no responde (0),2026-12-17,0
+es-dir3-LA0036559,Mijas Comunicación,sociedad_mercantil,https://www.mijascomunicacion.com,https://www.mijascomunicacion.com/bolsa-de-empleo/,conocida,2026-12-17,5
+es-dir3-LA0036739,Consorcio Udalbiltza,consorcio,https://www.udalbiltza.eus,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0037059,Fundación Guíxols Surís,fundacion,https://www.fgsuris.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0037359,"Servicios Comunitarios de Molina, S.A",sociedad_mercantil,https://www.sercomosa.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0037360,Astizko Kobak S.L.-Cuevas de Astitz S.L.,sociedad_mercantil,https://www.mendukilo.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0037519,Organisme Autònom Ràdio Tordera,organismo_local,https://www.radiotordera.cat,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0037779,Ctv - Centro de Transporte de Vitoria,sociedad_mercantil,https://www.ctv.eus,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0037919,Empresa Municipal Bellver S.A.,sociedad_mercantil,https://www.santllorenc.cat,,web no responde (0),2026-12-17,0
+es-dir3-LA0038059,Mercados Centrales de Abastecimiento de Alicante S.A.,sociedad_mercantil,https://www.mercalicante.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-LA0038060,"Servicios Públicos de la Ribera, S.A.U.",sociedad_mercantil,https://www.mancoribera.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-U00000001,Conferencia de Rectores de las Universidades Españolas,sociedad_mercantil,https://www.crue.org/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-U00100001,Universidad de Alicante,universidad,https://www.ua.es,https://web.ua.es/es/ua-trabaja/trabaja-en-la-ua.html,conocida,2026-12-17,7
+es-dir3-U00200001,Universidad de Extremadura,universidad,https://www.unex.es,https://vrinvestigacion.unex.es/acreditacion-hrs4r/,enlace en portada,2026-12-17,1
+es-dir3-U00300001,Universidad de las Illes Balears,universidad,https://www.uib.cat,https://www.uib.cat/cerca/personal-docent/,enlace en portada,2026-12-17,0
+es-dir3-U00400001,Universidad de Barcelona,universidad,https://web.ub.edu/web/ub/,https://web.ub.edu/recursos#formacio,enlace en portada,2026-12-17,1
+es-dir3-U00500001,Universidad de Cádiz,universidad,https://www.uca.es,https://www.uca.es/noticia/la-uca-trabaja-en-peru-para-transformar-los-residuos-de-la-maricultura-en-nuevos-recursos-productivos/,enlace en portada,2026-12-17,0
+es-dir3-U00600001,Universidad de Córdoba,universidad,https://www.uco.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-U00700001,Universidad de Santiago de Compostela,universidad,https://www.usc.gal/gl,https://www.usc.gal/en/services/area/career-guidance-and-employment,conocida,2026-12-17,2
+es-dir3-U00800001,Universidad de Granada,universidad,https://www.ugr.es,https://www.ugr.es/visitantes/empleo,conocida,2026-12-17,2
+es-dir3-U00900001,Universidad de León,universidad,https://www.unileon.es/,https://www.unileon.es/personal/ptgas,conocida,2026-12-17,3
+es-dir3-U01000001,Universidad Complutense de Madrid,universidad,https://www.ucm.es,https://www.ucm.es/empleo-ucm,conocida,2026-12-17,8
+es-dir3-U01100001,Universidad de Málaga,universidad,https://www.uma.es/,https://www.uma.es/micrositios/relaciones-internacionales/eventos/movilidad-erasmus-ka171-para-personal-uma-pdiptgas/,conocida,2026-12-17,1
+es-dir3-U01200001,Universidad de Murcia,universidad,https://www.um.es/,https://www.um.es/es/web/universidad/organos-de-gobierno/organos-de-representacion-del-personal,conocida,2026-12-17,1
+es-dir3-U01300001,Universidad de Oviedo,universidad,https://www.uniovi.es/,https://www.uniovi.es/vive/empleo,conocida,2026-12-17,0
+es-dir3-U01400001,Universidad de Salamanca,universidad,https://www.usal.es/,https://www.usal.es/practicas-externas-empleo,conocida,2026-12-17,0
+es-dir3-U01500001,Universidad de la Laguna,universidad,https://www.ull.es/,https://www.ull.es/personal-administracion-servicios,conocida,2026-12-17,3
+es-dir3-U01600001,Universidad de Cantabria,universidad,https://www.unican.es,https://www.unican.es/transparencia/resultados-obtenidos/empleabilidad-e-insercion-laboral,conocida,2026-12-17,23
+es-dir3-U01700001,Universidad de Sevilla,universidad,https://www.us.es/,https://www.us.es/estudiar/practicas-empleo,conocida,2026-12-17,2
+es-dir3-U01800001,Universitat de València (Estudi General),universidad,https://www.uv.es/,https://www.uv.es/uvweb/universitat/ca/agenda-uv/campanya-vacunacio-2026-27-dirigida-personal-uv-grip-estacional-1285851282125/Esdeveniment.html?id=1286506193064,conocida,2026-12-17,2
+es-dir3-U01900001,Universidad de Valladolid,universidad,https://www.uva.es/,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-U02000001,Universidad del País Vasco/Euskal Herriko Unibertsitatea,universidad,https://www.ehu.eus/eu/,,web no responde (0),2026-12-17,0
+es-dir3-U02100001,Universidad de Zaragoza,universidad,https://unizar.es/,https://universa.unizar.es,conocida,2026-12-17,0
+es-dir3-U02200001,Universidad Autónoma de Barcelona - Uab,universidad,https://www.uab.cat,https://www.uab.cat/web/personal-uab-1345469070817.html,conocida,2026-12-17,3
+es-dir3-U02300001,Universidad Autónoma de Madrid,universidad,https://www.uam.es,https://www.uam.es/uam/vida-universitaria/representacion-personal,conocida,2026-12-17,0
+es-dir3-U02400001,Universidad Politécnica de Cataluña,universidad,https://www.upc.edu,https://futur.upc.edu/,conocida,2026-12-17,0
+es-dir3-U02500001,Universidad Politécnica de Madrid,universidad,https://www.upm.es/,https://www.upm.es/Personal,conocida,2026-12-17,7
+es-dir3-U02600001,Universidad de Las Palmas de Gran Canaria,universidad,https://www.ulpgc.es/,,web no responde (403),2026-12-17,0
+es-dir3-U02700001,Universitat Politècnica de València,universidad,https://www.upv.es/,https://hrs4r.blogs.upv.es/,conocida,2026-12-17,1
+es-dir3-U02800001,Universidad Nacional de Educación a Distancia,universidad,https://www.uned.es,https://www.uned.es/universidad/inicio/empleo-oposiciones-concursos.html,conocida,2026-12-17,4
+es-dir3-U02900001,Universidad de Alcalá,universidad,https://www.uah.es,https://www.uah.es/es/empleo-publico/,conocida,2026-12-17,6
+es-dir3-U03400001,Universidad de Castilla-La Mancha,universidad,https://www.uclm.es/,,web no responde (403),2026-12-17,0
+es-dir3-U03500001,Universidad Pública de Navarra,universidad,https://www.unavarra.es,https://www.unavarra.es/fundacionuniversidadsociedad/empleo/presentacion?languageId=100000,conocida,2026-12-17,1
+es-dir3-U03600001,Universidad Carlos III de Madrid,universidad,http://www.uc3m.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-U03700001,Universidade Da Coruña,universidad,https://www.udc.gal,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-U03800001,Universidad de Vigo,universidad,https://www.uvigo.gal/,https://www.uvigo.gal/estudar/empregabilidade/feira-emprego,conocida,2026-12-17,0
+es-dir3-U03900001,Universidad Pompeu Fabra,universidad,https://www.upf.edu,,web no responde (403),2026-12-17,1
+es-dir3-U04000001,Universidad Jaume I de Castellón,universidad,https://www.uji.es,https://www.uji.es/investigacio/hrs4r/,conocida,2026-12-17,0
+es-dir3-U04200001,Universidad Rovira I Virgili,universidad,https://www.urv.cat/,https://diaridigital.urv.cat/en/nursing-as-an-academic-career-finally-breaks-the-glass-ceiling/,conocida,2026-12-17,0
+es-dir3-U04300001,Universidad de Girona,universidad,https://www.udg.edu,https://www.udg.edu/ca/coneix/treballa-a-la-udg/personal-docent-i-investigador,conocida,2026-12-17,1
+es-dir3-U04400001,Universidad de Lleida,universidad,http://www.udl.cat/ca/,http://www.udl.cat/ca/serveis/personal/,conocida,2026-12-17,0
+es-dir3-U04500001,Universidad de La Rioja,universidad,https://www.unirioja.es/,https://www.unirioja.es/administracion-y-servicios/servicio-de-empleabilidad-y-practicas-externas/,enlace en portada,2026-12-17,1
+es-dir3-U04800001,Universidad de Almería,universidad,https://www.ual.es,https://icaro.ual.es/,enlace en portada,2026-12-17,1
+es-dir3-U04900001,Universidad de Huelva,universidad,https://www.uhu.es,http://www.uhu.es/buscador?field_category_target_id%5B347%5D=347,enlace en portada,2026-12-17,0
+es-dir3-U05000001,Universidad de Jaén,universidad,https://www.ujaen.es,http://empleo.ujaen.es/,conocida,2026-12-17,6
+es-dir3-U05100001,Universidad de Burgos,universidad,https://www.ubu.es,https://www.ubu.es/trabaja-en-la-ubu,conocida,2026-12-17,12
+es-dir3-U05500001,Universidad Miguel Hernández de Elche,universidad,https://www.umh.es,https://observatorio.umh.es/cursos-y-jornadas/,conocida,2026-12-17,10
+es-dir3-U05600001,Universidad Rey Juan Carlos,universidad,https://www.urjc.es,https://www.urjc.es/empleo-publico,conocida,2026-12-17,201
+es-dir3-U05600156,Consorcio Madroño,consorcio,http://www.consorciomadrono.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-U05800001,Universidad Pablo de Olavide,universidad,https://www.upo.es,https://www.upo.es/servicios-personales/,conocida,2026-12-17,0
+es-dir3-U06000077,Eumo Editorial,sociedad_mercantil,http://www.eumoeditorial.com,,web no responde (0),2026-12-17,0
+es-dir3-U06300001,Universidad Internacional de Andalucía,universidad,https://www.unia.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-dir3-U06400001,Universidad Politécnica de Cartagena,universidad,https://www.upct.es/,https://www.upct.es/portada_upct_web/enportada_direct.php?id=159,conocida,2026-12-17,1
+es-invente-INV00000012,Fundación Academia Europea e Iberoamericana de Yuste,fundacion,https://www.fundacionyuste.org/,,sin enlace de empleo en la portada,2026-12-17,0
+es-invente-INV00000059,Agència d'Avaluació i Prospectiva de l'Educació,entidad_derecho_publico,https://avaluacioeducativa.gencat.cat/ca/agencia/,https://avaluacioeducativa.gencat.cat/ca/agencia/treballa-amb-nosaltres,conocida,2026-12-17,1
+es-invente-INV00000151,Agència Valenciana d'Avaluació i Prospectiva,entidad_derecho_publico,https://avap.es,https://avap.es/es/transparencia/informacion-institucional/personal/,conocida,2026-12-17,2
+es-invente-INV00001268,Consejo de la Juventud de Euskadi,entidad_derecho_publico,http://egk.eus/,https://egk.eus/eu/gardentasuna/lan-eskaintzak/,conocida,2026-12-17,0
+es-invente-INV00001271,Consejo de la Juventud de Navarra,entidad_derecho_publico,http://www.cjn-ngk.org,,sin enlace de empleo en la portada,2026-12-17,0
+es-invente-INV00001375,Consorci Mar Parc de Salut de Barcelona,consorcio,https://www.parcdesalutmar.cat,https://ofertes-de-feina.parcdesalutmar.cat/,conocida,2026-12-17,1
+es-invente-INV00001422,Agència de Qualitat Universitària de les Illes Balears,consorcio,https://www.aquib.es,,sin enlace de empleo en la portada,2026-12-17,0
+es-invente-INV00002622,Feria de Zaragoza,otra_institucion_sin_lucro,https://www.feriazaragoza.es/,https://www.feriazaragoza.es/talento-empleo,conocida,2026-12-17,0
+es-invente-INV00002774,Fundació Politècnica de Catalunya,fundacion,https://www.fpc.upc.edu/,https://www.fpc.upc.edu/cat/quisom/directoripersonal/,conocida,2026-12-17,0
+es-invente-INV00002821,Fundación Amado Alonso,fundacion,http://www.f-amadoalonso.com,,sin enlace de empleo en la portada,2026-12-17,0
+es-invente-INV00003044,Fundación Jorge Guillén,fundacion,http://www.fundacionjorgeguillen.com/,,sin enlace de empleo en la portada,2026-12-17,0
+es-invente-INV00003076,Fundación Museo Jorge Oteiza,fundacion,https://www.museooteiza.org/,,sin enlace de empleo en la portada,2026-12-17,0
+es-invente-INV00005887,Fundación Vicente Risco,fundacion,https://www.fundacionvicenterisco.com,,sin enlace de empleo en la portada,2026-12-17,0

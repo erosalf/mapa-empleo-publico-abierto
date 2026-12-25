@@ -1,0 +1,7 @@
+raw/
+__pycache__/
+cache/
+web/datos/
+.cache-local/
+logs-local/
+.venv/

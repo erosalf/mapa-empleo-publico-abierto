@@ -1,0 +1,74 @@
+norma,patron,nombre
+constitucion,constitucion espanola|constitucio espanyola|constitucion de 1978|constitucio de 1978|texto constitucional|constitucion|constitucio,Constitución Española de 1978
+rdleg 5/2015,estatuto basico del empleado publico|estatut basic de l empleat public|estatuto basico do empregado publico|\bebep\b|\btrebep\b,Texto refundido del Estatuto Básico del Empleado Público
+ley 39/2015,procedimiento administrativo comun de las administraciones publicas|procediment administratiu comu|procedemento administrativo comun|\blpac\b|\blpacap\b,Ley del Procedimiento Administrativo Común de las Administraciones Públicas
+ley 40/2015,regimen juridico del sector publico|regim juridic del sector public|rexime xuridico do sector publico|\blrjsp\b,Ley de Régimen Jurídico del Sector Público
+ley 7/1985,bases del regimen local|bases de regimen local|bases del regim local|bases do rexime local|\blbrl\b,Ley Reguladora de las Bases del Régimen Local
+rdleg 781/1986,texto refundido de las disposiciones legales vigentes en materia de regimen local,Texto refundido de régimen local
+rd 2568/1986,reglamento de organizacion funcionamiento y regimen juridico de las entidades locales|\brof\b,Reglamento de Organización y Funcionamiento de las Entidades Locales
+rdleg 2/2004,ley reguladora de las haciendas locales|haciendas locales|hisendes locals|facendas locais,Texto refundido de la Ley Reguladora de las Haciendas Locales
+ley 9/2017,ley de contratos del sector publico|contratos del sector publico|contractes del sector public|contratos do sector publico|\blcsp\b,Ley de Contratos del Sector Público
+ley 47/2003,ley general presupuestaria,Ley General Presupuestaria
+ley 58/2003,ley general tributaria,Ley General Tributaria
+ley 38/2003,ley general de subvenciones|subvenciones publicas,Ley General de Subvenciones
+ley 33/2003,patrimonio de las administraciones publicas,Ley del Patrimonio de las Administraciones Públicas
+ley 19/2013,transparencia acceso a la informacion publica y buen gobierno|transparencia acces a la informacio publica|transparencia e bo goberno,Ley de transparencia y buen gobierno
+lo 3/2018,proteccion de datos personales y garantia de los derechos digitales|proteccio de dades personals|proteccion de datos personales|\blopdgdd\b,Ley Orgánica de Protección de Datos y garantía de los derechos digitales
+reglamento ue 2016/679,reglamento general de proteccion de datos|reglament general de proteccio de dades|\brgpd\b,Reglamento General de Protección de Datos (UE)
+lo 3/2007,igualdad efectiva de mujeres y hombres|igualtat efectiva de dones i homes|igualdade efectiva de mulleres e homes,Ley Orgánica para la igualdad efectiva de mujeres y hombres
+lo 1/2004,medidas de proteccion integral contra la violencia de genero|proteccio integral contra la violencia de genere,Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
+lo 10/2022,garantia integral de la libertad sexual,Ley Orgánica de garantía integral de la libertad sexual
+ley 4/2023,igualdad real y efectiva de las personas trans,Ley para la igualdad real y efectiva de las personas trans y LGTBI
+ley 15/2022,igualdad de trato y la no discriminacion,Ley integral para la igualdad de trato y la no discriminación
+ley 31/1995,ley de prevencion de riesgos laborales|prevencion de riesgos laborales|prevencio de riscos laborals|prevencion de riscos laborais|\blprl\b,Ley de Prevención de Riesgos Laborales
+rdleg 1/2013,derechos de las personas con discapacidad y de su inclusion social|drets de les persones amb discapacitat,Texto refundido de la Ley General de derechos de las personas con discapacidad
+ley 39/2006,promocion de la autonomia personal y atencion a las personas en situacion de dependencia|ley de dependencia,Ley de Promoción de la Autonomía Personal y Atención a la Dependencia
+rdleg 2/2015,estatuto de los trabajadores|estatut dels treballadors|estatuto dos traballadores,Texto refundido de la Ley del Estatuto de los Trabajadores
+rdleg 8/2015,ley general de la seguridad social,Texto refundido de la Ley General de la Seguridad Social
+ley 53/1984,incompatibilidades del personal al servicio de las administraciones publicas,Ley de Incompatibilidades del personal al servicio de las AAPP
+ley 50/1997,ley del gobierno\b,Ley del Gobierno
+ley 29/1998,reguladora de la jurisdiccion contencioso administrativa|jurisdiccio contenciosa administrativa,Ley de la Jurisdicción Contencioso-administrativa
+ley 36/2011,reguladora de la jurisdiccion social,Ley reguladora de la jurisdicción social
+lo 2/1986,fuerzas y cuerpos de seguridad,Ley Orgánica de Fuerzas y Cuerpos de Seguridad
+lo 4/2015,proteccion de la seguridad ciudadana,Ley Orgánica de protección de la seguridad ciudadana
+lo 10/1995,codigo penal|codi penal,Código Penal
+rd 14/09/1882,ley de enjuiciamiento criminal|enjuiciamiento criminal|\blecrim\b,Ley de Enjuiciamiento Criminal
+ley 1/2000,ley de enjuiciamiento civil|enjuiciamiento civil,Ley de Enjuiciamiento Civil
+rd 24/07/1889,codigo civil|codi civil,Código Civil
+lo 6/1985,ley organica del poder judicial|ley organica 6 1985,Ley Orgánica del Poder Judicial
+rdleg 6/2015,trafico circulacion de vehiculos a motor y seguridad vial,Texto refundido de la Ley sobre Tráfico y Seguridad Vial
+lo 2/2006,ley organica de educacion|\bloe\b|\blomloe\b,Ley Orgánica de Educación
+lo 2/2023,ley organica del sistema universitario|sistema universitari|\blosu\b,Ley Orgánica del Sistema Universitario
+ley 14/1986,ley general de sanidad,Ley General de Sanidad
+ley 55/2003,estatuto marco del personal estatutario,Estatuto Marco del personal estatutario de los servicios de salud
+ley 41/2002,autonomia del paciente,Ley básica reguladora de la autonomía del paciente
+ley 44/2003,ordenacion de las profesiones sanitarias,Ley de ordenación de las profesiones sanitarias
+ley 16/2003,cohesion y calidad del sistema nacional de salud,Ley de cohesión y calidad del Sistema Nacional de Salud
+ley 33/2011,ley general de salud publica,Ley General de Salud Pública
+ley 7/2021,cambio climatico y transicion energetica,Ley de cambio climático y transición energética
+ley 21/2013,evaluacion ambiental,Ley de evaluación ambiental
+ley 7/2022,residuos y suelos contaminados,Ley de residuos y suelos contaminados para una economía circular
+rdleg 7/2015,ley de suelo y rehabilitacion urbana,Texto refundido de la Ley de Suelo y Rehabilitación Urbana
+ley 38/1999,ordenacion de la edificacion,Ley de Ordenación de la Edificación
+ley 17/2015,sistema nacional de proteccion civil,Ley del Sistema Nacional de Protección Civil
+lo 4/2000,derechos y libertades de los extranjeros,Ley Orgánica sobre derechos y libertades de los extranjeros
+ley 6/2020,servicios electronicos de confianza,Ley reguladora de determinados aspectos de los servicios electrónicos de confianza
+rd 311/2022,esquema nacional de seguridad,Esquema Nacional de Seguridad
+rd 4/2010,esquema nacional de interoperabilidad,Esquema Nacional de Interoperabilidad
+rd 203/2021,reglamento de actuacion y funcionamiento del sector publico por medios electronicos,Reglamento de actuación y funcionamiento del sector público por medios electrónicos
+lo 2/2012,estabilidad presupuestaria y sostenibilidad financiera,Ley Orgánica de Estabilidad Presupuestaria y Sostenibilidad Financiera
+ley 2/2023,proteccion de las personas que informen sobre infracciones normativas,Ley de protección de las personas informantes
+ley 11/2023,trasposicion de directivas de la union europea en materia de accesibilidad,Ley 11/2023 (accesibilidad y digitalización)
+lo 3/1981,del defensor del pueblo,Ley Orgánica del Defensor del Pueblo
+lo 2/1979,ley organica del tribunal constitucional,Ley Orgánica del Tribunal Constitucional
+lo 5/1985,regimen electoral general|\bloreg\b,Ley Orgánica del Régimen Electoral General
+ley 8/2006,tropa y marineria,Ley de Tropa y Marinería
+ley 39/2007,ley de la carrera militar|carrera militar,Ley de la carrera militar
+lo 9/2011,derechos y deberes de los miembros de las fuerzas armadas,Ley Orgánica de derechos y deberes de los miembros de las Fuerzas Armadas
+lo 11/2007,derechos y deberes de los miembros de la guardia civil,Ley Orgánica de derechos y deberes de los miembros de la Guardia Civil
+ley 29/2014,regimen del personal de la guardia civil,Ley de Régimen del Personal de la Guardia Civil
+lo 9/2015,regimen de personal de la policia nacional,Ley Orgánica de Régimen de Personal de la Policía Nacional
+tue,tratado de la union europea,Tratado de la Unión Europea
+tfue,tratado de funcionamiento de la union europea,Tratado de Funcionamiento de la Unión Europea
+rd 664/2015,reglamento de circulacion ferroviaria,Reglamento de Circulación Ferroviaria
+orden FOM/2872/2010,orden fom 2872/2010,"Títulos habilitantes del personal ferroviario y centros homologados"

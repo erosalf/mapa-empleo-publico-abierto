@@ -1,0 +1,67 @@
+name: fichas-y-publicaciones
+on:
+  workflow_dispatch:
+    inputs:
+      minutos_detalle:
+        description: "Minutos para descargar textos del BOE (carga inicial)"
+        default: "15"
+      wikidata:
+        description: "Refrescar Wikidata/Wikipedia/Commons (si/no)"
+        default: "no"
+  schedule:
+    - cron: "40 7 * * 1-6"   # lunes a sábado 07:40 UTC (el BOE no sale en domingo)
+permissions:
+  contents: write
+concurrency:
+  group: fichas
+  cancel-in-progress: false
+jobs:
+  fichas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Recuperar caché (rama cache)
+        run: |
+          git clone -q --depth 1 --branch cache "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" cache-git \
+            && mv cache-git cache && rm -rf cache/.git || { mkdir -p cache; echo "sin caché previa"; }
+      - name: BOE, sumarios diarios desde 2021
+        run: python3 -I scripts/boe_sumarios.py cache 2021-01-01 4
+      - name: BOE, textos de cada disposición (incremental)
+        run: python3 -I scripts/boe_detalle.py cache "${{ github.event.inputs.minutos_detalle || '8' }}" 4
+      - name: Wikidata, Wikipedia y Commons (lunes, a mano o sin caché)
+        if: github.event.inputs.wikidata == 'si' || hashFiles('cache/wikidata/wikidata.json') == ''
+        timeout-minutes: 40
+        continue-on-error: true
+        run: python3 -I scripts/wikidata.py cache data
+      - name: Wikidata semanal
+        if: github.event_name == 'schedule'
+        run: '[ "$(date -u +%u)" = "1" ] && python3 -I scripts/wikidata.py cache data || echo "hoy no toca"'
+      - name: Publicaciones y fichas
+        run: |
+          python3 -I scripts/boe_publicaciones.py cache data 2> data/_publicaciones.log; cat data/_publicaciones.log
+          python3 -I scripts/fichas.py cache data 2> data/_fichas.log; cat data/_fichas.log
+      - name: Guardar caché
+        if: always()
+        run: |
+          cd cache && rm -rf .git && git init -q -b cache
+          git config user.name "fichas-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A && git commit -qm "Caché $(date -u +%F)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" cache
+      - name: Publicar datos
+        run: |
+          # Solo los ficheros que genera este workflow, sobre la última versión de la rama (sin conflictos entre ejecuciones)
+          OUT="data/fichas.csv data/canales.csv data/boletines.csv data/cobertura.csv data/_fichas.log data/_publicaciones.log"
+          mkdir -p /tmp/salida/publicaciones && cp -r $OUT /tmp/salida/ && cp data/publicaciones/boe-*.csv /tmp/salida/publicaciones/
+          git config user.name "fichas-bot"; git config user.email "actions@users.noreply.github.com"
+          for intento in 1 2 3; do
+            git fetch -q origin "${{ github.ref_name }}" && git checkout -q -f -B publicar FETCH_HEAD
+            rm -f data/publicaciones/boe-*.csv && cp -r /tmp/salida/* data/
+            git add data
+            git diff --cached --quiet && break
+            git commit -qm "Fichas y publicaciones: actualización $(date -u +%F)"
+            git push -q origin "HEAD:${{ github.ref_name }}" && break
+            sleep 10
+          done

@@ -1,0 +1,35 @@
+/* buscaopo.es · identidad visual
+   Variables de marca y adaptación de Tabler (u otro CSS basado en Bootstrap) a los colores del búho.
+   Tipografía: Inter (SIL OFL 1.1). Ajusta la ruta de la fuente a donde la sirvas. */
+@font-face{font-family:"Inter";src:url("vendor/inter/inter-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{
+  /* Paleta principal */
+  --bo-verde:#0F766E;        /* búho, color primario */
+  --bo-verde-oscuro:#134E4A; /* texto de marca, titulares */
+  --bo-verde-claro:#14B8A6;  /* primario sobre fondo oscuro */
+  --bo-menta:#99F6E4;        /* barriga, fondos suaves */
+  --bo-menta-claro:#CCFBF1;  /* fondos de aviso, ojos */
+  --bo-naranja:#EA580C;      /* acento («opo»), llamadas a la acción */
+  --bo-naranja-claro:#FB923C;/* acento sobre fondo oscuro */
+  --bo-pico:#F97316;         /* pico y patas */
+  --bo-gris:#6B7280;         /* «.es», textos secundarios */
+  --bo-tinta:#0F172A;        /* fondo oscuro de marca */
+  --bo-papel:#F8FAFC;        /* fondo claro de página */
+  --bo-fuente:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --bo-radio:12px;
+}
+/* Tabler / Bootstrap */
+:root,[data-bs-theme=light]{
+  --tblr-primary:#0F766E;--tblr-primary-rgb:15,118,110;--tblr-primary-lt-rgb:231,244,243;
+  --tblr-orange:#EA580C;--tblr-orange-rgb:234,88,12;
+  --tblr-font-sans-serif:var(--bo-fuente);--tblr-body-font-family:var(--bo-fuente);
+  --bs-primary:#0F766E;--bs-primary-rgb:15,118,110;--bs-link-color:#0F766E;--bs-body-font-family:var(--bo-fuente);
+}
+[data-bs-theme=dark]{
+  --tblr-primary:#14B8A6;--tblr-primary-rgb:20,184,166;--tblr-primary-lt-rgb:19,52,50;
+  --tblr-orange:#FB923C;--tblr-orange-rgb:251,146,60;
+  --tblr-bg-surface:#111C2E;--tblr-body-bg:#0F172A;
+  --bs-primary:#14B8A6;--bs-primary-rgb:20,184,166;--bs-link-color:#5EEAD4;
+}
+body{font-family:var(--bo-fuente);font-feature-settings:"cv11","ss01"}
+.btn-acento,.btn-orange{--tblr-btn-bg:var(--bo-naranja);--tblr-btn-border-color:var(--bo-naranja);--tblr-btn-color:#fff;--tblr-btn-hover-bg:#C2410C;--tblr-btn-hover-border-color:#C2410C}

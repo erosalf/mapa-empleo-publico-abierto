@@ -1,0 +1,503 @@
+codigo,gran_grupo,denominacion
+1111,1,"Miembros del poder ejecutivo (nacional, autonómico y local) y del poder legislativo"
+1112,1,Personal directivo de la Administración Pública
+1113,1,Directores de organizaciones de interés social
+1120,1,Directores generales y presidentes ejecutivos
+1211,1,Directores financieros
+1212,1,Directores de recursos humanos
+1219,1,Directores de políticas y planificación y de otros departamentos administrativos no clasificados bajo otros epígrafes
+1221,1,Directores comerciales y de ventas
+1222,1,Directores de publicidad y relaciones públicas
+1223,1,Directores de investigación y desarrollo
+1311,1,Directores de producción de explotaciones agropecuarias y forestales
+1312,1,Directores de producción de explotaciones pesqueras y acuícolas
+1313,1,Directores de industrias manufactureras
+1314,1,Directores de explotaciones mineras
+1315,1,"Directores de empresas de abastecimiento, transporte, distribución y afines"
+1316,1,Directores de empresas de construcción
+1321,1,Directores de servicios de tecnologías de la información y las comunicaciones (TIC)
+1322,1,Directores de servicios sociales para niños
+1323,1,Directores-gerentes de centros sanitarios
+1324,1,Directores de servicios sociales para personas mayores
+1325,1,Directores de otros servicios sociales
+1326,1,Directores de servicios de educación
+1327,1,"Directores de sucursales de bancos, de servicios financieros y de seguros"
+1329,1,Directores de otras empresas de servicios profesionales no clasificados bajo otros epígrafes
+1411,1,Directores y gerentes de hoteles
+1419,1,Directores y gerentes de otras empresas de servicios de alojamiento
+1421,1,Directores y gerentes de restaurantes
+1422,1,"Directores y gerentes de bares, cafeterías y similares"
+1429,1,Directores y gerentes de empresas de catering y otras empresas de restauración
+1431,1,Directores y gerentes de empresas de comercio al por mayor
+1432,1,Directores y gerentes de empresas de comercio al por menor
+1501,1,"Directores y gerentes de empresas de actividades recreativas, culturales y deportivas"
+1509,1,Directores y gerentes de empresas de gestión de residuos y de otras empresas de servicios no clasificados bajo otros epígrafes
+2111,2,Médicos de familia
+2112,2,Otros médicos especialistas
+2121,2,Enfermeros no especializados
+2122,2,Enfermeros especializados (excepto matronos)
+2123,2,Matronos
+2130,2,Veterinarios
+2140,2,Farmacéuticos
+2151,2,Odontólogos y estomatólogos
+2152,2,Fisioterapeutas
+2153,2,Dietistas y nutricionistas
+2154,2,Logopedas
+2155,2,Ópticos-optometristas
+2156,2,Terapeutas ocupacionales
+2157,2,Podólogos
+2158,2,Profesionales de la salud y la higiene laboral y ambiental
+2159,2,Profesionales de la salud no clasificados bajo otros epígrafes
+2210,2,Profesores de universidades y otra enseñanza superior (excepto formación profesional)
+2220,2,Profesores de formación profesional (materias específicas)
+2230,2,Profesores de enseñanza secundaria (excepto materias específicas de formación profesional)
+2240,2,Profesores de enseñanza primaria
+2251,2,Maestros de educación infantil
+2252,2,Técnicos en educación infantil
+2311,2,Profesores de educación especial
+2312,2,Técnicos educadores de educación especial
+2321,2,Especialistas en métodos didácticos y pedagógicos
+2322,2,Profesores de enseñanza no reglada de idiomas
+2323,2,Profesores de enseñanza no reglada de música y danza
+2324,2,Profesores de enseñanza no reglada de artes
+2325,2,Instructores en tecnologías de la información en enseñanza no reglada
+2326,2,Profesionales de la educación ambiental
+2329,2,Profesores y profesionales de la enseñanza no clasificados bajo otros epígrafes
+2411,2,Físicos y astrónomos
+2412,2,Meteorólogos
+2413,2,Químicos
+2414,2,Geólogos y geofísicos
+2415,2,Matemáticos y actuarios
+2416,2,Estadísticos
+2421,2,"Biólogos, botánicos, zoólogos y afines"
+2422,2,Ingenieros agrónomos
+2423,2,Ingenieros de montes
+2424,2,Ingenieros técnicos agrícolas
+2425,2,Ingenieros técnicos forestales y del medio natural
+2426,2,Profesionales de la protección ambiental
+2427,2,Enólogos
+2431,2,Ingenieros industriales y de producción
+2432,2,Ingenieros en construcción y obra civil
+2433,2,Ingenieros mecánicos
+2434,2,Ingenieros aeronáuticos
+2435,2,Ingenieros químicos
+2436,2,"Ingenieros de minas, metalúrgicos y afines"
+2437,2,Ingenieros ambientales
+2439,2,Ingenieros no clasificados bajo otros epígrafes
+2441,2,Ingenieros en electricidad
+2442,2,Ingenieros electrónicos
+2443,2,Ingenieros en telecomunicaciones
+2451,2,Arquitectos (excepto arquitectos paisajistas y urbanistas)
+2452,2,Arquitectos paisajistas
+2453,2,Urbanistas e ingenieros de tráfico
+2454,2,Ingenieros geógrafos y cartógrafos
+2461,2,Ingenieros técnicos industriales y de producción
+2462,2,Ingenieros técnicos de obras públicas
+2463,2,Ingenieros técnicos mecánicos
+2464,2,Ingenieros técnicos aeronáuticos
+2465,2,Ingenieros técnicos químicos
+2466,2,"Ingenieros técnicos de minas, metalúrgicos y afines"
+2469,2,Ingenieros técnicos no clasificados bajo otros epígrafes
+2471,2,Ingenieros técnicos en electricidad
+2472,2,Ingenieros técnicos en electrónica
+2473,2,Ingenieros técnicos en telecomunicaciones
+2481,2,Arquitectos técnicos y técnicos urbanistas
+2482,2,Diseñadores de productos y de prendas
+2483,2,Ingenieros técnicos en topografía
+2484,2,Diseñadores gráficos y multimedia
+2511,2,Abogados
+2512,2,Fiscales
+2513,2,Jueces y magistrados
+2591,2,Notarios y registradores
+2592,2,Procuradores
+2599,2,Profesionales del derecho no clasificados bajo otros epígrafes
+2611,2,Especialistas en contabilidad
+2612,2,Asesores financieros y en inversiones
+2613,2,Analistas financieros
+2621,2,Analistas de gestión y organización
+2622,2,Especialistas en administración de política de empresas
+2623,2,Especialistas de la Administración Pública
+2624,2,Especialistas en políticas y servicios de personal y afines
+2625,2,Especialistas en formación de personal
+2630,2,Técnicos de empresas y actividades turísticas
+2640,2,Profesionales de ventas técnicas y médicas (excepto las TIC)
+2651,2,Profesionales de la publicidad y la comercialización
+2652,2,Profesionales de relaciones públicas
+2653,2,Profesionales de la venta de tecnologías de la información y las comunicaciones
+2711,2,Analistas de sistemas
+2712,2,Analistas y diseñadores de software
+2713,2,"Analistas, programadores y diseñadores Web y multimedia"
+2719,2,Analistas y diseñadores de software y multimedia no clasificados bajo otros epígrafes
+2721,2,Diseñadores y administradores de bases de datos
+2722,2,Administradores de sistemas y redes
+2723,2,Analistas de redes informáticas
+2729,2,Especialistas en bases de datos y en redes informáticas no clasificados bajo otros epígrafes
+2810,2,Economistas
+2821,2,"Sociólogos, geógrafos, antropólogos, arqueólogos y afines"
+2822,2,"Filósofos, historiadores y profesionales en ciencias políticas"
+2823,2,Psicólogos
+2824,2,Profesionales del trabajo y la educación social
+2825,2,Agentes de igualdad de oportunidades entre mujeres y hombres
+2830,2,Sacerdotes de las distintas religiones
+2911,2,Archivistas y conservadores de museos
+2912,2,"Bibliotecarios, documentalistas y afines"
+2921,2,Escritores
+2922,2,Periodistas
+2923,2,"Filólogos, intérpretes y traductores"
+2931,2,Artistas de artes plásticas y visuales
+2932,2,"Compositores, músicos y cantantes"
+2933,2,Coreógrafos y bailarines
+2934,2,"Directores de cine, de teatro y afines"
+2935,2,Actores
+2936,2,"Locutores de radio, televisión y otros presentadores"
+2937,2,Profesionales de espectáculos taurinos
+2939,2,Artistas creativos e interpretativos no clasificados bajo otros epígrafes
+3110,3,Delineantes y dibujantes técnicos
+3121,3,Técnicos en ciencias físicas y químicas
+3122,3,Técnicos en construcción
+3123,3,Técnicos en electricidad
+3124,3,Técnicos en electrónica (excepto electromedicina)
+3125,3,"Técnicos en electrónica, especialidad en electromedicina"
+3126,3,Técnicos en mecánica
+3127,3,Técnicos y analistas de laboratorio en química industrial
+3128,3,Técnicos en metalurgia y minas
+3129,3,"Otros técnicos de las ciencias físicas, químicas, medioambientales y de las ingenierías"
+3131,3,Técnicos en instalaciones de producción de energía
+3132,3,"Técnicos en instalaciones de tratamiento de residuos, de aguas y otros operadores en plantas similares"
+3133,3,Técnicos en control de instalaciones de procesamiento de productos químicos
+3134,3,Técnicos de refinerías de petróleo y gas natural
+3135,3,Técnicos en control de procesos de producción de metales
+3139,3,Técnicos en control de procesos no clasificados bajo otros epígrafes
+3141,3,Técnicos en ciencias biológicas (excepto en áreas sanitarias)
+3142,3,Técnicos agropecuarios
+3143,3,Técnicos forestales y del medio natural
+3151,3,Jefes y oficiales de máquinas
+3152,3,Capitanes y oficiales de puente
+3153,3,Pilotos de aviación y profesionales afines
+3154,3,Controladores de tráfico aéreo
+3155,3,Técnicos en seguridad aeronáutica
+3160,3,"Técnicos de control de calidad de las ciencias físicas, químicas y de las ingenierías"
+3201,3,Supervisores en ingeniería de minas
+3202,3,Supervisores de la construcción
+3203,3,Supervisores de industrias alimenticias y del tabaco
+3204,3,Supervisores de industrias química y farmacéutica
+3205,3,"Supervisores de industrias de transformación de plásticos, caucho y resinas naturales"
+3206,3,Supervisores de industrias de la madera y pastero papeleras
+3207,3,Supervisores de la producción en industrias de artes gráficas y en la fabricación de productos de papel
+3209,3,Supervisores de otras industrias manufactureras
+3311,3,Técnicos en radioterapia
+3312,3,Técnicos en imagen para el diagnóstico
+3313,3,Técnicos en anatomía patológica y citología
+3314,3,Técnicos en laboratorio de diagnóstico clínico
+3315,3,Técnicos en ortoprótesis
+3316,3,Técnicos en prótesis dentales
+3317,3,Técnicos en audioprótesis
+3321,3,Técnicos superiores en higiene bucodental
+3322,3,Técnicos superiores en documentación sanitaria
+3323,3,Técnicos superiores en dietética
+3324,3,Técnicos en optometría
+3325,3,Ayudantes fisioterapeutas
+3326,3,Técnicos en prevención de riesgos laborales y salud ambiental
+3327,3,Ayudantes de veterinaria
+3329,3,Técnicos de la sanidad no clasificados bajo otros epígrafes
+3331,3,"Profesionales de la acupuntura, la naturopatía, la homeopatía, la medicina tradicional china y la ayurveda"
+3339,3,Otros profesionales de las terapias alternativas
+3401,3,"Profesionales de apoyo e intermediarios de cambio, bolsa y finanzas"
+3402,3,Comerciales de préstamos y créditos
+3403,3,Tenedores de libros
+3404,3,"Profesionales de apoyo en servicios estadísticos, matemáticos y afines"
+3405,3,Tasadores
+3510,3,Agentes y representantes comerciales
+3521,3,Mediadores y agentes de seguros
+3522,3,Agentes de compras
+3523,3,Consignatarios
+3531,3,Representantes de aduanas
+3532,3,Organizadores de conferencias y eventos
+3533,3,Agentes o intermediarios en la contratación de la mano de obra (excepto representantes de espectáculos)
+3534,3,Agentes y administradores de la propiedad inmobiliaria
+3535,3,Portavoces y agentes de relaciones públicas
+3539,3,Representantes artísticos y deportivos y otros agentes de servicios comerciales no clasificados bajo otros epígrafes
+3611,3,Supervisores de secretaría
+3612,3,Asistentes jurídico-legales
+3613,3,Asistentes de dirección y administrativos
+3614,3,Secretarios de centros médicos o clínicas
+3621,3,Profesionales de apoyo de la Administración Pública de tributos
+3622,3,Profesionales de apoyo de la Administración Pública de servicios sociales
+3623,3,Profesionales de apoyo de la Administración Pública de servicios de expedición de licencias
+3629,3,Otros profesionales de apoyo de la Administración Pública para tareas de inspección y control y tareas similares
+3631,3,"Técnicos de la policía nacional, autonómica y local"
+3632,3,Suboficiales de la guardia civil
+3711,3,Profesionales de apoyo de servicios jurídicos y servicios similares
+3712,3,Detectives privados
+3713,3,Profesionales de apoyo al trabajo y a la educación social
+3714,3,Promotores de igualdad de oportunidades entre mujeres y hombres
+3715,3,Animadores comunitarios
+3716,3,Auxiliares laicos de las religiones
+3721,3,Atletas y deportistas
+3722,3,Entrenadores y árbitros de actividades deportivas
+3723,3,Instructores de actividades deportivas
+3724,3,Monitores de actividades recreativas y de entretenimiento
+3731,3,Fotógrafos
+3732,3,Diseñadores y decoradores de interior
+3733,3,"Técnicos en galerías de arte, museos y bibliotecas"
+3734,3,Chefs
+3739,3,Otros técnicos y profesionales de apoyo de actividades culturales y artísticas
+3811,3,Técnicos en operaciones de sistemas informáticos
+3812,3,Técnicos en asistencia al usuario de tecnologías de la información
+3813,3,Técnicos en redes
+3814,3,Técnicos de la Web
+3820,3,Programadores informáticos
+3831,3,Técnicos de grabación audiovisual
+3832,3,Técnicos de radiodifusión
+3833,3,Técnicos de ingeniería de las telecomunicaciones
+4111,4,Empleados de contabilidad
+4112,4,Empleados de control de personal y nóminas
+4113,4,"Empleados de oficina de servicios estadísticos, financieros y bancarios"
+4121,4,Empleados de control de abastecimientos e inventario
+4122,4,Empleados de oficina de servicios de apoyo a la producción
+4123,4,Empleados de logística y transporte de pasajeros y mercancías
+4210,4,Empleados de bibliotecas y archivos
+4221,4,Empleados de servicios de correos (excepto empleados de mostrador)
+4222,4,Codificadores y correctores de imprenta
+4223,4,Empleados de servicio de personal
+4301,4,Grabadores de datos
+4309,4,Empleados administrativos sin tareas de atención al público no clasificados bajo otros epígrafes
+4411,4,Empleados de información al usuario
+4412,4,Recepcionistas (excepto de hoteles)
+4421,4,Empleados de agencias de viajes
+4422,4,Recepcionistas de hoteles
+4423,4,Telefonistas
+4424,4,Teleoperadores
+4430,4,Agentes de encuestas
+4441,4,Cajeros de bancos y afines
+4442,4,Empleados de venta de apuestas
+4443,4,Empleados de sala de juegos y afines
+4444,4,Empleados de casas de empeño y de préstamos
+4445,4,"Cobradores de facturas, deudas y empleados afines"
+4446,4,Empleados de mostrador de correos
+4500,4,Empleados administrativos con tareas de atención al público no clasificados bajo otros epígrafes
+5000,5,Camareros y cocineros propietarios
+5110,5,Cocineros asalariados
+5120,5,Camareros asalariados
+5210,5,Jefes de sección de tiendas y almacenes
+5220,5,Vendedores en tiendas y almacenes
+5300,5,Comerciantes propietarios de tiendas
+5411,5,Vendedores en quioscos
+5412,5,Vendedores en mercados ocasionales y mercadillos
+5420,5,Operadores de telemarketing
+5430,5,Expendedores de gasolineras
+5491,5,Vendedores a domicilio
+5492,5,Promotores de venta
+5493,5,"Modelos de moda, arte y publicidad"
+5499,5,Vendedores no clasificados bajo otros epígrafes
+5500,5,Cajeros y taquilleros (excepto bancos)
+5611,5,Auxiliares de enfermería hospitalaria
+5612,5,Auxiliares de enfermería de atención primaria
+5621,5,Técnicos auxiliares de farmacia
+5622,5,Técnicos de emergencias sanitarias
+5629,5,Trabajadores de los cuidados a las personas en servicios de salud no clasificados bajo otros epígrafes
+5710,5,Trabajadores de los cuidados personales a domicilio
+5721,5,Cuidadores de niños en guarderías y centros educativos
+5722,5,Cuidadores de niños en domicilios
+5811,5,Peluqueros
+5812,5,"Especialistas en tratamientos de estética, bienestar y afines"
+5821,5,"Auxiliares de vuelo y camareros de avión, barco y tren"
+5822,5,Revisores y cobradores de transporte terrestre
+5823,5,Acompañantes turísticos
+5824,5,Azafatos de tierra
+5825,5,Guías de turismo
+5831,5,"Supervisores de mantenimiento y limpieza en oficinas, hoteles y otros establecimientos"
+5832,5,Mayordomos del servicio doméstico
+5833,5,Conserjes de edificios
+5840,5,Trabajadores propietarios de pequeños alojamientos
+5891,5,Asistentes personales o personas de compañía
+5892,5,Empleados de pompas fúnebres y embalsamadores
+5893,5,Cuidadores de animales y adiestradores
+5894,5,Instructores de autoescuela
+5895,5,"Astrólogos, adivinadores y afines"
+5899,5,Trabajadores de servicios personales no clasificados bajo otros epígrafes
+5910,5,Guardias civiles
+5921,5,Policías nacionales
+5922,5,Policías autonómicos
+5923,5,Policías locales
+5931,5,Bomberos (excepto forestales)
+5932,5,Bomberos forestales
+5941,5,Vigilantes de seguridad y similares habilitados para ir armados
+5942,5,Auxiliares de vigilante de seguridad y similares no habilitados para ir armados
+5991,5,Vigilantes de prisiones
+5992,5,Bañistas-socorristas
+5993,5,Agentes forestales y medioambientales
+5999,5,Trabajadores de los servicios de protección y seguridad no clasificados bajo otros epígrafes
+6110,6,"Trabajadores cualificados en actividades agrícolas (excepto en huertas, invernaderos, viveros y jardines)"
+6120,6,"Trabajadores cualificados en huertas, invernaderos, viveros y jardines"
+6201,6,Trabajadores cualificados en actividades ganaderas de vacuno
+6202,6,Trabajadores cualificados en actividades ganaderas de ovino y caprino
+6203,6,Trabajadores cualificados en actividades ganaderas de porcino
+6204,6,Trabajadores cualificados en apicultura y sericicultura
+6205,6,Trabajadores cualificados en la avicultura y la cunicultura
+6209,6,Trabajadores cualificados en actividades ganaderas no clasificados bajo otros epígrafes
+6300,6,Trabajadores cualificados en actividades agropecuarias mixtas
+6410,6,Trabajadores cualificados en actividades forestales y del medio natural
+6421,6,Trabajadores cualificados en la acuicultura
+6422,6,Pescadores de aguas costeras y aguas dulces
+6423,6,Pescadores de altura
+6430,6,Trabajadores cualificados en actividades cinegéticas
+7111,7,Encofradores y operarios de puesta en obra de hormigón
+7112,7,Montadores de prefabricados estructurales (sólo hormigón)
+7121,7,Albañiles
+7122,7,"Canteros, tronzadores, labrantes y grabadores de piedras"
+7131,7,Carpinteros (excepto ebanistas)
+7132,7,Instaladores de cerramientos metálicos y carpinteros metálicos (excepto montadores de estructuras metálicas)
+7191,7,Mantenedores de edificios
+7192,7,Instaladores de fachadas técnicas
+7193,7,Instaladores de sistemas de impermeabilización en edificios
+7199,7,Otros trabajadores de las obras estructurales de construcción no clasificados bajo otros epígrafes
+7211,7,Escayolistas
+7212,7,Aplicadores de revestimientos de pasta y mortero
+7221,7,Fontaneros
+7222,7,Montadores-instaladores de gas en edificios
+7223,7,Instaladores de conductos en obra pública
+7231,7,Pintores y empapeladores
+7232,7,Pintores en las industrias manufactureras
+7240,7,"Soladores, colocadores de parquet y afines"
+7250,7,Mecánicos-instaladores de refrigeración y climatización
+7291,7,Montadores de cubiertas
+7292,7,Instaladores de material aislante térmico y de insonorización
+7293,7,Cristaleros
+7294,7,Montadores-instaladores de placas de energía solar
+7295,7,Personal de limpieza de fachadas de edificios y chimeneas
+7311,7,Moldeadores y macheros
+7312,7,Soldadores y oxicortadores
+7313,7,Chapistas y caldereros
+7314,7,Montadores de estructuras metálicas
+7315,7,Montadores de estructuras cableadas y empalmadores de cables
+7321,7,Herreros y forjadores
+7322,7,"Trabajadores de la fabricación de herramientas, mecánico-ajustadores, modelistas, matriceros y afines"
+7323,7,Ajustadores y operadores de máquinas-herramienta
+7324,7,Pulidores de metales y afiladores de herramientas
+7401,7,Mecánicos y ajustadores de vehículos de motor
+7402,7,Mecánicos y ajustadores de motores de avión
+7403,7,Mecánicos y ajustadores de maquinaria agrícola e industrial
+7404,7,Mecánicos y ajustadores de maquinaria naval y ferroviaria
+7405,7,Reparadores de bicicletas y afines
+7510,7,Electricistas de la construcción y afines
+7521,7,Mecánicos y reparadores de equipos eléctricos
+7522,7,Instaladores y reparadores de líneas eléctricas
+7531,7,Mecánicos y reparadores de equipos electrónicos
+7532,7,Instaladores y reparadores en electromedicina
+7533,7,Instaladores y reparadores en tecnologías de la información y las comunicaciones
+7611,7,Relojeros y mecánicos de instrumentos de precisión
+7612,7,Lutieres y similares; afinadores de instrumentos musicales
+7613,7,"Joyeros, orfebres y plateros"
+7614,7,"Trabajadores de la cerámica, alfareros y afines"
+7615,7,"Sopladores, modeladores, laminadores, cortadores y pulidores de vidrio"
+7616,7,"Rotulistas, grabadores de vidrio, pintores decorativos de artículos diversos"
+7617,7,"Artesanos en madera y materiales similares; cesteros, bruceros y trabajadores afines"
+7618,7,"Artesanos en tejidos, cueros y materiales similares, preparadores de fibra y tejedores con telares artesanos o de tejidos de punto y afines"
+7619,7,Artesanos no clasificados bajo otros epígrafes
+7621,7,Trabajadores de procesos de preimpresión
+7622,7,Trabajadores de procesos de impresión
+7623,7,Trabajadores de procesos de encuadernación
+7701,7,Matarifes y trabajadores de las industrias cárnicas
+7702,7,Trabajadores de las industrias del pescado
+7703,7,"Panaderos, pasteleros y confiteros"
+7704,7,Trabajadores del tratamiento de la leche y elaboración de productos lácteos (incluidos helados)
+7705,7,Trabajadores conserveros de frutas y hortalizas y trabajadores de la elaboración de bebidas no alcohólicas
+7706,7,Trabajadores de la elaboración de bebidas alcohólicas distintas del vino
+7707,7,Trabajadores de la elaboración del vino
+7708,7,Preparadores y elaboradores del tabaco y sus productos
+7709,7,Catadores y clasificadores de alimentos y bebidas
+7811,7,Trabajadores del tratamiento de la madera
+7812,7,Ajustadores y operadores de máquinas para trabajar la madera
+7820,7,Ebanistas y trabajadores afines
+7831,7,"Sastres, modistos, peleteros y sombrereros"
+7832,7,Patronistas para productos en textil y piel
+7833,7,"Cortadores de tejidos, cuero, piel y otros materiales"
+7834,7,"Costureros a mano, bordadores y afines"
+7835,7,"Tapiceros, colchoneros y afines"
+7836,7,Curtidores y preparadores de pieles
+7837,7,Zapateros y afines
+7891,7,Buceadores
+7892,7,Pegadores
+7893,7,"Clasificadores y probadores de productos (excepto alimentos, bebidas y tabaco)"
+7894,7,Fumigadores y otros controladores de plagas y malas hierbas
+7899,7,"Oficiales, operarios y artesanos de otros oficios no clasificados bajo otros epígrafes"
+8111,8,Mineros y otros operadores en instalaciones mineras
+8112,8,Operadores en instalaciones para la preparación de minerales y rocas
+8113,8,Sondistas y trabajadores afines
+8114,8,Operadores de maquinaria para fabricar productos derivados de minerales no metálicos
+8121,8,Operadores en instalaciones para la obtención y transformación de metales
+8122,8,"Operadores de máquinas pulidoras, galvanizadoras y recubridoras de metales"
+8131,8,Operadores en plantas industriales químicas
+8132,8,"Operadores de máquinas para fabricar productos farmacéuticos, cosméticos y afines"
+8133,8,Operadores de laboratorios fotográficos y afines
+8141,8,Operadores de máquinas para fabricar productos de caucho y derivados de resinas naturales
+8142,8,Operadores de máquinas para fabricar productos de material plástico
+8143,8,Operadores de máquinas para fabricar productos de papel y cartón
+8144,8,"Operadores de serrerías, de máquinas de fabricación de tableros y de instalaciones afines para el tratamiento de la madera y el corcho"
+8145,8,Operadores en instalaciones para la preparación de pasta de papel y fabricación de papel
+8151,8,"Operadores de máquinas para preparar fibras, hilar y devanar"
+8152,8,Operadores de telares y otras máquinas tejedoras
+8153,8,Operadores de máquinas de coser y bordar
+8154,8,"Operadores de máquinas de blanquear, teñir, estampar y acabar textiles"
+8155,8,Operadores de máquinas para tratar pieles y cuero
+8156,8,"Operadores de máquinas para la fabricación del calzado, marroquinería y guantería de piel"
+8159,8,Operadores de máquinas para fabricar productos textiles no clasificados bajo otros epígrafes
+8160,8,"Operadores de máquinas para elaborar productos alimenticios, bebidas y tabaco"
+8170,8,Operadores de máquinas de lavandería y tintorería
+8191,8,Operadores de hornos e instalaciones de vidriería y cerámica
+8192,8,Operadores de calderas y máquinas de vapor
+8193,8,"Operadores de máquinas de embalaje, embotellamiento y etiquetado"
+8199,8,Operadores de instalaciones y maquinaria fijas no clasificados bajo otros epígrafes
+8201,8,Ensambladores de maquinaria mecánica
+8202,8,Ensambladores de equipos eléctricos y electrónicos
+8209,8,Montadores y ensambladores no clasificados en otros epígrafes
+8311,8,Maquinistas de locomotoras
+8312,8,Agentes de maniobras ferroviarias
+8321,8,Operadores de maquinaria agrícola móvil
+8322,8,Operadores de maquinaria forestal móvil
+8331,8,Operadores de maquinaria de movimientos de tierras y equipos similares
+8332,8,"Operadores de grúas, montacargas y de maquinaria similar de movimiento de materiales"
+8333,8,Operadores de carretillas elevadoras
+8340,8,"Marineros de puente, marineros de máquinas y afines"
+8411,8,"Conductores propietarios de automóviles, taxis y furgonetas"
+8412,8,"Conductores asalariados de automóviles, taxis y furgonetas"
+8420,8,Conductores de autobuses y tranvías
+8431,8,Conductores propietarios de camiones
+8432,8,Conductores asalariados de camiones
+8440,8,Conductores de motocicletas y ciclomotores
+9100,9,Empleados domésticos
+9210,9,"Personal de limpieza de oficinas, hoteles y otros establecimientos similares"
+9221,9,Limpiadores en seco a mano y afines
+9222,9,Limpiadores de vehículos
+9223,9,Limpiadores de ventanas
+9229,9,Otro personal de limpieza
+9310,9,Ayudantes de cocina
+9320,9,Preparadores de comidas rápidas
+9410,9,Vendedores callejeros
+9420,9,"Repartidores de publicidad, limpiabotas y otros trabajadores de oficios callejeros"
+9431,9,Ordenanzas
+9432,9,Mozos de equipaje y afines
+9433,9,"Repartidores, recadistas y mensajeros a pie"
+9434,9,Lectores de contadores y recaudadores de máquinas recreativas y expendedoras
+9441,9,Recogedores de residuos
+9442,9,"Clasificadores de desechos, operarios de punto limpio y recogedores de chatarra"
+9443,9,Barrenderos y afines
+9490,9,Otras ocupaciones elementales
+9511,9,"Peones agrícolas (excepto en huertas, invernaderos, viveros y jardines)"
+9512,9,"Peones agrícolas en huertas, invernaderos, viveros y jardines"
+9520,9,Peones ganaderos
+9530,9,Peones agropecuarios
+9541,9,Peones de la pesca
+9542,9,Peones de la acuicultura
+9543,9,Peones forestales y de la caza
+9601,9,Peones de obras públicas
+9602,9,Peones de la construcción de edificios
+9603,9,"Peones de la minería, canteras y otras industrias extractivas"
+9700,9,Peones de las industrias manufactureras
+9811,9,Peones del transporte de mercancías y descargadores
+9812,9,Conductores de vehículos de tracción animal para el transporte de personas y similares
+9820,9,Reponedores
+0011,0,Oficiales de las fuerzas armadas
+0012,0,Suboficiales de las fuerzas armadas
+0020,0,Tropa y marinería de las fuerzas armadas

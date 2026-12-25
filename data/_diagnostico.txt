@@ -1,0 +1,160 @@
+
+=== dir3_ccaa.xlsx (10913 bytes)
+  -- hoja 'Catálogo Comunidad Autónoma' max_row=None max_col=None
+     []
+     ['Código \nINE', 'Comunidad Autónoma', 'Cod.RCP', 'Cod.DIR2']
+     ['A(2)', 'A(50)', 'A(2)', 'N(2)']
+     ['01', 'Andalucía                                         ', 'AN', '01']
+     ['02', 'Aragón                                            ', 'AR', '02']
+     ['03', 'Principado de Asturias                            ', 'AS', '03']
+
+=== dir3_localidades.xlsx (412968 bytes)
+  -- hoja 'Catálogo Localidades' max_row=None max_col=None
+     []
+     ['Cod. Entidad', 'Cod. Provincia', 'Cod. Localidad \n(Municipio/ELM)', 'Denominación de Localidad', 'Cod. Isla']
+     []
+     ['A(2)', 'A(2)', 'A(4)', 'A(50)', 'A(2)']
+     ['01', '01', '0014', 'Alegría-Dulantzi']
+     ['01', '01', '0029', 'Amurrio']
+
+=== dir3_provincias.xlsx (11393 bytes)
+  -- hoja 'Catálogo Provincia' max_row=None max_col=None
+     []
+     ['Código \nINE', 'Denominación Provincia', 'Cod.CA']
+     ['A(2)', 'A(50)', 'A(2)']
+     ['01', 'Álava                                             ', 16]
+     ['02', 'Albacete                                          ', '08']
+     ['03', 'Alacant/Alicante                                  ', 10]
+
+=== dir3_tipos_entidad.xlsx (9626 bytes)
+  -- hoja 'Catalogo tipo de Entidad Públic' max_row=None max_col=None
+     []
+     ['Cód. ', 'Entidad Pública']
+     ['A(2)', 'A(50)']
+     ['AE', 'Agencia Estatal']
+     ['AG', 'Otras Agrupaciones']
+     ['AI', 'Autoridad administrativa independiente']
+
+=== dir3_tipos_unidad.xlsx (10151 bytes)
+  -- hoja 'Catálogo Tipo de Unidad' max_row=None max_col=None
+     []
+     ['Cód.', 'Tipo de Unidad Orgánica']
+     ['A(3)', 'A(50)']
+     ['AB', 'Abogacía']
+     ['AD', 'Administración']
+     ['AG', 'Agencia']
+
+=== dir3_unidades_age.xlsx (1255373 bytes)
+  -- hoja 'Unidades AGE V+T' max_row=None max_col=None
+     []
+     ['C_ID_UD_ORGANICA', 'C_DNM_UD_ORGANICA', 'C_ID_NIVEL_ADMON', 'C_ID_TIPO_ENT_PUBLICA', 'N_NIVEL_JERARQUICO', 'C_ID_DEP_UD_SUPERIOR', 'C_DNM_UD_ORGANICA', 'C_ID_DEP_UD_PRINCIPAL', 'C_DNM_UD_ORGANICA', 'B_SW_DEP_EDP_PRINCIPAL', 'C_ID_DEP_EDP_PRINCIPAL', 'EDP.C_DNM_UD_ORGANICA', 'C_ID_ESTADO', 'D_VIG_ALTA_OFICIAL', 'NIF_CIF']
+     ['EA0008567', 'Presidencia del Gobierno', '1', 'MN', '1', 'EA9999999', 'Administracion del Estado', 'EA0008567', 'Presidencia del Gobierno', 'N', '', '', 'V', '', 'S2811001C']
+     ['EA0054947', 'Oficina de Asuntos Económicos y G20', '1', 'MN', '2', 'EA0008567', 'Presidencia del Gobierno', 'EA0008567', 'Presidencia del Gobierno', 'N', '', '', 'V', '27/11/23', 'S2811001C']
+     ['E03168302', 'Gabinete del Presidente del Gobierno', '1', 'MN', '2', 'EA0008567', 'Presidencia del Gobierno', 'EA0008567', 'Presidencia del Gobierno', 'N', '', '', 'V', '15/01/12', 'S2811001C']
+     ['E03170702', 'Secretaria y Oficina del Presidente del Gobierno', '1', 'MN', '2', 'EA0008567', 'Presidencia del Gobierno', 'EA0008567', 'Presidencia del Gobierno', 'N', '', '', 'V', '15/01/12', 'S2811001C']
+  -- hoja 'Leyenda de campos' max_row=None max_col=None
+     []
+     ['C_ID_UD_ORGANICA', 'Código de la UNIDAD orgánica', 'Código que permite identificar la UNIDAD de manera unívoca']
+     ['C_DNM_UD_ORGANICA', 'Nombre de la UNIDAD orgánica', 'Denominación de la UNIDAD']
+     ['C_ID_NIVEL_ADMON', 'Nivel  de Administración', 'Nivel  territorial  de administración  al que pertenece la UNIDAD orgánica, según el artículo 2 de la Ley 39/2015. \nVer Catálogo de valores posibles']
+     ['C_ID_TIPO_ENT_PUBLICA', 'Tipo de Entidad Pública', 'Clasifica distintos tipos de entidades que constituyen la Administración Pública. Por lo general, representa una estructura de unidades orgánicas que constituye una entidad (órgano / organismo) de la Administración Pública.\nVer Catálogo de valores posibles']
+     []
+  -- hoja 'Catálogos de clasificación ' max_row=None max_col=None
+     []
+     ['Catálogo de valores para C_ID_NIVEL_ADMON']
+     ['Cód.', 'Nivel de Administración']
+     [1, 'Administración del Estado']
+     [2, 'Administración Autonómica']
+     [3, 'Administración Local']
+
+=== dir3_unidades_ccaa.xlsx (1288741 bytes)
+  -- hoja 'Unidades CCAA V+T' max_row=None max_col=None
+     []
+     ['C_ID_UD_ORGANICA', 'C_DNM_UD_ORGANICA', 'C_ID_NIVEL_ADMON', 'C_ID_TIPO_ENT_PUBLICA', 'N_NIVEL_JERARQUICO', 'C_ID_DEP_UD_SUPERIOR', 'C_DNM_UD_ORGANICA', 'C_ID_DEP_UD_PRINCIPAL', 'C_DNM_UD_ORGANICA', 'B_SW_DEP_EDP_PRINCIPAL', 'C_ID_DEP_EDP_PRINCIPAL', 'C_DNM_UD_ORGANICA', 'C_ID_ESTADO', 'D_VIG_ALTA_OFICIAL', 'NIF_CIF']
+     ['A01002820', 'Junta de Andalucía', '2', '', '1', 'A99999999', 'Comunidades Autonomas', 'A01002820', 'Junta de Andalucía', 'N', '', '', 'V', '', 'S4111001F']
+     ['A01006827', 'Consejo Consultivo de Andalucía', '2', 'CA', '2', 'A01002820', 'Junta de Andalucía', 'A01002820', 'Junta de Andalucía', 'N', '', '', 'V', '19/04/05', 'S4111001F']
+     ['A01006828', 'Consejo Audiovisual de Andalucía', '2', 'CA', '2', 'A01002820', 'Junta de Andalucía', 'A01002820', 'Junta de Andalucía', 'N', '', '', 'V', '', 'S4111001F']
+     ['A01018825', 'Consejo de Transparencia y Protección de Datos de Andalucía', '2', 'CA', '2', 'A01002820', 'Junta de Andalucía', 'A01002820', 'Junta de Andalucía', 'N', '', '', 'V', '', 'S4111001F']
+  -- hoja 'Leyenda de campos' max_row=None max_col=None
+     []
+     []
+     ['C_ID_UD_ORGANICA', 'Código de la UNIDAD orgánica', 'Código que permite identificar la UNIDAD de manera unívoca']
+     ['C_DNM_UD_ORGANICA', 'Nombre de la UNIDAD orgánica', 'Denominación de la UNIDAD']
+     ['C_ID_NIVEL_ADMON', 'Nivel  de Administración', 'Nivel  territorial  de administración  al que pertenece la UNIDAD orgánica, según el artículo 2 de la Ley 39/2015. \nVer Catálogo de valores posibles']
+     ['C_ID_TIPO_ENT_PUBLICA', 'Tipo de Entidad Pública', 'Clasifica distintos tipos de entidades que constituyen la Administración Pública. Por lo general, representa una estructura de unidades orgánicas que constituye una entidad (órgano / organismo) de la Administración Pública.\nVer Catálogo de valores posibles']
+  -- hoja 'Catálogos de clasificación ' max_row=None max_col=None
+     []
+     ['Catálogo de valores para C_ID_NIVEL_ADMON']
+     ['Cód.', 'Nivel de Administración']
+     [1, 'Administración del Estado']
+     [2, 'Administración Autonómica']
+     [3, 'Administración Local']
+
+=== dir3_unidades_eell.xlsx (2084735 bytes)
+  -- hoja 'Unidades EELL' max_row=None max_col=None
+     []
+     ['C_ID_UD_ORGANICA', 'C_DNM_UD_ORGANICA', 'C_ID_NIVEL_ADMON', 'C_ID_TIPO_ENT_PUBLICA', 'N_NIVEL_JERARQUICO', 'C_ID_AMB_PROVINCIA', 'C_DESC_PROV', 'C_ID_DEP_UD_SUPERIOR', 'C_DNM_UD_ORGANICA', 'C_ID_DEP_UD_PRINCIPAL', 'C_DNM_UD_ORGANICA', 'B_SW_DEP_EDP_PRINCIPAL', 'C_ID_DEP_EDP_PRINCIPAL', 'C_DNM_UD_ORGANICA', 'C_ID_ESTADO', 'D_VIG_ALTA_OFICIAL', 'NIF_CIF', 'CONTACTOS']
+     ['LA0008665', 'Consorcio para la Gestión de Residuos Zona V5', '3', 'CS', '1', '46', 'València/Valencia', 'LA9999999', 'Entidades Locales', 'LA0008665', 'Consorcio para la Gestión de Residuos Zona V5', 'N', '', '', 'V', '', 'P4600110C', 'info@consorciresidus.org']
+     ['LA0008666', 'Consorcio de Residuos Valencia Interior', '3', 'CS', '1', '46', 'València/Valencia', 'LA9999999', 'Entidades Locales', 'LA0008666', 'Consorcio de Residuos Valencia Interior', 'N', '', '', 'V', '', 'Q4601122G', 'admon@consorciovalenciainterior.es']
+     ['LA0009074', 'EDUSI Catarroja-Albal', '3', 'ZZ', '1', '46', 'València/Valencia', 'LA9999999', 'Entidades Locales', 'LA0009074', 'EDUSI Catarroja-Albal', 'N', '', '', 'V', '', 'P4600222F']
+     ['LA0009131', "Dinamig-Agencia D'innovacio i Desenvolupament de la Garrotxa", '3', 'CS', '1', '17', 'Girona', 'LA9999999', 'Entidades Locales', 'LA0009131', "Dinamig-Agencia D'innovacio i Desenvolupament de la Garrotxa", 'N', '', '', 'V', '23/12/16', 'P1700098E']
+  -- hoja 'Leyenda de campos' max_row=None max_col=None
+     []
+     ['C_ID_UD_ORGANICA', 'Código de la UNIDAD orgánica', 'Código que permite identificar la UNIDAD de manera unívoca']
+     ['C_DNM_UD_ORGANICA', 'Nombre de la UNIDAD orgánica', 'Denominación de la UNIDAD']
+     ['C_ID_NIVEL_ADMON', 'Nivel  de Administración', 'Nivel  territorial  de administración  al que pertenece la UNIDAD orgánica, según el artículo 2 de la Ley 39/2015. \nVer Catálogo de valores posibles']
+     ['C_ID_TIPO_ENT_PUBLICA', 'Tipo de Entidad Pública', 'Clasifica distintos tipos de entidades que constituyen la Administración Pública. Por lo general, representa una estructura de unidades orgánicas que constituye una entidad (órgano / organismo) de la Administración Pública.\nVer Catálogo de valores posibles']
+     []
+  -- hoja 'Catálogos de clasificación ' max_row=None max_col=None
+     []
+     ['Catálogo de valores para C_ID_NIVEL_ADMON']
+     ['Cód.', 'Nivel de Administración']
+     [1, 'Administración del Estado']
+     [2, 'Administración Autonómica']
+     [3, 'Administración Local']
+
+=== dir3_unidades_inst.xlsx (111767 bytes)
+  -- hoja 'Unidades INST V+T' max_row=None max_col=None
+     []
+     ['C_ID_UD_ORGANICA', 'C_DNM_UD_ORGANICA', 'C_ID_NIVEL_ADMON', 'C_ID_TIPO_ENT_PUBLICA', 'N_NIVEL_JERARQUICO', 'C_ID_DEP_UD_SUPERIOR', 'C_DNM_UD_ORGANICA', 'C_ID_DEP_UD_PRINCIPAL', 'C_DNM_UD_ORGANICA', 'B_SW_DEP_EDP_PRINCIPAL', 'C_ID_DEP_EDP_PRINCIPAL', 'C_DNM_UD_ORGANICA', 'C_ID_ESTADO', 'D_VIG_ALTA_OFICIAL', 'NIF_CIF']
+     ['I00000001', 'Defensor del Pueblo', '5', '', '1', 'I99999999', 'Institucionales', 'I00000001', 'Defensor del Pueblo', 'N', '', '', 'V', '', 'S2804005C']
+     ['I00000002', 'Gabinete del Defensor', '5', '', '2', 'I00000001', 'Defensor del Pueblo', 'I00000001', 'Defensor del Pueblo', 'N', '', '', 'V', '', 'S2804005C']
+     ['I00000003', 'Gabinete de Comunicación', '5', '', '2', 'I00000001', 'Defensor del Pueblo', 'I00000001', 'Defensor del Pueblo', 'N', '', '', 'V', '', 'S2804005C']
+     ['I00000004', 'Unidad del Mecanismo Nacional de Prevención de la Tortura', '5', '', '2', 'I00000001', 'Defensor del Pueblo', 'I00000001', 'Defensor del Pueblo', 'N', '', '', 'V', '', 'S2804005C']
+  -- hoja 'Leyenda de campos' max_row=None max_col=None
+     []
+     ['C_ID_UD_ORGANICA', 'Código de la UNIDAD orgánica', 'Código que permite identificar la UNIDAD de manera unívoca']
+     ['C_DNM_UD_ORGANICA', 'Nombre de la UNIDAD orgánica', 'Denominación de la UNIDAD']
+     ['C_ID_NIVEL_ADMON', 'Nivel  de Administración', 'Nivel  territorial  de administración  al que pertenece la UNIDAD orgánica, según el artículo 2 de la Ley 39/2015. \nVer Catálogo de valores posibles']
+     ['C_ID_TIPO_ENT_PUBLICA', 'Tipo de Entidad Pública', 'Clasifica distintos tipos de entidades que constituyen la Administración Pública. Por lo general, representa una estructura de unidades orgánicas que constituye una entidad (órgano / organismo) de la Administración Pública.\nVer Catálogo de valores posibles']
+     []
+  -- hoja 'Catálogos de clasificación ' max_row=None max_col=None
+     []
+     ['Catálogo de valores para C_ID_NIVEL_ADMON']
+     ['Cód.', 'Nivel de Administración']
+     [1, 'Administración del Estado']
+     [2, 'Administración Autonómica']
+     [3, 'Administración Local']
+
+=== dir3_unidades_univ.xlsx (497326 bytes)
+  -- hoja 'Unidades AGE V+T' max_row=None max_col=None
+     []
+     ['C_ID_UD_ORGANICA', 'C_DNM_UD_ORGANICA', 'C_ID_NIVEL_ADMON', 'C_ID_TIPO_ENT_PUBLICA', 'N_NIVEL_JERARQUICO', 'C_ID_DEP_UD_SUPERIOR', 'C_DNM_UD_ORGANICA', 'C_ID_DEP_UD_PRINCIPAL', 'C_DNM_UD_ORGANICA', 'B_SW_DEP_EDP_PRINCIPAL', 'C_ID_DEP_EDP_PRINCIPAL', 'C_DNM_UD_ORGANICA', 'C_ID_ESTADO', 'D_VIG_ALTA_OFICIAL', 'NIF_CIF']
+     ['U00000001', 'Conferencia de Rectores de las Universidades Españolas', '4', '', '1', 'U99999999', 'Universidades', 'U00000001', 'Conferencia de Rectores de las Universidades Españolas', 'N', '', '', 'V']
+     ['U00100001', 'Universidad de Alicante', '4', 'UN', '1', 'U99999999', 'Universidades', 'U00100001', 'Universidad de Alicante', 'N', '', '', 'V', '30/10/79', 'Q0332001G']
+     ['U00100002', 'Oficina de la Rectora', '4', 'UN', '2', 'U00100001', 'Universidad de Alicante', 'U00100001', 'Universidad de Alicante', 'N', '', '', 'V', '', 'Q0332001G']
+     ['U00100013', 'Consejo Social', '4', 'UN', '2', 'U00100001', 'Universidad de Alicante', 'U00100001', 'Universidad de Alicante', 'N', '', '', 'V', '', 'Q0332001G']
+  -- hoja 'Leyenda de campos' max_row=None max_col=None
+     []
+     ['C_ID_UD_ORGANICA', 'Código de la UNIDAD orgánica', 'Código que permite identificar la UNIDAD de manera unívoca']
+     ['C_DNM_UD_ORGANICA', 'Nombre de la UNIDAD orgánica', 'Denominación de la UNIDAD']
+     ['C_ID_NIVEL_ADMON', 'Nivel  de Administración', 'Nivel  territorial  de administración  al que pertenece la UNIDAD orgánica, según el artículo 2 de la Ley 39/2015. \nVer Catálogo de valores posibles']
+     ['C_ID_TIPO_ENT_PUBLICA', 'Tipo de Entidad Pública', 'Clasifica distintos tipos de entidades que constituyen la Administración Pública. Por lo general, representa una estructura de unidades orgánicas que constituye una entidad (órgano / organismo) de la Administración Pública.\nVer Catálogo de valores posibles']
+     []
+  -- hoja 'Catálogos de clasificación ' max_row=None max_col=None
+     []
+     ['Catálogo de valores para C_ID_NIVEL_ADMON']
+     ['Cód.', 'Nivel de Administración']
+     [1, 'Administración del Estado']
+     [2, 'Administración Autonómica']
+     [3, 'Administración Local']

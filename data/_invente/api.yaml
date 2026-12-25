@@ -1,0 +1,353 @@
+swagger: "2.0"
+info:
+  title: API Invente
+  description: Descripción de la API para ofrecer información desde Invente
+  version: pro 2.0
+host: www.pap.hacienda.gob.es
+basePath: /Invente2/api
+schemes:
+  - https
+produces: 
+  - json
+  - xml
+  
+
+paths:
+
+          
+  /EntidadesSPI:
+    get:
+      tags:
+      - "entidadSPI"
+      summary: "devuelve el inventario del SPI con las entidades vivas a fecha de la petición"
+      
+      parameters:
+        - name: ambito
+          in: query
+          required: false
+          description: "permite acotar la búsqueda y obtener entes de ámbitos concretos: 1-Administración de las CCAA, 2-Administración de las EELL, 3-Administración General del Estado, 0-De varias Administraciones"
+          type: integer
+          enum:
+              - 1
+              - 2
+              - 3
+              - 0
+      responses:
+        200:
+          description: OK
+          schema:
+            type: array
+            items:
+              $ref: '#/definitions/DatosEntidadSPISencillo'
+        204: 
+           description: NoContent - La solicitud se procesó correctamente pero la respuesta es vacía.
+        500:
+          description: InternalServerError - Servidor encontró una condición inesperada que le impidió cumplir con la solicitud
+  
+  /EntidadesSPI/{codigoInvente}:
+    get:
+      tags:
+      - "entidadSPI"
+      summary: "devuelve los datos completos de una entidad SPI a partir de su código Invente"
+      parameters:
+        - name: codigoInvente 
+          in: path
+          required: true
+          type: string
+          minimum: 1
+          description: "Código invente de la entidad a recuperar"
+      
+      responses:
+        200:
+         description: Objeto que representa la entidad Invente.
+         schema:
+          $ref: '#/definitions/DatosEntidadSPICompleto'
+        204: 
+           description: NoContent - La solicitud se procesó correctamente pero la respuesta es vacía.
+        400:
+          description: Bad Request  - Error con los parametros del API
+        500:
+          description: InternalServerError - Servidor encontró una condición inesperada que le impidió cumplir con la solicitud
+   
+   
+  /EntidadesSPI_ConFiltros:
+    get:
+      tags:
+      - "entidadSPI"
+      summary: "devuelve el inventario del SPI filtrado en base a diferentes criterios. Si no se indica filtro, devuelve el conjunto de entidades, igual que haría el punto de entrada EntidadesSPI. El resultado, en todo caso, será una lista de las entidades que cumplan el filtro indicado, sea este resultado una o varias entidades. El objetivo de esta operación es ofrecer todo lo que hasta ahora se ofrecía desde el antiguo WSDL de Invente, manteniendo operaciones y formato de respuesta."
+      
+      parameters:
+        - name: nif
+          in: query
+          required: false
+          type: string
+          description: "nif de la entidad a localizar"
+        
+        - name: nombreEntidad
+          in: query
+          required: false
+          type: string
+          
+        - name: codDir3
+          in: query
+          required: false
+          type: string
+          
+        - name: CodComunidad
+          in: query
+          required: false
+          type: integer
+          description: "filtra en base a códigos de CCAA. El detalle de estos códigos puede obtenerse desde la operación /ComunidadesAutonomas (disponible próximamente)"
+        
+                
+        - name: CodProvincia
+          in: query
+          required: false
+          type: integer
+          description: "filtra en base a códigos de provincia. El detalle de estos códigos puede obtenerse desde la operación /Provincias (disponible próximamente)"
+        
+      responses:
+        200:
+          description: OK
+          schema:
+            type: array
+            items:
+              $ref: '#/definitions/ListaEntidadesSPICumplenCriterio'
+        204: 
+           description: NoContent - La solicitud se procesó correctamente pero la respuesta es vacía.
+        500:
+          description: InternalServerError - Servidor encontró una condición inesperada que le impidió cumplir con la solicitud
+   
+   
+   
+  /FormasJuridicas:
+      get:
+        tags:
+        - "Maestros"
+        summary: Devuelve una lista de todos las formas jurídicas que maneja Invente
+        produces:
+          - application/json
+        responses:
+          200:
+            description: OK
+            schema:
+              type: array
+              items:
+                $ref: '#/definitions/FormaJuridica'   
+          204: 
+           description: NoContent - La solicitud se procesó correctamente pero la respuesta es vacía.
+          500:
+           description: InternalServerError - Servidor encontró una condición inesperada que le impidió cumplir con la solicitud
+  
+  /CausasAlta:
+      get:
+        tags:
+        - "Maestros"
+        summary: Devuelve una lista de todas las causas de alta que maneja Invente
+        produces:
+          - application/json
+        responses:
+          200:
+            description: OK
+            schema:
+              type: array
+              items:
+                $ref: '#/definitions/CausaAlta' 
+          204: 
+            description: NoContent - La solicitud se procesó correctamente pero la respuesta es vacía.
+          500:
+            description: InternalServerError - Servidor encontró una condición inesperada que le impidió cumplir con la solicitud
+            
+            
+ 
+
+  
+  /errores:
+    get:
+      tags:
+      - "error"
+      summary: "para devolver errores"
+      parameters:
+        - name: codigoError
+          in: query
+          type: string
+          required: false
+          description: "parámetro para recuperar un error concreto"
+      responses:
+        200:
+          description: OK
+          schema:
+            type: array
+            items:
+              $ref: '#/definitions/Error'
+              
+ 
+
+definitions:
+
+   # Schema para definir un objeto DatosEntidad del SPI sencillo
+  DatosEntidadSPISencillo:
+    type: object
+    properties:
+      codigoInvente:
+        type: string
+        example: INV000000
+        description: código Invente de la entidad 
+      nombre:
+        type: string
+        example: Entidad de prueba
+        description: nombre de la entidad 
+      nif:
+        type: string
+        example: 0123456A
+        description: nif de la entidad 
+      codigoDir3:
+        type: string
+        example: 000000ABC
+        description: dir3 de la entidad 
+      tipoEnte:  
+        type: integer
+        example: 1
+        description: valor numérico que indica la forma jurídica. Su literal asociado puede obtenerse desde la lista de formas jurídicas que el servicio ofrece
+      fechaAlta:
+        type: string
+        example: 1900-01-01
+        description: fecha de alta de la entidad
+        
+  # Schema para definir un objeto DatosEntidad del SPI completo
+  DatosEntidadSPICompleto:
+    type: object
+    properties:
+      codigoInvente:
+        type: string
+        example: INV000000
+        description: código Invente de la entidad 
+      nombre:
+        type: string
+        example: Entidad de prueba
+        description: nombre de la entidad 
+      nif:
+        type: string
+        example: 0123456A
+        description: nif de la entidad 
+      codigoDir3:
+        type: string
+        example: 000000ABC
+        description: dir3 de la entidad 
+      tipoEnte:  
+        type: integer
+        example: 1
+        description: valor numérico que indica la forma jurídica. Su literal asociado puede obtenerse desde la lista de formas jurídicas que el servicio ofrece
+      fechaAlta:
+        type: string
+        example: 1
+        description: fecha de alta de la entidad
+      causaAlta:
+        type: integer
+        example: 1
+        description: valor numérico que indica la causa del alta. Su literal asociado puede obtenerse desde la lista de causas de alta que el servicio ofrece
+      DatosPostales:
+        $ref: '#/definitions/DatosPostalesEntidad'
+    
+  # Schema para definir un objeto FormaJuridica
+  DatosPostalesEntidad:
+    type: object
+    properties:
+      nombreVia:
+        type: string
+        example: calle Hierro
+      numeroVia:
+        type: string
+        example: 4, portal F      
+  
+  # Schema para definir un objeto FormaJuridica
+  FormaJuridica:
+    type: object
+    properties:
+      id:
+        type: integer
+        example: 1
+      nombre:
+        type: string
+        example: Consorcio
+  
+   # Schema para definir un objeto CausaAlta
+  CausaAlta:
+    type: object
+    properties:
+      id:
+        type: integer
+        example: 1
+      nombre:
+        type: string
+        example: De nueva creación      
+        
+   # Schema para definir un objeto Error
+  Error:
+   type: object
+   properties:
+      codigoError:
+        type: string
+        example: E001
+      descripcionError:
+        type: string
+        example: Es obligatorio indicar el ejercicio
+
+   # Schema para definir un objeto entidades modificadas
+  EntidadesModificadas:
+     type: object
+     properties:
+        Codigo:
+          type: string
+          example: INV00000004
+        HistoricoCambios:
+          type: array
+          items:
+                type: object
+                properties:
+                  Campo:
+                    type: string
+                    example: field1
+                  ValorAntiguo:
+                    type: string
+                    example: VALOR ANTIGUO
+                  ValorNuevo:
+                    type: string
+                    example: VALOR NUEVO
+                  Fecha:
+                    type: string
+                    format: date
+                    example: 23-09-2021
+  
+   # Schema para definir un objeto con una lista de entidades
+  ListaEntidadesSPICumplenCriterio:
+     type: object
+     properties:
+        Total:
+          type: integer
+          example: 2
+          description: indica el número de entidades que cumplen el criterio
+        Fecha:
+          type: string
+          format: date
+          example: 2025-11-07
+          description: fecha en que se ha realizado la petición
+        EntidadesSPI:
+          type: array
+          items:
+                type: object
+                properties:
+                  CodigoInvente:
+                    type: string
+                  DenominacionSocial:
+                    type: string
+                  FormaJuridica_Codigo:
+                    type: string
+                  FormaJuridica_Descripcion:
+                    type: string
+                  NIF:
+                    type: string
+                  codigoDir3:
+                    type: string
+                  codigoOrigen:
+                    type: string
