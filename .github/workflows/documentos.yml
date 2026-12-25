@@ -50,7 +50,7 @@ jobs:
           python3 -I scripts/documentos/listado.py data "$(date -u +%Y)" 2>> data/_documentos.log
       - name: Fechas de examen anunciadas en el BOE
         continue-on-error: true
-        run: python3 -I scripts/fechas/examenes.py cache-docs data 4 6 2>> data/_documentos.log; tail -5 data/_documentos.log
+        run: python3 -I scripts/fechas/examenes.py cache-docs data 10 6 2>> data/_documentos.log; tail -5 data/_documentos.log
       - name: Guardar caché
         if: always()
         run: |

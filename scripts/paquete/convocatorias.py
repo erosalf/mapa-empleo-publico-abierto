@@ -9,12 +9,13 @@ También escribe, junto a SALIDA, repetidas.jsonl: las copias de CIDO en catalá
 para que la web retire la copia si ya la tenía ({"u": copia, "por": [originales]}). «sustituye»: copias a las que reemplaza una nueva.
 Uso: convocatorias.py DATA DESDE(AAAA-MM-DD) SALIDA.jsonl [NODOS.tsv]   (NODOS: enlaces que ya están en la web)
 """
-import array, base64, csv, glob, json, re, sys
+import array, base64, csv, datetime as dt, glob, json, re, sys
 from collections import Counter
 from pathlib import Path
 
 DATA, DESDE, SALIDA = Path(sys.argv[1]), sys.argv[2], sys.argv[3]
 NODOS = sys.argv[4] if len(sys.argv) > 4 else None
+HOY = dt.date.today().isoformat()  # algunas webs dan como fecha la del cierre del plazo
 PRIVADA = re.compile(r"Universitat Internacional de Catalunya")  # no es empleo público; web_datos.py también la quita
 WEB = DATA.resolve().parent / "web" / "datos"
 
@@ -83,7 +84,7 @@ with open(SALIDA, "w", encoding="utf-8") as out:
             n["cido_estatal"] += 1; continue
         vistas.add(u)
         out.write(json.dumps({
-            "i": p["id"], "fecha": p["fecha"], "ent": E[e][0] if e != 65535 else "", "acto": "convocatoria",
+            "i": p["id"], "fecha": min(p["fecha"], HOY), "ent": E[e][0] if e != 65535 else "", "acto": "convocatoria",
             "proceso": v("proceso"), "plazas": C["plazas"][j], "puesto": M["puestos"][C["puesto"][j]],
             "cat": M["catalogo"][c - 1][0] if c else "", "familia": v("familia"), "sistema": v("sistema"), "turno": v("turno"),
             "personal": v("personal"), "grupos": v("grupos"), "boletin": v("boletin"), "duracion": v("duracion"),
