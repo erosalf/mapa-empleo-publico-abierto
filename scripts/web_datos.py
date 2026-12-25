@@ -446,13 +446,22 @@ def main():
     # El original es el del BOE (en castellano): la copia de CIDO se marca como repetida si cita un BOE que tenemos.
     ficha_uid = {r['uid']: r for r in fichas}
     dias_boe = {f['dia'] for f in filas if f['_bol'] == 'boe'}
+    # Si la entidad es catalana, la copia solo sobra cuando el BOE trae ese día una convocatoria de la misma entidad: se queda
+    # la del BOE, en castellano. Las que solo están en catalán se conservan.
+    boe_por = defaultdict(list)  # (entidad, día) -> convocatorias del BOE
+    for f in filas:
+        if f['_bol'] == 'boe' and f['_acto'] == 'convocatoria' and f['_eid']:
+            boe_por[(f['_eid'], f['dia'])].append(f)
+    del_estado = re.compile(r'Banco de España|Tribunal (de Cuentas|Constitucional|Supremo)|Cortes Generales|Congreso de los Diputados|Senado|'
+                            r'Consejo (General del Poder Judicial|de Estado|de Seguridad Nuclear)|Defensor del Pueblo')
     ncido = 0
     for f in filas:
         if f['_bol'] != 'cido' or f['dup'] or not f['_cit']:
             continue
         fi = ficha_uid.get(f['_eid'])
-        if not fi or not (fi['ambito'] == 'estatal' or fi['ccaa'] not in ('', '09')):
+        if not fi:
             continue
+        de_fuera = fi['ambito'] == 'estatal' or fi['ccaa'] not in ('', '09') or del_estado.search(fi['nombre'])
         for c in f['_cit'].split('|'):
             x = c.split(':')
             if x[0] == 'boe' and len(x) > 2 and x[2][:4].isdigit():
@@ -460,9 +469,14 @@ def main():
                     d = (datetime.date.fromisoformat(x[2]) - DIA0).days
                 except ValueError:
                     continue
-                if d in dias_boe:
+                mismas = boe_por.get((f['_eid'], d), ()) if f['_acto'] == 'convocatoria' else ()
+                if fi['ambito'] not in ('local', 'universidades'):  # la Generalitat publica muchas a la vez: mismas plazas y fechas cercanas
+                    mismas = [g for g in mismas if g['plazas'] == f['plazas'] != 65535 and 0 <= d - f['dia'] <= 120]
+                if mismas or (de_fuera and d in dias_boe):
                     f['dup'] = 1
                     ncido += 1
+                    for g in mismas:
+                        g['dup'] = 0
                     break
     print('copias de CIDO (en catalán) de convocatorias del BOE marcadas como repetidas:', ncido, file=sys.stderr)
 
