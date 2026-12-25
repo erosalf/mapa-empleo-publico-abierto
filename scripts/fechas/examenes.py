@@ -15,7 +15,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-VERSION = 1
+VERSION = 2
 MESES = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7, "agosto": 8,
          "septiembre": 9, "setiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12}
 R_MES = "|".join(MESES)
@@ -28,8 +28,12 @@ ANTES_NO = re.compile(r"(resoluci[oó]n|orden|acuerdo|decreto|anuncio|bolet[ií]
                       r"|de fecha|convocad[ao]s? (por|mediante)|firmad|ley|instrucci[oó]n|circular|hasta (el )?(d[ií]a )?"
                       r"|plazo|antes del?|a partir del?|desde el|nacid[oa]s?|cumplid|edad|aprobad[ao]s? (por|mediante|el)"
                       r"|sesi[oó]n (celebrada|de)|reuni[oó]n|celebrad[ao] el|realizad[ao] el|de \d{1,2} de)\W*(\w+\W+){0,2}$", re.I)
+# una fecha sin año («el día 27 de febrero») solo vale si el texto la presenta como la del examen; si no, casi siempre es
+# la de una norma o un boletín citados («Orden PJC/144/2026, de 24 de febrero», «BOE de 22 de diciembre»)
+ANTES_SI = re.compile(r"(\bd[ií]as?|\bser[aá]n?|\bcelebrar[aá]n?|\bcelebrarse|\btendr[aá]n? lugar|\brealizar[aá]n?|\bcabo)\W+((el|los|en|d[ií]as?|pr[oó]ximo)\W+){0,3}$", re.I)
+CITA = re.compile(r"(\d+/\d{4}|\bn[uú]m(ero|\.)? ?\d+|bolet[ií]n[^.;]{0,40}|\bboe\b)[»”\")\W]*(de|del)?\W*(d[ií]a\W*)?$", re.I)
 ORDINAL = re.compile(r"\b(primer|segundo|tercer|cuarto|quinto|sexto|[uú]nico)\s+ejercicio|\b(primera|segunda|tercera|cuarta|[uú]nica)\s+prueba"
-                     r"|prueba (de \w+|f[ií]sica|pr[aá]ctica|te[oó]rica|psicot[eé]cnica|de conocimientos)|ejercicio (te[oó]rico|pr[aá]ctico|de \w+)"
+                     r"|prueba (de \w+|f[ií]sica|pr[aá]ctica|te[oó]rica|psicot[eé]cnica|de conocimientos)|ejercicio (te[oó]rico|pr[aá]ctico|de (?!la\b|los\b|las\b|el\b)\w+)"
                      r"|entrevista|audici[oó]n|reconocimiento m[eé]dico|lectura", re.I)
 HORA = re.compile(r"a las (\d{1,2})(?:[:.,](\d{2}))?\s*(h\b|horas)?", re.I)
 
@@ -80,7 +84,10 @@ def fechas_examen(ps, pub):
             if not ctx:
                 continue
             for m in R_FECHA.finditer(fr):
-                if ANTES_NO.search(fr[max(0, m.start() - 60):m.start()]):
+                antes = fr[max(0, m.start() - 60):m.start()]
+                if ANTES_NO.search(antes) or CITA.search(antes):
+                    continue
+                if m.group(1) and not m.group(3) and not ANTES_SI.search(antes):
                     continue
                 f = _fecha(m, pub)
                 if not f or f <= pub or (f - pub).days > 400:
