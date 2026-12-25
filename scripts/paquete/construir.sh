@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Prepara en SALIDA el paquete diario que descarga buscaopo.es: convocatorias, documentos y fechas (JSONL en gzip)
+# Prepara en SALIDA el paquete diario que descarga buscaopo.es: convocatorias, copias repetidas, documentos y fechas (JSONL en gzip)
 # y manifiesto.json con la fecha, las cifras y la huella SHA-256 de cada fichero. No contiene claves ni direcciones.
 # Uso: construir.sh CACHE_DOCS SALIDA      DIAS_NUEVAS (45) y DIAS_DOCUMENTOS (365): cuántos días atrás se miran
 # EXIGE_PRIVACIDAD=1: se niega a terminar si falta el filtro de datos personales (scripts/privacidad.py)
@@ -32,12 +32,12 @@ if Path("scripts/privacidad.py").exists():   # en el repositorio público: sin n
 elif len(sys.argv) > 2 and sys.argv[2] == "1":
     sys.exit("Falta scripts/privacidad.py: no se publica el paquete")
 m = {"version": 1, "generado": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "ficheros": {}, "ultima_fecha": ultima}
-for nombre in ("convocatorias", "documentos", "fechas"):
+for nombre in ("convocatorias", "repetidas", "documentos", "fechas"):
     b = (S / f"{nombre}.jsonl").read_bytes()
     if limpia:
         # los enlaces e id salen ya limpios de data/ y son la clave con la que empareja la web: no se vuelven a tocar
         filas = [json.loads(l) for l in b.decode("utf-8").split("\n") if l]
-        b = "".join(json.dumps({**limpia(x), **{k: x[k] for k in ("i", "id", "u", "url") if k in x}}, ensure_ascii=False) + "\n"
+        b = "".join(json.dumps({**limpia(x), **{k: x[k] for k in ("i", "id", "u", "url", "por", "sustituye") if k in x}}, ensure_ascii=False) + "\n"
                     for x in filas).encode("utf-8")
     z = gzip.compress(b, 9, mtime=0)
     (S / f"{nombre}.jsonl.gz").write_bytes(z)

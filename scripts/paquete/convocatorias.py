@@ -5,6 +5,8 @@
 fichero puede repetir convocatorias de días anteriores: eso permite recuperar las que un boletín publica con retraso.
 No salen las repetidas del BOE, la provisión de puestos, las copias de CIDO de convocatorias estatales ni la UIC.
 Antes hay que ejecutar scripts/puestos.py y scripts/web_datos.py (con los mismos datos).
+También escribe, junto a SALIDA, repetidas.jsonl: las copias de CIDO en catalán que sobran y el enlace del original del BOE,
+para que la web retire la copia si ya la tenía ({"u": copia, "por": [originales]}). «sustituye»: copias a las que reemplaza una nueva.
 Uso: convocatorias.py DATA DESDE(AAAA-MM-DD) SALIDA.jsonl [NODOS.tsv]   (NODOS: enlaces que ya están en la web)
 """
 import array, base64, csv, glob, json, re, sys
@@ -43,6 +45,24 @@ pubs.sort(key=lambda r: (r["fecha"], r["boletin"], r["id"]))  # mismo orden que 
 assert len(pubs) == len(textos) == M["n"]
 hay = {corta(l.split("\t")[0]) for l in open(NODOS, encoding="utf-8") if l.startswith("http")} if NODOS else set()
 D, n, vistas = M["dic"], Counter(), set()
+boe_por = {}   # (entidad, fecha) -> enlaces de sus convocatorias del BOE que no están repetidas
+for j, p in enumerate(pubs):
+    if p["boletin"] == "boe" and p["tipo_acto"] == "convocatoria" and p["fecha"] >= DESDE and p["entidad_uid"] and not C["dup"][j]:
+        boe_por.setdefault((p["entidad_uid"], p["fecha"]), []).append((j, corta(p["url_html"] or p["url_pdf"])))
+sustituye, repetidas = {}, []
+for j, p in enumerate(pubs):
+    # sin límite de fecha: CIDO suele publicar semanas antes que el extracto del BOE
+    if p["boletin"] == "cido" and p["tipo_acto"] == "convocatoria" and C["dup"][j]:
+        dias = {c.split(":")[2] for c in p["boletines_citados"].split("|") if c.startswith("boe:") and c.count(":") > 1}
+        amplia = C["ent"][j] == 65535 or M["dic"]["ambito"][E[C["ent"][j]][3]] not in ("local", "universidades")
+        por = sorted({u for d in dias for k, u in boe_por.get((p["entidad_uid"], d), ()) if not amplia or C["plazas"][k] == C["plazas"][j] != 65535})
+        if por:
+            u = corta(p["url_html"] or p["url_pdf"])
+            repetidas.append({"u": u, "por": por})
+            for x in por:
+                sustituye.setdefault(x, []).append(u)
+(Path(SALIDA).parent / "repetidas.jsonl").write_text("".join(json.dumps(r) + "\n" for r in repetidas), encoding="utf-8")
+n["copias_de_cido"] = len(repetidas)
 with open(SALIDA, "w", encoding="utf-8") as out:
     for j, p in enumerate(pubs):
         if p["fecha"] < DESDE or p["tipo_acto"] != "convocatoria":
@@ -67,7 +87,8 @@ with open(SALIDA, "w", encoding="utf-8") as out:
             "proceso": v("proceso"), "plazas": C["plazas"][j], "puesto": M["puestos"][C["puesto"][j]],
             "cat": M["catalogo"][c - 1][0] if c else "", "familia": v("familia"), "sistema": v("sistema"), "turno": v("turno"),
             "personal": v("personal"), "grupos": v("grupos"), "boletin": v("boletin"), "duracion": v("duracion"),
-            "estab": C["estab"][j], "titulo": textos[j][0], "url": textos[j][1]}, ensure_ascii=False) + "\n")
+            "estab": C["estab"][j], "titulo": textos[j][0], "url": textos[j][1],
+            **({"sustituye": sustituye[u]} if u in sustituye else {})}, ensure_ascii=False) + "\n")
         n["nuevas"] += 1
         n["nuevas:" + p["boletin"]] += 1
 print(dict(n), file=sys.stderr)
