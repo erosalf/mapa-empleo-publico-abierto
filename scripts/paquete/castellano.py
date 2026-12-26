@@ -28,7 +28,7 @@ ANTES = [(r"’", "'"), (r"\bmateniment\b", "manteniment"), (r"\bmanteniment lli
 DESPUES = [
     (r"\b([Dd])elineando\b", r"\1elineante"), (r"\b([Vv])igilando\b", r"\1igilante"), (r"\b([Aa])yudando\b", r"\1yudante"),
     (r"\b(Técnico|Técnica|técnico|técnica|Grado|grado) median([oa])\b", r"\1 medi\2"), (r"\bTécnic\b", "Técnico"), (r"\bde de\b", "de"),
-    (r"ció\b", "ción"), (r"\bde l'(?=[Ee]scala)", "de la "), (r"\bEduación\b", "Educación"),
+    (r"ció\b", "ción"), (r"\bl'(?=[Ee]scala)", "la "), (r"\bCaporals\b", "Cabos"), (r"\bGrande Canaria\b", "Gran Canaria"), (r"\bGrado Mediano\b", "Grado Medio"), (r"\bEduación\b", "Educación"),
     (r"\bFecha (Lakes?|Environtment|Environment|Scientist|Engineer)\b", r"Data \1"), (r"\bMestre\b", "Maestro"), (r"\bmestre\b", "maestro"),
     (r"\b([Bb])ioinformàtica\b", r"\1ioinformática"), (r"\b([Bb])ioinformàtic\b", r"\1ioinformático"), (r"\bmetereològiques\b", "meteorológicas"),
     (r"\bgeociències\b", "geociencias"), (r"\bInmunologia\b", "Inmunología"), (r"\b(Ciencias|Áreas|Especies|Reservas) Marines\b", r"\1 Marinas"),

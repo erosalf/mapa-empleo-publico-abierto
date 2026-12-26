@@ -70,7 +70,9 @@ for j, p in enumerate(pubs):
 (Path(SALIDA).parent / "repetidas.jsonl").write_text("".join(json.dumps(r) + "\n" for r in repetidas), encoding="utf-8")
 n["copias_de_cido"] = len(repetidas)
 # Lo de CIDO que también está en castellano: título y enlace nuevos, por posición en pubs
-cast, solo_cido, copias = {}, set(), {r["u"] for r in repetidas}
+cast, solo_cido = {}, set()
+saldran = {corta(p["url_html"] or p["url_pdf"]) for p in pubs if p["boletin"] == "boe" and p["proceso"] != "provision_puestos"}
+copias = {r["u"] for r in repetidas if saldran & set(r["por"])}  # las de concursos de traslado no: su original no se carga
 if not os.environ.get("SIN_CASTELLANO"):
     cido = [(j, p) for j, p in enumerate(pubs) if p["boletin"] == "cido" and p["fecha"] >= DESDE and p["tipo_acto"] == "convocatoria"]
     castellano.precarga(c[2] for _, p in cido for c in castellano.citas(p, "boe") if c[2])
