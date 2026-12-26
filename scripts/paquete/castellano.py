@@ -5,9 +5,9 @@ buscaopo.es deja en catalán solo lo que únicamente existe en catalán. Este m�
 sigue a la vista, qué título y qué enlace en castellano le tocan:
   - si cita el BOE: el anuncio del BOE (o el sumario de ese día, si no se puede saber cuál es);
   - si convoca un organismo estatal: su página de empleo en castellano;
-  - si cita el DOGC: el sumario de ese número en la edición en castellano (el portal del DOGC no permite la lectura
-    automática de sus anuncios, así que no se busca el anuncio concreto).
-El enlace nuevo termina en «#cido-<id>»: la web lo usa para seguir emparejando documentos y fechas con la ficha de CIDO.
+  - si cita el DOGC, que tiene edición en castellano: solo el título; el enlace sigue siendo la ficha de CIDO (el portal del
+    DOGC no permite la lectura automática, así que no se puede buscar el anuncio concreto).
+Un enlace nuevo termina en «#cido-<id>»: la web lo usa para seguir emparejando documentos y fechas con la ficha de CIDO.
 
 Los títulos se traducen con Apertium (paquetes apertium, apertium-spa-cat, cg3 y apertium-lex-tools) más las correcciones
 de aquí abajo. Los puestos con nombre en inglés se dejan como están: solo cambia «1 plaça de».
@@ -23,7 +23,8 @@ INGLES = re.compile(r"\b(the|of|for|and|in|to|on|with|engineer(?:ing)?|research(
 CATALAN = re.compile(r"(?i)[·ç]|\b(amb|per|dels?|als?|i|les|tècnics?|enginyers?|cap|suport|gestió|treball\w*|investigador|tècniques|recerca|projectes|sistemes|d'\w+|l'\w+)\b|ció\b|\w+(?:isme|atge|itat)\b")
 # Antes de traducir: erratas y palabras que Apertium no conoce o entiende mal en este dominio
 ANTES = [(r"’", "'"), (r"\bmateniment\b", "manteniment"), (r"\bmanteniment llits\b", "manteniment de lleres"), (r"\bmediterraneo\b", "Mediterrani"),
-         (r"\bCap d'", "Jefe d'"), (r"\bCap de\b", "Jefe de"), (r"(?<!de )(?<!el )\bCap (?=[a-zà-ÿ])", "Jefe "), (r"\s+", " ")]
+         (r"\bCap d'", "Jefe d'"), (r"\bCap de\b", "Jefe de"), (r"(?<!de )(?<!el )\bCap (?=[a-zà-ÿ])", "Jefe "), (r"\bCap (?=Secció|Departament|Servei|Unitat|Àrea)", "Jefe "),
+         (r"\bEnginyaria\b", "Enginyeria"), (r"\s+", " ")]
 # Después: (expresión, sustituto)
 DESPUES = [
     (r"\b([Dd])elineando\b", r"\1elineante"), (r"\b([Vv])igilando\b", r"\1igilante"), (r"\b([Aa])yudando\b", r"\1yudante"),
@@ -41,6 +42,16 @@ DESPUES = [
     (r"\burbanismo a carreteras\b", "urbanismo en carreteras"), (r"\bferroviaria a obra\b", "ferroviaria en obra"), (r"\bplazas de alumnas\b", "plazas de alumnos"),
     (r"\bObservador científicos\b", "Observadores científicos"), (r"\bpesqueros arrastradores\b", "pesqueros arrastreros"), (r"\btráficos de ámbito transfronterizos\b", "tráficos transfronterizos"),
     (r"^Personal factor de circulación\b", "Factor de circulación"), (r"\bmodelo analysist\b", "model analyst"), (r"\bPIF 2026 Callo\b", "PIF 2026 Call"),
+    (r"\bEscuela Cuna\b", "Escuela Infantil"), (r"\b([Ee])scuela cuna\b", r"\1scuela infantil"), (r"\bGuirigay\b", "Guirigall"),
+    (r"\bCimientos\b", "Fundamentos"), (r"\bcimientos\b", "fundamentos"), (r"\bCaporal\b", "Cabo"), (r"\bcaporal\b", "cabo"),
+    (r"\bPla ([Ll]ocal|[Mm]unicipal|de)\b", r"Plan \1"), (r"\b(Plan (?:[Ll]ocal |[Mm]unicipal )?)de Ocupació(?:n|0)( Local| Municipal)?", r"\1de Empleo\2"),
+    (r"R-D-y\b", "R+D+i"), (r"\bMosso (?=de |\()", "Mozo "), (r"\bSEIS\b", "SIS"), (r"\bplanxador\b", "planchador"),
+    (r"\b(?:a la|de la) desechería municipal\b", "del punto limpio municipal"), (r"\bTènic\b", "Técnico"), (r"\bEnginyeri\b", "Ingeniería"),
+    (r"\bpaleteria\b", "albañilería"), (r"\bPaleteria\b", "Albañilería"), (r"\bpaleta\b", "albañil"), (r"\bHoteleria\b", "Hostelería"), (r"\bhoteleria\b", "hostelería"),
+    (r"\bGeodinàmica\b", "Geodinámica"), (r"\bCitotècnic\b", "Citotécnico"), (r"\bbariàtrica\b", "bariátrica"), (r"\bbiliopancreàtica\b", "biliopancreática"),
+    (r"\bclavicèmbal\b", "clavicémbalo"), (r"\bFacultat\b", "Facultad"), (r"\bal làrea\b", "al área"), (r"\bmedio medio ambiente\b", "medio de medio ambiente"),
+    (r"(?<!adscrito )(?<!adscrita )(?<!adscripción )(?<!apoyo )(?<!Adjunto )(?<!adjunto )\ba(?:l (?=Departamento\b)| la (?=(?:Escuela|Dirección)\b))", "@EN@"),
+    (r"@EN@(?=Departamento)", "en el "), (r"@EN@", "en la "),
 ]
 RESTOS = re.compile(r"(?i)[·ç]|\b(plaça|places|amb|tècnic\w*|enginyer\w*|treball\w*|recerca|gestió|serveis?|dels|els|convocatòria|ajuntament|oficis|borsa)\b|\w(?:ció|(?<!Bellvi)tge)\b")
 
@@ -176,7 +187,7 @@ def citas(p, boletin):
     return [c.split(":") for c in p["boletines_citados"].split("|") if c.startswith(boletin + ":") and c.count(":") > 1]
 
 
-def destino(p, estatal, dogc=False):
+def destino(p, estatal):
     """(enlace, texto del enlace) en castellano para una convocatoria de CIDO (fila de data/), o None si solo está en catalán."""
     boe = sorted({c[2] for c in citas(p, "boe") if c[2]})
     n = p["id"].split("-")[-1]
@@ -188,7 +199,6 @@ def destino(p, estatal, dogc=False):
     if estatal:
         u = pagina(p["url_pdf"], p["entidad_nombre"])
         return (f"{u}#cido-{n}", "Ver en la web del organismo") if u else (p["url_html"], "Ver el anuncio en CIDO")
-    num = [c[1] for c in sorted(citas(p, "dogc"), key=lambda c: c[2]) if c[1].isdigit() and int(c[1])]
-    if dogc and num:
-        return f"https://dogc.gencat.cat/es/sumari-del-dogc/?numDOGC={num[0]}#cido-{n}", "Ver en el DOGC en castellano"
+    if citas(p, "dogc"):
+        return p["url_html"], "Ver en el boletín oficial"
     return None
