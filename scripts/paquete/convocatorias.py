@@ -9,7 +9,7 @@ También escribe, junto a SALIDA, repetidas.jsonl: las copias de CIDO en catalá
 para que la web retire la copia si ya la tenía ({"u": copia, "por": [originales]}). «sustituye»: copias a las que reemplaza una nueva.
 Y castellano.jsonl: título y enlace en castellano de lo que CIDO trae en catalán pero también existe en castellano (castellano.py),
 para cambiarlos en las fichas que la web ya tiene ({"u": copia, "titulo", "url", "et": texto del enlace}). Las nuevas salen ya así.
-DOGC=1: también las que citan el DOGC, que tiene edición en castellano. SIN_CASTELLANO=1: no traduce nada.
+«de» es el título en catalán. De las que citan el DOGC solo cambia el título. SIN_CASTELLANO=1: no traduce nada.
 Uso: convocatorias.py DATA DESDE(AAAA-MM-DD) SALIDA.jsonl [NODOS.tsv]   (NODOS: enlaces que ya están en la web)
 """
 import array, base64, csv, datetime as dt, glob, json, os, re, sys
@@ -78,7 +78,7 @@ if not os.environ.get("SIN_CASTELLANO"):
     castellano.precarga(c[2] for _, p in cido for c in castellano.citas(p, "boe") if c[2])
     for j, p in cido:
         ambito = M["dic"]["ambito"][E[C["ent"][j]][3]] if C["ent"][j] != 65535 else ""
-        d = castellano.destino(p, castellano.es_estatal(p["entidad_nombre"], ambito), dogc=os.environ.get("DOGC") == "1")
+        d = castellano.destino(p, castellano.es_estatal(p["entidad_nombre"], ambito))
         if d and corta(p["url_html"]) not in copias:  # las copias se retiran: no hace falta traducirlas
             cast[j] = d
             # Adif, Enaire… anuncian en la sección V del BOE, que no recogemos: su convocatoria solo nos llega por CIDO.
@@ -93,7 +93,7 @@ if not os.environ.get("SIN_CASTELLANO"):
             n["titulo_dudoso"] += 1; print("Título dudoso:", t, file=sys.stderr)
 with open(Path(SALIDA).parent / "castellano.jsonl", "w", encoding="utf-8") as out:
     for j, (t, u, et) in sorted(cast.items()):
-        out.write(json.dumps({"u": corta(pubs[j]["url_html"]), "titulo": t, "url": u, "et": et}, ensure_ascii=False) + "\n")
+        out.write(json.dumps({"u": corta(pubs[j]["url_html"]), "titulo": t, "url": u, "et": et, "de": textos[j][0]}, ensure_ascii=False) + "\n")
 n["en_castellano"] = len(cast)
 with open(SALIDA, "w", encoding="utf-8") as out:
     for j, p in enumerate(pubs):
