@@ -434,7 +434,6 @@ es-dir3-A09006044,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,http
 es-dir3-A09006051,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,norma,convocatorias autonómicas: diario oficial de la comunidad,0
 es-dir3-A09006097,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,norma,convocatorias autonómicas: diario oficial de la comunidad,0
 es-dir3-A09006102,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,norma,convocatorias autonómicas: diario oficial de la comunidad,0
-es-dir3-A09006111,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,norma,convocatorias autonómicas: diario oficial de la comunidad,0
 es-dir3-A09006112,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,norma,convocatorias autonómicas: diario oficial de la comunidad,0
 es-dir3-A09006116,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,norma,convocatorias autonómicas: diario oficial de la comunidad,0
 es-dir3-A09006117,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,norma,convocatorias autonómicas: diario oficial de la comunidad,0
@@ -589,6 +588,7 @@ es-dir3-A10021966,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https:
 es-dir3-A10022080,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https://dogv.gva.es,norma,convocatorias autonómicas: diario oficial de la comunidad,0
 es-dir3-A10023463,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https://dogv.gva.es,norma,convocatorias autonómicas: diario oficial de la comunidad,0
 es-dir3-A10023866,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https://dogv.gva.es,norma,convocatorias autonómicas: diario oficial de la comunidad,0
+es-dir3-A10023866,web,web,Web / sede electrónica,https://innoavi.es,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-A10023978,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https://dogv.gva.es,norma,convocatorias autonómicas: diario oficial de la comunidad,0
 es-dir3-A10025343,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https://dogv.gva.es,norma,convocatorias autonómicas: diario oficial de la comunidad,0
 es-dir3-A10025359,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https://dogv.gva.es,norma,convocatorias autonómicas: diario oficial de la comunidad,0
@@ -821,7 +821,7 @@ es-invente-INV00002677,boe,boletin,Boletín Oficial del Estado,https://www.boe.e
 es-dir3-E00003301,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",931
 es-dir3-E00003301,web,web,Web / sede electrónica,https://www.defensa.gob.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-E00003801,boa,boletin,Boletín Oficial de Aragón,https://www.boa.aragon.es,observado,citado en publicaciones del BOE,1
-es-dir3-E00003801,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",612
+es-dir3-E00003801,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",615
 es-dir3-E00003801,web,web,Web / sede electrónica,http://www.interior.gob.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-E00003901,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",338
 es-dir3-E00003901,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,observado,citado en publicaciones del BOE,18
@@ -847,29 +847,29 @@ es-dir3-E04905001,web,web,Web / sede electrónica,http://www.invied.mde.es/,wiki
 es-dir3-E04950902,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
 es-dir3-E04978901,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",15
 es-dir3-E04978901,web,web,Web / sede electrónica,https://www.seguridadferroviaria.es/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-E05023901,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",468
+es-dir3-E05023901,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",469
 es-dir3-E05023901,bop-35,boletin,Boletín Oficial de la Provincia de Las Palmas,https://www.boplaspalmas.net,observado,citado en publicaciones del BOE,1
 es-dir3-E05023901,web,web,Web / sede electrónica,http://www.exteriores.gob.es/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-E05024401,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",287
+es-dir3-E05024401,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",288
 es-dir3-E05024401,web,web,Web / sede electrónica,https://www.mapa.gob.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-E05065601,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",218
 es-dir3-E05066501,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",363
 es-dir3-E05066501,bopv,boletin,Boletín Oficial del País Vasco,https://www.euskadi.eus/bopv,observado,citado en publicaciones del BOE,1
 es-dir3-E05066501,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,observado,citado en publicaciones del BOE,1
 es-dir3-E05066501,web,web,Web / sede electrónica,http://www.mites.gob.es/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-E05068001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",387
+es-dir3-E05068001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",392
 es-dir3-E05068001,dog,boletin,Diario Oficial de Galicia,https://www.xunta.gal/diario-oficial-galicia,observado,citado en publicaciones del BOE,1
 es-dir3-E05068001,web,web,Web / sede electrónica,https://www.miteco.gob.es.,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-E05070101,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",398
 es-dir3-E05070101,web,web,Web / sede electrónica,https://www.sanidad.gob.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-E05071601,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",87
 es-dir3-E05071601,web,web,Web / sede electrónica,http://www.igualdad.gob.es/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-E05072501,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",613
+es-dir3-E05072501,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",618
 es-dir3-E05072501,web,web,Web / sede electrónica,http://www.inclusion.gob.es/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-E05228601,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",695
+es-dir3-E05228601,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",697
 es-dir3-E05228601,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,observado,citado en publicaciones del BOE,17
 es-dir3-E05228601,web,web,Web / sede electrónica,https://www.mjusticia.gob.es/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-E05229701,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",185
+es-dir3-E05229701,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",186
 es-dir3-E05229701,web,web,Web / sede electrónica,https://www.transportes.gob.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-E05230301,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",207
 es-dir3-E05230301,web,web,Web / sede electrónica,https://www.educacionfpydeportes.gob.es/,wikidata,tablón y sección de empleo de la propia entidad,0
@@ -925,7 +925,7 @@ es-dir3-E05251701,boc-cantabria,boletin,Boletín Oficial de Cantabria,https://bo
 es-dir3-E05251701,bocce,boletin,Boletín Oficial de la Ciudad de Ceuta,https://www.ceuta.es/ceuta/bocce,observado,citado en publicaciones del BOE,3
 es-dir3-E05251701,bocm,boletin,Boletín Oficial de la Comunidad de Madrid,https://www.bocm.es,observado,citado en publicaciones del BOE,3
 es-dir3-E05251701,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,observado,citado en publicaciones del BOE,3
-es-dir3-E05251701,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",758
+es-dir3-E05251701,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",759
 es-dir3-E05251701,boib,boletin,Butlletí Oficial de les Illes Balears,https://www.caib.es/eboibfront/,observado,citado en publicaciones del BOE,1
 es-dir3-E05251701,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,observado,citado en publicaciones del BOE,5
 es-dir3-E05251701,bome,boletin,Boletín Oficial de la Ciudad de Melilla,https://bomemelilla.es,observado,citado en publicaciones del BOE,1
@@ -986,7 +986,7 @@ es-dir3-EA0020816,web,web,Web / sede electrónica,https://www.cni.es,wikidata,ta
 es-dir3-EA0021762,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
 es-dir3-EA0021762,web,web,Web / sede electrónica,https://www.museodelprado.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-EA0021786,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",26
-es-dir3-EA0022002,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",33
+es-dir3-EA0022002,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",34
 es-dir3-EA0022002,web,web,Web / sede electrónica,https://www.celad.gob.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-EA0022016,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
 es-dir3-EA0022023,web,web,Web / sede electrónica,http://www.flg.es,wikidata,"tablón y sección de empleo de la propia entidad (canal principal para el sector público instrumental, DA 1.ª TREBEP)",0
@@ -1030,7 +1030,7 @@ es-dir3-EA0023307,web,web,Web / sede electrónica,https://www.correos.es,wikidat
 es-dir3-EA0023645,web,web,Web / sede electrónica,http://www.tragsa.es,wikidata,"tablón y sección de empleo de la propia entidad (canal principal para el sector público instrumental, DA 1.ª TREBEP)",0
 es-dir3-EA0023754,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
 es-dir3-EA0023785,web,web,Web / sede electrónica,http://www.enusa.es/,wikidata,"tablón y sección de empleo de la propia entidad (canal principal para el sector público instrumental, DA 1.ª TREBEP)",0
-es-dir3-EA0024012,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",13
+es-dir3-EA0024012,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",14
 es-dir3-EA0024012,web,web,Web / sede electrónica,https://zfbarcelona.es,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-EA0024049,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
 es-dir3-EA0024069,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",2
@@ -1045,8 +1045,8 @@ es-dir3-EA0028357,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,nor
 es-dir3-EA0028411,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
 es-dir3-EA0028509,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",9
 es-dir3-EA0028509,bop-15,boletin,Boletín Oficial de la Provincia de A Coruña,https://bop.dacoruna.gal,observado,citado en publicaciones del BOE,2
-es-dir3-EA0028512,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",226
-es-dir3-EA0028512,web,web,Web / sede electrónica,https://agenciatributaria.gob.es,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-EA0028512,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",227
+es-dir3-EA0028512,web,web,Web / sede electrónica,https://sede.agenciatributaria.gob.es/Sede/inicio.html,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-EA0033983,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
 es-dir3-EA0038492,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
 es-dir3-EA0038492,web,web,Web / sede electrónica,https://www.casaasia.cat,wikidata,tablón y sección de empleo de la propia entidad,0
@@ -1091,6 +1091,7 @@ es-dir3-EA0041156,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,nor
 es-dir3-EA0041157,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
 es-dir3-EA0041157,web,web,Web / sede electrónica,http://www.cenieh.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-EA0041158,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
+es-dir3-EA0041172,web,web,Web / sede electrónica,https://www.fundacioncien.es/,wikidata,"tablón y sección de empleo de la propia entidad (canal principal para el sector público instrumental, DA 1.ª TREBEP)",0
 es-dir3-EA0041178,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
 es-dir3-EA0041179,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
 es-dir3-EA0041187,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",21
@@ -2820,8 +2821,8 @@ es-dir3-L01030605,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,nor
 es-dir3-L01030605,bop-03,boletin,Boletín Oficial de la Provincia de Alicante,https://www.dip-alicante.es/bop,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
 es-dir3-L01030605,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https://dogv.gva.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01030605,web,web,Web / sede electrónica,http://www.quatretondeta.es,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-L01030612,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),9
-es-dir3-L01030612,bop-03,boletin,Boletín Oficial de la Provincia de Alicante,https://www.dip-alicante.es/bop,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),15
+es-dir3-L01030612,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),10
+es-dir3-L01030612,bop-03,boletin,Boletín Oficial de la Provincia de Alicante,https://www.dip-alicante.es/bop,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),16
 es-dir3-L01030612,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https://dogv.gva.es,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),3
 es-dir3-L01030612,web,web,Web / sede electrónica,http://www.dayanueva.es,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01030627,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),1
@@ -5380,7 +5381,7 @@ es-dir3-L01070579,web,web,Web / sede electrónica,http://www.ajsantanyi.net/,wik
 es-dir3-L01070585,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),6
 es-dir3-L01070585,boib,boletin,Butlletí Oficial de les Illes Balears,https://www.caib.es/eboibfront/,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
 es-dir3-L01070585,web,web,Web / sede electrónica,https://www.ajselva.net,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-L01070598,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),4
+es-dir3-L01070598,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),5
 es-dir3-L01070598,boib,boletin,Butlletí Oficial de les Illes Balears,https://www.caib.es/eboibfront/,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),1
 es-dir3-L01070598,web,web,Web / sede electrónica,http://www.ajsessalines.net/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01070602,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),5
@@ -13125,9 +13126,9 @@ es-dir3-L01189115,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,nor
 es-dir3-L01189115,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),3
 es-dir3-L01189115,bop-18,boletin,Boletín Oficial de la Provincia de Granada,https://bop.dipgra.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),7
 es-dir3-L01189115,web,web,Web / sede electrónica,http://www.vegasdelgenil.es/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-L01189120,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),25
+es-dir3-L01189120,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),26
 es-dir3-L01189120,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),2
-es-dir3-L01189120,bop-18,boletin,Boletín Oficial de la Provincia de Granada,https://bop.dipgra.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),20
+es-dir3-L01189120,bop-18,boletin,Boletín Oficial de la Provincia de Granada,https://bop.dipgra.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),22
 es-dir3-L01189120,web,web,Web / sede electrónica,http://www.cuevasdelcampo.es,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01189136,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),5
 es-dir3-L01189136,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),5
@@ -14600,9 +14601,9 @@ es-dir3-L01210340,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,nor
 es-dir3-L01210340,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01210340,bop-21,boletin,Boletín Oficial de la Provincia de Huelva,https://www.diphuelva.es/bop,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),3
 es-dir3-L01210340,web,web,Web / sede electrónica,http://www.galaroza.es/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-L01210353,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),21
-es-dir3-L01210353,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),11
-es-dir3-L01210353,bop-21,boletin,Boletín Oficial de la Provincia de Huelva,https://www.diphuelva.es/bop,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),34
+es-dir3-L01210353,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),22
+es-dir3-L01210353,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),12
+es-dir3-L01210353,bop-21,boletin,Boletín Oficial de la Provincia de Huelva,https://www.diphuelva.es/bop,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),37
 es-dir3-L01210353,web,web,Web / sede electrónica,http://www.gibraleon.com/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01210366,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),1
 es-dir3-L01210366,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
@@ -14624,9 +14625,9 @@ es-dir3-L01210405,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,nor
 es-dir3-L01210405,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),2
 es-dir3-L01210405,bop-21,boletin,Boletín Oficial de la Provincia de Huelva,https://www.diphuelva.es/bop,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),5
 es-dir3-L01210405,web,web,Web / sede electrónica,http://www.hinojos.es/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-L01210412,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),39
-es-dir3-L01210412,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),31
-es-dir3-L01210412,bop-21,boletin,Boletín Oficial de la Provincia de Huelva,https://www.diphuelva.es/bop,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),62
+es-dir3-L01210412,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),40
+es-dir3-L01210412,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),32
+es-dir3-L01210412,bop-21,boletin,Boletín Oficial de la Provincia de Huelva,https://www.diphuelva.es/bop,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),63
 es-dir3-L01210412,web,web,Web / sede electrónica,http://www.huelva.es/portal/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01210427,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),12
 es-dir3-L01210427,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),4
@@ -19627,6 +19628,7 @@ es-dir3-L01310193,bon,boletin,Boletín Oficial de Navarra,https://bon.navarra.es
 es-dir3-L01310193,web,web,Web / sede electrónica,http://www.aoiz.es,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01310207,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
 es-dir3-L01310207,bon,boletin,Boletín Oficial de Navarra,https://bon.navarra.es,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
+es-dir3-L01310207,web,web,Web / sede electrónica,https://araitz.eus/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01310214,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
 es-dir3-L01310214,bon,boletin,Boletín Oficial de Navarra,https://bon.navarra.es,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
 es-dir3-L01310229,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
@@ -21815,9 +21817,9 @@ es-dir3-L01360237,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,nor
 es-dir3-L01360237,bop-36,boletin,Boletín Oficial de la Provincia de Pontevedra,https://boppo.depo.gal,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),15
 es-dir3-L01360237,dog,boletin,Diario Oficial de Galicia,https://www.xunta.gal/diario-oficial-galicia,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),6
 es-dir3-L01360237,web,web,Web / sede electrónica,http://www.aguarda.es,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-L01360242,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),18
+es-dir3-L01360242,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),19
 es-dir3-L01360242,bop-36,boletin,Boletín Oficial de la Provincia de Pontevedra,https://boppo.depo.gal,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),20
-es-dir3-L01360242,dog,boletin,Diario Oficial de Galicia,https://www.xunta.gal/diario-oficial-galicia,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),17
+es-dir3-L01360242,dog,boletin,Diario Oficial de Galicia,https://www.xunta.gal/diario-oficial-galicia,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),18
 es-dir3-L01360242,web,web,Web / sede electrónica,http://www.lalin.gal/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01360255,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),6
 es-dir3-L01360255,bop-36,boletin,Boletín Oficial de la Provincia de Pontevedra,https://boppo.depo.gal,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),10
@@ -22415,7 +22417,7 @@ es-dir3-L01371377,bop-37,boletin,Boletín Oficial de la Provincia de Salamanca,h
 es-dir3-L01371383,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01371383,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
 es-dir3-L01371383,bop-37,boletin,Boletín Oficial de la Provincia de Salamanca,https://bop.dipsanet.es,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
-es-dir3-L01371383,web,web,Web / sede electrónica,http://www.aytofuenterroble.com/about,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-L01371383,web,web,Web / sede electrónica,https://fuenterrobledesalvatierra.sedelectronica.es,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01371396,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01371396,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
 es-dir3-L01371396,bop-37,boletin,Boletín Oficial de la Provincia de Salamanca,https://bop.dipsanet.es,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
@@ -23283,8 +23285,8 @@ es-dir3-L01380099,boc-canarias,boletin,Boletín Oficial de Canarias,https://www.
 es-dir3-L01380099,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),19
 es-dir3-L01380099,bop-38,boletin,Boletín Oficial de la Provincia de Santa Cruz de Tenerife,https://www.bopsantacruzdetenerife.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),48
 es-dir3-L01380099,web,web,Web / sede electrónica,https://www.bbaja.es/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-L01380103,boc-canarias,boletin,Boletín Oficial de Canarias,https://www.gobiernodecanarias.org/boc/,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),4
-es-dir3-L01380103,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),3
+es-dir3-L01380103,boc-canarias,boletin,Boletín Oficial de Canarias,https://www.gobiernodecanarias.org/boc/,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),5
+es-dir3-L01380103,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),4
 es-dir3-L01380103,bop-38,boletin,Boletín Oficial de la Provincia de Santa Cruz de Tenerife,https://www.bopsantacruzdetenerife.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),6
 es-dir3-L01380103,web,web,Web / sede electrónica,http://www.buenavistadelnorte.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01380110,boc-canarias,boletin,Boletín Oficial de Canarias,https://www.gobiernodecanarias.org/boc/,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),1
@@ -23707,8 +23709,8 @@ es-dir3-L01390857,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,nor
 es-dir3-L01390857,web,web,Web / sede electrónica,http://www.ayuntamientodesuances.com/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01390860,boc-cantabria,boletin,Boletín Oficial de Cantabria,https://boc.cantabria.es,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
 es-dir3-L01390860,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
-es-dir3-L01390876,boc-cantabria,boletin,Boletín Oficial de Cantabria,https://boc.cantabria.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),97
-es-dir3-L01390876,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),59
+es-dir3-L01390876,boc-cantabria,boletin,Boletín Oficial de Cantabria,https://boc.cantabria.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),98
+es-dir3-L01390876,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),60
 es-dir3-L01390876,web,web,Web / sede electrónica,http://www.torrelavega.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01390882,boc-cantabria,boletin,Boletín Oficial de Cantabria,https://boc.cantabria.es,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
 es-dir3-L01390882,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
@@ -28022,6 +28024,7 @@ es-dir3-L01451894,web,web,Web / sede electrónica,http://www.villamieldetoledo.c
 es-dir3-L01451908,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),5
 es-dir3-L01451908,bop-45,boletin,Boletín Oficial de la Provincia de Toledo,https://bop.diputoledo.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),3
 es-dir3-L01451908,docm,boletin,Diario Oficial de Castilla-La Mancha,https://docm.jccm.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
+es-dir3-L01451908,web,web,Web / sede electrónica,https://www.villaminaya.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01451915,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),1
 es-dir3-L01451915,bop-45,boletin,Boletín Oficial de la Provincia de Toledo,https://bop.diputoledo.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),1
 es-dir3-L01451915,docm,boletin,Diario Oficial de Castilla-La Mancha,https://docm.jccm.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
@@ -28544,9 +28547,9 @@ es-dir3-L01461154,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,nor
 es-dir3-L01461154,bop-46,boletin,Boletín Oficial de la Provincia de Valencia,https://www.dival.es/bop,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
 es-dir3-L01461154,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https://dogv.gva.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01461154,web,web,Web / sede electrónica,https://dosaguasayuntamiento.es,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-L01461167,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),39
+es-dir3-L01461167,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),40
 es-dir3-L01461167,bop-46,boletin,Boletín Oficial de la Provincia de Valencia,https://www.dival.es/bop,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),45
-es-dir3-L01461167,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https://dogv.gva.es,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),15
+es-dir3-L01461167,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https://dogv.gva.es,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),16
 es-dir3-L01461167,web,web,Web / sede electrónica,https://www.leliana.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01461173,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),6
 es-dir3-L01461173,bop-46,boletin,Boletín Oficial de la Provincia de Valencia,https://www.dival.es/bop,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),10
@@ -29168,7 +29171,7 @@ es-dir3-L01470040,web,web,Web / sede electrónica,http://usuarios.lycos.es/tural
 es-dir3-L01470053,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),1
 es-dir3-L01470053,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),2
 es-dir3-L01470053,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),4
-es-dir3-L01470053,web,web,Web / sede electrónica,http://www.ayuntamientodealcazaren.es,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-L01470053,web,web,Web / sede electrónica,https://www.alcazaren.gob.es,dominio_correo_dir3,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01470066,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01470066,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),1
 es-dir3-L01470066,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),1
@@ -29280,7 +29283,7 @@ es-dir3-L01470323,web,web,Web / sede electrónica,http://www.camporredondo.ayunt
 es-dir3-L01470339,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01470339,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
 es-dir3-L01470339,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
-es-dir3-L01470339,web,web,Web / sede electrónica,http://www.canalejasdepenafiel.com,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-L01470339,web,web,Web / sede electrónica,https://canalejasdepenafiel.ayuntamientosdevalladolid.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01470344,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),1
 es-dir3-L01470344,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),1
 es-dir3-L01470344,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),2
@@ -29392,7 +29395,7 @@ es-dir3-L01470604,web,web,Web / sede electrónica,http://www.encinas.info,wikida
 es-dir3-L01470611,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01470611,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),1
 es-dir3-L01470611,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),1
-es-dir3-L01470611,web,web,Web / sede electrónica,http://www.esguevillas.com,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-L01470611,web,web,Web / sede electrónica,https://esguevillasdeesgueva.ayuntamientosdevalladolid.es,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01470626,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),2
 es-dir3-L01470626,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),2
 es-dir3-L01470626,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),2
@@ -29628,7 +29631,7 @@ es-dir3-L01471230,web,web,Web / sede electrónica,https://www.pozaldegallinas.go
 es-dir3-L01471245,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),1
 es-dir3-L01471245,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),1
 es-dir3-L01471245,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),2
-es-dir3-L01471245,web,web,Web / sede electrónica,http://usuarios.lycos.es/pozaldez/,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-L01471245,web,web,Web / sede electrónica,https://pozaldez.ayuntamientosdevalladolid.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01471258,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01471258,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
 es-dir3-L01471258,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
@@ -29728,7 +29731,7 @@ es-dir3-L01471492,web,web,Web / sede electrónica,http://www.sanpelayo.ayuntamie
 es-dir3-L01471505,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01471505,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
 es-dir3-L01471505,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
-es-dir3-L01471505,web,web,Web / sede electrónica,http://www.sanromandehornija.com/,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-L01471505,web,web,Web / sede electrónica,https://sanromandehornija.ayuntamientosdevalladolid.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01471512,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01471512,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
 es-dir3-L01471512,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
@@ -29756,7 +29759,7 @@ es-dir3-L01471564,web,web,Web / sede electrónica,https://www.dip-valladolid.es,
 es-dir3-L01471570,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),2
 es-dir3-L01471570,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),2
 es-dir3-L01471570,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),4
-es-dir3-L01471570,web,web,Web / sede electrónica,http://www.sardondeduero.es,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-L01471570,web,web,Web / sede electrónica,https://sardondeduero.ayuntamientosdevalladolid.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01471586,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),3
 es-dir3-L01471586,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),3
 es-dir3-L01471586,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),3
@@ -29784,7 +29787,7 @@ es-dir3-L01471631,web,web,Web / sede electrónica,http://www.tiedra.es,wikidata,
 es-dir3-L01471646,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),1
 es-dir3-L01471646,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),1
 es-dir3-L01471646,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
-es-dir3-L01471646,web,web,Web / sede electrónica,http://www.tordehumos.com,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-L01471646,web,web,Web / sede electrónica,https://tordehumos.ayuntamientosdevalladolid.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01471659,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),2
 es-dir3-L01471659,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),6
 es-dir3-L01471659,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),8
@@ -29905,7 +29908,7 @@ es-dir3-L01471935,web,web,Web / sede electrónica,https://www.vianadecega.gob.es
 es-dir3-L01471940,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01471940,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),1
 es-dir3-L01471940,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),2
-es-dir3-L01471940,web,web,Web / sede electrónica,http://www.diputaciondevalladolid.es/nuestros_pueblos/nuestros_pueblos.shtml?idmuni=194,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-L01471940,web,web,Web / sede electrónica,https://viloria.ayuntamientosdevalladolid.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01471953,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),1
 es-dir3-L01471953,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),3
 es-dir3-L01471953,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),4
@@ -29941,7 +29944,7 @@ es-dir3-L01472048,web,web,Web / sede electrónica,https://www.villafrechos.gob.e
 es-dir3-L01472051,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01472051,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
 es-dir3-L01472051,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
-es-dir3-L01472051,web,web,Web / sede electrónica,http://www.villafrechos.org.es,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-L01472051,web,web,Web / sede electrónica,https://villafrechos.ayuntamientosdevalladolid.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01472064,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01472064,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),1
 es-dir3-L01472064,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
@@ -29961,7 +29964,7 @@ es-dir3-L01472099,web,web,Web / sede electrónica,https://www.villalardeloscomun
 es-dir3-L01472103,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01472103,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),2
 es-dir3-L01472103,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),3
-es-dir3-L01472103,web,web,Web / sede electrónica,http://www.villalardeloscomuneros.com/,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-L01472103,web,web,Web / sede electrónica,https://villalardeloscomuneros.ayuntamientosdevalladolid.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01472110,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01472110,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
 es-dir3-L01472110,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
@@ -29969,7 +29972,7 @@ es-dir3-L01472110,web,web,Web / sede electrónica,https://www.villalbadelosalcor
 es-dir3-L01472125,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01472125,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
 es-dir3-L01472125,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
-es-dir3-L01472125,web,web,Web / sede electrónica,http://www.villalbadelosalcores.com,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-L01472125,web,web,Web / sede electrónica,https://villalbadelosalcores.ayuntamientosdevalladolid.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01472131,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01472131,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
 es-dir3-L01472131,bop-47,boletin,Boletín Oficial de la Provincia de Valladolid,https://bop.diputaciondevalladolid.es,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
@@ -30543,7 +30546,7 @@ es-dir3-L01490126,bop-49,boletin,Boletín Oficial de la Provincia de Zamora,http
 es-dir3-L01490132,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01490132,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
 es-dir3-L01490132,bop-49,boletin,Boletín Oficial de la Provincia de Zamora,https://www.diputaciondezamora.es/bop,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
-es-dir3-L01490132,web,web,Web / sede electrónica,https://ayuntamientoargujillo.com/,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-L01490132,web,web,Web / sede electrónica,https://argujillo.sedelectronica.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01490147,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01490147,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
 es-dir3-L01490147,bop-49,boletin,Boletín Oficial de la Provincia de Zamora,https://www.diputaciondezamora.es/bop,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
@@ -32658,7 +32661,7 @@ es-dir3-L03380010,web,web,Web / sede electrónica,http://www.cabildodelapalma.es
 es-dir3-L03380011,boc-canarias,boletin,Boletín Oficial de Canarias,https://www.gobiernodecanarias.org/boc/,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L03380011,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),76
 es-dir3-L03380011,bop-38,boletin,Boletín Oficial de la Provincia de Santa Cruz de Tenerife,https://www.bopsantacruzdetenerife.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),93
-es-dir3-L03380011,web,web,Web / sede electrónica,http://www.tenerife.es/portalcabtfe/index.php?lang=es,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-L03380011,web,web,Web / sede electrónica,https://www.tenerife.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L04010001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
 es-dir3-L04010001,bopv,boletin,Boletín Oficial del País Vasco,https://www.euskadi.eus/bopv,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L04010001,botha,boletin,Boletín Oficial del Territorio Histórico de Álava,https://www.araba.eus/botha,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
@@ -49512,7 +49515,7 @@ es-dir3-U00300001,web,web,Web / sede electrónica,https://www.uib.cat,wikidata,t
 es-dir3-U00400001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),57
 es-dir3-U00400001,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,observado,citado en publicaciones del BOE,54
 es-dir3-U00400001,web,web,Web / sede electrónica,https://web.ub.edu/web/ub/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-U00500001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),130
+es-dir3-U00500001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),131
 es-dir3-U00500001,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,observado,citado en publicaciones del BOE,120
 es-dir3-U00500001,web,web,Web / sede electrónica,https://www.uca.es,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-U00600001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),197
@@ -49520,11 +49523,11 @@ es-dir3-U00600001,boja,boletin,Boletín Oficial de la Junta de Andalucía,https:
 es-dir3-U00600001,web,web,Web / sede electrónica,https://www.uco.es,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-U00700001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),115
 es-dir3-U00700001,dog,boletin,Diario Oficial de Galicia,https://www.xunta.gal/diario-oficial-galicia,observado,citado en publicaciones del BOE,106
-es-dir3-U00700001,web,web,Web / sede electrónica,https://www.usc.gal/gl,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-U00700001,web,web,Web / sede electrónica,https://www.usc.gal/en,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-U00700223,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),0
 es-dir3-U00700224,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),0
-es-dir3-U00800001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),261
-es-dir3-U00800001,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,observado,citado en publicaciones del BOE,449
+es-dir3-U00800001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),262
+es-dir3-U00800001,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,observado,citado en publicaciones del BOE,454
 es-dir3-U00800001,web,web,Web / sede electrónica,https://www.ugr.es,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-U00900001,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,observado,citado en publicaciones del BOE,119
 es-dir3-U00900001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),153
@@ -49533,14 +49536,14 @@ es-dir3-U00900001,web,web,Web / sede electrónica,https://www.unileon.es/,wikida
 es-dir3-U01000001,bocm,boletin,Boletín Oficial de la Comunidad de Madrid,https://www.bocm.es,observado,citado en publicaciones del BOE,155
 es-dir3-U01000001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),184
 es-dir3-U01000001,web,web,Web / sede electrónica,https://www.ucm.es,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-U01100001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),147
-es-dir3-U01100001,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,observado,citado en publicaciones del BOE,120
+es-dir3-U01100001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),151
+es-dir3-U01100001,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,observado,citado en publicaciones del BOE,123
 es-dir3-U01100001,web,web,Web / sede electrónica,https://www.uma.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-U01200001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),253
 es-dir3-U01200001,borm,boletin,Boletín Oficial de la Región de Murcia,https://www.borm.es,observado,citado en publicaciones del BOE,380
 es-dir3-U01200001,web,web,Web / sede electrónica,https://www.um.es/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-U01300001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),175
-es-dir3-U01300001,bopa,boletin,Boletín Oficial del Principado de Asturias,https://sede.asturias.es/bopa,observado,citado en publicaciones del BOE,153
+es-dir3-U01300001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),179
+es-dir3-U01300001,bopa,boletin,Boletín Oficial del Principado de Asturias,https://sede.asturias.es/bopa,observado,citado en publicaciones del BOE,157
 es-dir3-U01300001,web,web,Web / sede electrónica,https://www.uniovi.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-U01400001,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,observado,citado en publicaciones del BOE,117
 es-dir3-U01400001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),142
@@ -49679,11 +49682,11 @@ es-dir3-U04300001,web,web,Web / sede electrónica,https://www.udg.edu,wikidata,t
 es-dir3-U04400001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),31
 es-dir3-U04400001,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,observado,citado en publicaciones del BOE,57
 es-dir3-U04400001,web,web,Web / sede electrónica,http://www.udl.cat/ca/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-U04500001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),72
-es-dir3-U04500001,bor,boletin,Boletín Oficial de La Rioja,https://web.larioja.org/bor,observado,citado en publicaciones del BOE,68
+es-dir3-U04500001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),73
+es-dir3-U04500001,bor,boletin,Boletín Oficial de La Rioja,https://web.larioja.org/bor,observado,citado en publicaciones del BOE,70
 es-dir3-U04500001,web,web,Web / sede electrónica,https://www.unirioja.es/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-U04800001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),53
-es-dir3-U04800001,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,observado,citado en publicaciones del BOE,59
+es-dir3-U04800001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),54
+es-dir3-U04800001,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,observado,citado en publicaciones del BOE,60
 es-dir3-U04800001,web,web,Web / sede electrónica,https://www.ual.es,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-U04900001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),57
 es-dir3-U04900001,boja,boletin,Boletín Oficial de la Junta de Andalucía,https://www.juntadeandalucia.es/eboja.html,observado,citado en publicaciones del BOE,50
