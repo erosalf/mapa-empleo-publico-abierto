@@ -1,8 +1,8 @@
 ambito,tipo,n
-autonomico,fundacion,653
+autonomico,fundacion,652
 autonomico,sociedad_mercantil,460
 autonomico,consorcio,297
-autonomico,organismo_publico,132
+autonomico,organismo_publico,131
 autonomico,agencia,88
 autonomico,organismo_autonomo,61
 autonomico,comunidad_regantes,58
@@ -68,10 +68,10 @@ otras_instituciones,organismo_autonomo,3
 otras_instituciones,banco_de_espana,1
 otras_instituciones,entidad_derecho_publico,1
 otras_instituciones,autoridad_independiente,1
-sin_determinar,sociedad_mercantil,11
+sin_determinar,sociedad_mercantil,12
 sin_determinar,fundacion,9
-sin_determinar,consorcio,7
-sin_determinar,agencia,2
+sin_determinar,consorcio,8
+sin_determinar,agencia,3
 sin_determinar,autoridad_independiente,2
 sin_determinar,entidad_derecho_publico,2
 sin_determinar,entidad_publica_empresarial,1
@@ -81,4 +81,4 @@ universidades,universidad,49
 universidades,fundacion,39
 universidades,organismo_publico,10
 universidades,sociedad_mercantil,9
-TOTAL,,18968
+TOTAL,,18969

@@ -792,8 +792,6 @@ es-invente-INV00002915,depende_de,es-dir3-A10002983
 es-invente-INV00002915,ubicado_en,es-ine-ccaa-10
 es-invente-INV00002294,depende_de,es-dir3-A01002820
 es-invente-INV00002294,ubicado_en,es-ine-ccaa-01
-es-invente-INV00002296,depende_de,es-dir3-A01002820
-es-invente-INV00002296,ubicado_en,es-ine-ccaa-01
 es-invente-INV00002531,depende_de,es-dir3-A08002880
 es-invente-INV00002531,ubicado_en,es-ine-ccaa-08
 es-invente-INV00002527,depende_de,es-dir3-A12002994
@@ -2355,8 +2353,6 @@ es-dir3-A09006097,depende_de,es-dir3-A09002970
 es-dir3-A09006097,ubicado_en,es-ine-ccaa-09
 es-dir3-A09006102,depende_de,es-dir3-A09002970
 es-dir3-A09006102,ubicado_en,es-ine-ccaa-09
-es-dir3-A09006111,depende_de,es-dir3-A09002970
-es-dir3-A09006111,ubicado_en,es-ine-ccaa-09
 es-dir3-A09006112,depende_de,es-dir3-A09002970
 es-dir3-A09006112,ubicado_en,es-ine-ccaa-09
 es-dir3-A09006116,depende_de,es-dir3-A09002970
@@ -2465,7 +2461,7 @@ es-dir3-A09006478,depende_de,es-dir3-A09002970
 es-dir3-A09006478,ubicado_en,es-ine-ccaa-09
 es-dir3-A09006481,depende_de,es-dir3-A09002970
 es-dir3-A09006481,ubicado_en,es-ine-ccaa-09
-es-dir3-A09006485,depende_de,es-dir3-A09006111
+es-dir3-A09006485,depende_de,es-dir3-A09002970
 es-dir3-A09006485,ubicado_en,es-ine-ccaa-09
 es-dir3-A09006486,depende_de,es-dir3-A09002970
 es-dir3-A09006486,ubicado_en,es-ine-ccaa-09
