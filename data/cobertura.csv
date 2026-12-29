@@ -1,5 +1,5 @@
 ambito,tipo,entidades,con_wikidata,con_logo,con_resumen_wikipedia,con_web,con_publicaciones_boe,publicaciones_boe
-local,ayuntamiento,8132,8132,6714,8132,6928,4889,34467
+local,ayuntamiento,8132,8132,6714,8132,6928,4889,34472
 local,entidad_local_menor,3679,0,0,0,18,53,96
 local,sociedad_mercantil,1255,0,0,0,158,47,71
 local,mancomunidad,979,0,0,0,101,302,745
@@ -23,7 +23,7 @@ autonomico,comunidad_regantes,58,0,0,0,0,0,0
 otras_instituciones,fundacion,55,11,2,5,7,0,0
 universidades,consorcio,54,1,0,0,1,0,0
 autonomico,entidad_derecho_publico,50,10,2,6,8,0,0
-universidades,universidad,49,49,40,49,49,49,5567
+universidades,universidad,49,49,40,49,49,49,5569
 estatal,fundacion,47,9,1,7,6,0,0
 local,entidad_publica_empresarial,47,0,0,0,10,4,4
 estatal,consorcio,44,7,0,5,5,13,107
@@ -36,10 +36,10 @@ local,agencia,31,0,0,0,3,11,28
 autonomico,otro_ente_publico,30,3,0,3,1,0,0
 estatal,autoridad_portuaria,28,27,7,16,16,0,0
 estatal,entidad_derecho_publico,27,10,8,10,9,9,313
-estatal,ministerio,25,24,20,23,23,24,9084
+estatal,ministerio,25,24,20,23,23,24,9095
 estatal,mutua_colaboradora_ss,20,0,0,0,0,0,0
 estatal,organismo_publico,19,8,2,8,8,1,4
-autonomico,comunidad_autonoma,17,8,7,7,7,17,1008
+autonomico,comunidad_autonoma,17,8,7,7,7,17,1009
 estatal,agencia,16,14,12,14,14,14,620
 autonomico,entidad_publica_empresarial,15,0,0,0,0,0,0
 autonomico,servicio_de_salud,13,4,2,4,4,3,332
@@ -81,4 +81,4 @@ otras_instituciones,entidad_derecho_publico,1,0,0,0,0,0,0
 otras_instituciones,autoridad_independiente,1,1,0,1,1,0,0
 sin_determinar,entidad_publica_empresarial,1,0,0,0,0,0,0
 sin_determinar,organismo_autonomo,1,0,0,0,0,0,0
-TOTAL,,18969,8566,6945,8494,7864,5956,59136
+TOTAL,,18969,8566,6945,8494,7864,5956,59155

@@ -575,8 +575,8 @@ es-dir3-A09046976,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,http
 es-dir3-A09050852,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,norma,convocatorias autonómicas: diario oficial de la comunidad,0
 es-dir3-A09054592,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,norma,convocatorias autonómicas: diario oficial de la comunidad,0
 es-dir3-A09055972,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,norma,convocatorias autonómicas: diario oficial de la comunidad,0
-es-dir3-A10002983,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,observado,citado en publicaciones del BOE,107
-es-dir3-A10002983,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https://dogv.gva.es,norma+observado,convocatorias autonómicas: diario oficial de la comunidad,58
+es-dir3-A10002983,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,observado,citado en publicaciones del BOE,108
+es-dir3-A10002983,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https://dogv.gva.es,norma+observado,convocatorias autonómicas: diario oficial de la comunidad,59
 es-dir3-A10017570,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https://dogv.gva.es,norma,convocatorias autonómicas: diario oficial de la comunidad,0
 es-dir3-A10017584,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https://dogv.gva.es,norma,convocatorias autonómicas: diario oficial de la comunidad,0
 es-dir3-A10017591,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https://dogv.gva.es,norma,convocatorias autonómicas: diario oficial de la comunidad,0
@@ -821,7 +821,7 @@ es-invente-INV00002677,boe,boletin,Boletín Oficial del Estado,https://www.boe.e
 es-dir3-E00003301,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",931
 es-dir3-E00003301,web,web,Web / sede electrónica,https://www.defensa.gob.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-E00003801,boa,boletin,Boletín Oficial de Aragón,https://www.boa.aragon.es,observado,citado en publicaciones del BOE,1
-es-dir3-E00003801,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",615
+es-dir3-E00003801,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",616
 es-dir3-E00003801,web,web,Web / sede electrónica,http://www.interior.gob.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-E00003901,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",338
 es-dir3-E00003901,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,observado,citado en publicaciones del BOE,18
@@ -890,9 +890,9 @@ es-dir3-E05232701,dogv,boletin,Diari Oficial de la Generalitat Valenciana,https:
 es-dir3-E05232701,web,web,Web / sede electrónica,https://mpt.gob.es/index.html,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-E05233601,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",63
 es-dir3-E05233601,web,web,Web / sede electrónica,https://www.mivau.gob.es/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-E05234201,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",266
+es-dir3-E05234201,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",269
 es-dir3-E05234201,web,web,Web / sede electrónica,http://www.mcu.es,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-E05234801,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",216
+es-dir3-E05234801,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",223
 es-dir3-E05235701,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",190
 es-dir3-E05235701,web,web,Web / sede electrónica,https://www.dsca.gob.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-E05236301,boa,boletin,Boletín Oficial de Aragón,https://www.boa.aragon.es,observado,citado en publicaciones del BOE,1
@@ -5464,8 +5464,8 @@ es-dir3-L01080142,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,nor
 es-dir3-L01080142,bop-08,boletin,Boletín Oficial de la Provincia de Barcelona,https://bop.diba.cat,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),10
 es-dir3-L01080142,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),4
 es-dir3-L01080142,web,web,Web / sede electrónica,https://www.aiguafreda.cat,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-L01080155,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),12
-es-dir3-L01080155,bop-08,boletin,Boletín Oficial de la Provincia de Barcelona,https://bop.diba.cat,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),12
+es-dir3-L01080155,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),13
+es-dir3-L01080155,bop-08,boletin,Boletín Oficial de la Provincia de Barcelona,https://bop.diba.cat,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),13
 es-dir3-L01080155,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),6
 es-dir3-L01080155,web,web,Web / sede electrónica,http://badalona.cat,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01080168,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),3
@@ -6589,8 +6589,8 @@ es-dir3-L01082975,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,nor
 es-dir3-L01082975,bop-08,boletin,Boletín Oficial de la Provincia de Barcelona,https://bop.diba.cat,norma,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),0
 es-dir3-L01082975,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01082975,web,web,Web / sede electrónica,http://www.veciana.cat,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-L01082981,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),27
-es-dir3-L01082981,bop-08,boletin,Boletín Oficial de la Provincia de Barcelona,https://bop.diba.cat,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),27
+es-dir3-L01082981,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),28
+es-dir3-L01082981,bop-08,boletin,Boletín Oficial de la Provincia de Barcelona,https://bop.diba.cat,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),28
 es-dir3-L01082981,dogc,boletin,Diari Oficial de la Generalitat de Catalunya,https://dogc.gencat.cat,norma+observado,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),9
 es-dir3-L01082981,web,web,Web / sede electrónica,https://www.vic.cat/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01082994,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),0
@@ -19492,8 +19492,8 @@ es-dir3-L01300177,web,web,Web / sede electrónica,https://cehegin.es/,wikidata,t
 es-dir3-L01300183,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),20
 es-dir3-L01300183,borm,boletin,Boletín Oficial de la Región de Murcia,https://www.borm.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),22
 es-dir3-L01300183,web,web,Web / sede electrónica,http://www.ceuti.es/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-L01300196,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),8
-es-dir3-L01300196,borm,boletin,Boletín Oficial de la Región de Murcia,https://www.borm.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),11
+es-dir3-L01300196,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),9
+es-dir3-L01300196,borm,boletin,Boletín Oficial de la Región de Murcia,https://www.borm.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),13
 es-dir3-L01300196,web,web,Web / sede electrónica,http://www.cieza.es,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01300200,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),15
 es-dir3-L01300200,borm,boletin,Boletín Oficial de la Región de Murcia,https://www.borm.es,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),18
@@ -30093,8 +30093,8 @@ es-dir3-L01480101,bob,boletin,Boletín Oficial de Bizkaia,https://www.bizkaia.eu
 es-dir3-L01480101,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),3
 es-dir3-L01480101,bopv,boletin,Boletín Oficial del País Vasco,https://www.euskadi.eus/bopv,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01480101,web,web,Web / sede electrónica,http://www.arrieta-udala.net,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-L01480118,bob,boletin,Boletín Oficial de Bizkaia,https://www.bizkaia.eus/bob,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),16
-es-dir3-L01480118,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),11
+es-dir3-L01480118,bob,boletin,Boletín Oficial de Bizkaia,https://www.bizkaia.eus/bob,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),19
+es-dir3-L01480118,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,anuncio de la convocatoria: BOE (art. 6 RD 896/1991; abre el plazo de solicitudes),13
 es-dir3-L01480118,bopv,boletin,Boletín Oficial del País Vasco,https://www.euskadi.eus/bopv,norma,extracto: diario oficial de la comunidad autónoma (art. 6 RD 896/1991),0
 es-dir3-L01480118,web,web,Web / sede electrónica,http://www.arrigorriaga.net,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-L01480123,bob,boletin,Boletín Oficial de Bizkaia,https://www.bizkaia.eus/bob,norma+observado,bases íntegras: boletín oficial de la provincia (art. 6 RD 896/1991),9
@@ -49198,7 +49198,7 @@ es-dir3-I00000287,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,nor
 es-dir3-I00000288,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
 es-dir3-I00000292,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
 es-dir3-I00000293,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
-es-dir3-I00000293,web,web,Web / sede electrónica,https://www.legebiltzarra.eus/portal/es,wikidata,tablón y sección de empleo de la propia entidad,0
+es-dir3-I00000293,web,web,Web / sede electrónica,https://www.legebiltzarra.eus/portal/eu,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-I00000301,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
 es-dir3-I00000302,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
 es-dir3-I00000322,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma,"convocatorias de la AGE y órganos constitucionales: BOE (art. 55 TREBEP, RD 364/1995)",0
@@ -49542,8 +49542,8 @@ es-dir3-U01100001,web,web,Web / sede electrónica,https://www.uma.es/,wikidata,t
 es-dir3-U01200001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),253
 es-dir3-U01200001,borm,boletin,Boletín Oficial de la Región de Murcia,https://www.borm.es,observado,citado en publicaciones del BOE,380
 es-dir3-U01200001,web,web,Web / sede electrónica,https://www.um.es/,wikidata,tablón y sección de empleo de la propia entidad,0
-es-dir3-U01300001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),179
-es-dir3-U01300001,bopa,boletin,Boletín Oficial del Principado de Asturias,https://sede.asturias.es/bopa,observado,citado en publicaciones del BOE,157
+es-dir3-U01300001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),181
+es-dir3-U01300001,bopa,boletin,Boletín Oficial del Principado de Asturias,https://sede.asturias.es/bopa,observado,citado en publicaciones del BOE,159
 es-dir3-U01300001,web,web,Web / sede electrónica,https://www.uniovi.es/,wikidata,tablón y sección de empleo de la propia entidad,0
 es-dir3-U01400001,bocyl,boletin,Boletín Oficial de Castilla y León,https://bocyl.jcyl.es,observado,citado en publicaciones del BOE,117
 es-dir3-U01400001,boe,boletin,Boletín Oficial del Estado,https://www.boe.es,norma+observado,concursos de cuerpos docentes y convocatorias de PTGAS: BOE (LOSU),142
