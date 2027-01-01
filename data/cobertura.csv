@@ -1,5 +1,5 @@
 ambito,tipo,entidades,con_wikidata,con_logo,con_resumen_wikipedia,con_web,con_publicaciones_boe,publicaciones_boe
-local,ayuntamiento,8132,8132,6714,8132,6928,4889,34488
+local,ayuntamiento,8132,8132,6714,8132,6928,4889,34493
 local,entidad_local_menor,3679,0,0,0,18,53,96
 local,sociedad_mercantil,1255,0,0,0,158,47,71
 local,mancomunidad,979,0,0,0,101,302,745
@@ -23,7 +23,7 @@ autonomico,comunidad_regantes,58,0,0,0,0,0,0
 otras_instituciones,fundacion,55,11,2,5,7,0,0
 universidades,consorcio,54,1,0,0,1,0,0
 autonomico,entidad_derecho_publico,50,10,2,6,8,0,0
-universidades,universidad,49,49,40,49,49,49,5570
+universidades,universidad,49,49,40,49,49,49,5572
 estatal,fundacion,47,9,1,7,6,0,0
 local,entidad_publica_empresarial,47,0,0,0,10,4,4
 estatal,consorcio,44,7,0,5,5,13,109
@@ -81,4 +81,4 @@ otras_instituciones,entidad_derecho_publico,1,0,0,0,0,0,0
 otras_instituciones,autoridad_independiente,1,1,0,1,1,0,0
 sin_determinar,entidad_publica_empresarial,1,0,0,0,0,0,0
 sin_determinar,organismo_autonomo,1,0,0,0,0,0,0
-TOTAL,,18969,8566,6945,8494,7864,5956,59217
+TOTAL,,18969,8566,6945,8494,7864,5956,59224
