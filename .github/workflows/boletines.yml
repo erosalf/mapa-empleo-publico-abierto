@@ -30,7 +30,7 @@ jobs:
       REPO: "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
       FUENTES: ${{ github.event.inputs.fuentes }}
       MINUTOS: ${{ github.event.inputs.minutos || '1.5' }}
-      TOTAL: ${{ github.event.inputs.total || '18' }}
+      TOTAL: ${{ github.event.inputs.total || '30' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -55,3 +55,6 @@ jobs:
             git push -q origin "HEAD:${{ github.ref_name }}" && break
             sleep 10
           done
+      - name: Avisar de las fuentes sin novedades
+        if: always()
+        run: python3 -I scripts/boletines/frescura.py data
