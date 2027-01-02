@@ -13,24 +13,32 @@ from comun import http
 from privacidad import limpia_obj
 from boe_texto import analizar
 
+VERSION = 2          # 2: plazas con números compuestos en letra («sesenta y siete»). Lo analizado antes se repite, tras lo pendiente
+REVISAR_DESDE = 2026  # solo de este año en adelante
+
 CACHE = Path(sys.argv[1]) / "boe"
 MINUTOS = float(sys.argv[2]) if len(sys.argv) > 2 else 30
 HILOS = int(sys.argv[3]) if len(sys.argv) > 3 else 4
 DET = CACHE / "detalle"; DET.mkdir(parents=True, exist_ok=True)
 
-hechos = set()
+hechos, viejos = set(), set()
 for f in DET.glob("*.jsonl"):
     for linea in f.open(encoding="utf-8"):
         try:
-            hechos.add(json.loads(linea)["id"])
+            r = json.loads(linea)
+            hechos.add(r["id"])
+            (viejos.add if r.get("v", 1) < VERSION and int(r["id"].split("-")[2]) >= REVISAR_DESDE else viejos.discard)(r["id"])
         except Exception:
             pass
-pend = []
+pend, repaso = [], []
 for f in sorted((CACHE / "sumarios").glob("*/*.json"), reverse=True):  # primero lo más reciente
     for it in json.loads(f.read_text())["items"]:
         if it["seccion"] == "2B" and it["id"] not in hechos and it.get("url_xml"):
             pend.append(it)
-print(f"Detalle: {len(hechos)} hechos, {len(pend)} pendientes", file=sys.stderr)
+        elif it["id"] in viejos and it.get("url_xml"):
+            repaso.append(it)
+print(f"Detalle: {len(hechos)} hechos, {len(pend)} pendientes, {len(repaso)} por repasar", file=sys.stderr)
+pend += repaso
 fin = time.time() + MINUTOS * 60
 
 
@@ -44,7 +52,7 @@ def uno(it):
         r = analizar(body)
     except Exception as e:
         return {"id": it["id"], "error": repr(e)[:100]}
-    r["id"] = it["id"]
+    r["id"], r["v"] = it["id"], VERSION
     return r
 
 
