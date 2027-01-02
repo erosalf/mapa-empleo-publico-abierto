@@ -11,7 +11,7 @@ local,fundacion,251,0,0,0,41,23,63
 local,consorcio,250,0,0,0,64,54,196
 otras_instituciones,consorcio,200,3,0,0,2,10,21
 estatal,comunidad_regantes,192,0,0,0,0,0,0
-estatal,organismo_autonomo,186,30,22,30,26,27,578
+estatal,organismo_autonomo,186,30,22,30,26,27,579
 estatal,sociedad_mercantil,169,27,8,15,15,1,96
 local,organismo_local,133,0,0,0,25,8,22
 autonomico,organismo_publico,131,9,4,7,7,2,11
@@ -23,7 +23,7 @@ autonomico,comunidad_regantes,58,0,0,0,0,0,0
 otras_instituciones,fundacion,55,11,2,5,7,0,0
 universidades,consorcio,54,1,0,0,1,0,0
 autonomico,entidad_derecho_publico,50,10,2,6,8,0,0
-universidades,universidad,49,49,40,49,49,49,5572
+universidades,universidad,49,49,40,49,49,49,5575
 estatal,fundacion,47,9,1,7,6,0,0
 local,entidad_publica_empresarial,47,0,0,0,10,4,4
 estatal,consorcio,44,7,0,5,5,13,109
@@ -35,12 +35,12 @@ local,organismo_publico,32,0,0,0,11,10,29
 local,agencia,31,0,0,0,3,11,28
 autonomico,otro_ente_publico,30,3,0,3,1,0,0
 estatal,autoridad_portuaria,28,27,7,16,16,0,0
-estatal,entidad_derecho_publico,27,10,8,10,9,9,316
-estatal,ministerio,25,24,20,23,23,24,9116
+estatal,entidad_derecho_publico,27,10,8,10,9,9,317
+estatal,ministerio,25,24,20,23,23,24,9119
 estatal,mutua_colaboradora_ss,20,0,0,0,0,0,0
 estatal,organismo_publico,19,8,2,8,8,1,4
 autonomico,comunidad_autonoma,17,8,7,7,7,17,1009
-estatal,agencia,16,14,12,14,14,14,629
+estatal,agencia,16,14,12,14,14,14,630
 autonomico,entidad_publica_empresarial,15,0,0,0,0,0,0
 autonomico,servicio_de_salud,13,4,2,4,4,3,332
 estatal,entidad_publica_empresarial,13,7,5,7,7,0,0
@@ -81,4 +81,4 @@ otras_instituciones,entidad_derecho_publico,1,0,0,0,0,0,0
 otras_instituciones,autoridad_independiente,1,1,0,1,1,0,0
 sin_determinar,entidad_publica_empresarial,1,0,0,0,0,0,0
 sin_determinar,organismo_autonomo,1,0,0,0,0,0,0
-TOTAL,,18969,8566,6945,8494,7864,5956,59224
+TOTAL,,18969,8566,6945,8494,7864,5956,59233
