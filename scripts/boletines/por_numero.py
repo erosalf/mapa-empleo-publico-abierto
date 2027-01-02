@@ -21,7 +21,7 @@ def recoger_por_numero(cache, boletin, desde, fin, url_de, parsear, max_num=400,
                 if f.exists():
                     fallos = 0
                     continue
-                if clave in vacios and anio != hoy.year:
+                if clave in vacios and anio < hoy.year - 1:  # los números de este año y del anterior pueden haberse publicado después
                     fallos += 1
                     continue
                 st, body = http(url_de(anio, num), timeout=60, pausa=pausa)

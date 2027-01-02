@@ -1,5 +1,5 @@
 """Utilidades comunes: normalización de nombres, carga del inventario y cliente HTTP educado."""
-import csv, re, time, unicodedata, urllib.request, urllib.error
+import csv, re, socket, sys, time, unicodedata, urllib.request, urllib.error, urllib.parse
 from pathlib import Path
 from privacidad import limpia_obj
 
@@ -62,8 +62,33 @@ def escribir_csv(ruta, filas, campos):
             w.writerow(limpia_obj(r))
 
 
+_responde = {}
+
+
+def responde(url):
+    """¿Acepta conexiones el servidor? Se prueba una vez por servidor: los que no contestan gastarían minutos en cada intento."""
+    u = urllib.parse.urlsplit(url)
+    if u.scheme in urllib.request.getproxies():  # detrás de un proxy no hay conexión directa que probar
+        return True
+    clave = (u.hostname, u.port or (443 if u.scheme == "https" else 80))
+    if clave not in _responde:
+        _responde[clave] = False
+        for _ in range(2):
+            try:
+                socket.create_connection(clave, timeout=15).close()
+                _responde[clave] = True
+                break
+            except OSError as e:
+                error = e
+        else:
+            print(f"{clave[0]}: no responde ({error})", file=sys.stderr, flush=True)
+    return _responde[clave]
+
+
 def http(url, accept=None, timeout=60, intentos=4, pausa=0.0, datos=None, cabeceras=None):
-    """GET/POST con reintentos. Devuelve (status, bytes). 404 no se reintenta."""
+    """GET/POST con reintentos. Devuelve (status, bytes). 404 no se reintenta. Status 0: el servidor no responde."""
+    if not responde(url):
+        return 0, b""
     h = {"User-Agent": UA}
     if accept:
         h["Accept"] = accept
