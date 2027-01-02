@@ -1,0 +1,54 @@
+{
+ "version": 1,
+ "generado": "2027-01-02T18:52:32Z",
+ "ficheros": {
+  "convocatorias.jsonl.gz": {
+   "lineas": 4885,
+   "bytes": 273171,
+   "sha256": "556499f18e46ae3206d00a3c4e60a16ec5df9c42a321016fbaf00b490e209e5a"
+  },
+  "repetidas.jsonl.gz": {
+   "lineas": 42,
+   "bytes": 493,
+   "sha256": "9cf6a0936586e90659e9c8cd93d4edbc0eceb2273b4192e47541262e6d86aaa8"
+  },
+  "castellano.jsonl.gz": {
+   "lineas": 442,
+   "bytes": 15474,
+   "sha256": "6c4b454f1969716a33654c5f7ca00959b5230519d884a9f18ef9e66742c0fce8"
+  },
+  "documentos.jsonl.gz": {
+   "lineas": 47891,
+   "bytes": 10316749,
+   "sha256": "82e683ddb8acb0595a2d54f6de1508f5d6d89debdc26180cb62887f83ba421f6"
+  },
+  "fechas.jsonl.gz": {
+   "lineas": 9695,
+   "bytes": 113037,
+   "sha256": "f290ca671f4601605b20d47b0ca0c9927f6f0eaceff8db3e9c6bf4b45a19d755"
+  }
+ },
+ "ultima_fecha": {
+  "bop-06": "2026-12-17",
+  "boe": "2027-01-02",
+  "bocm": "2026-12-31",
+  "bop-14": "2026-12-30",
+  "bor": "2026-12-31",
+  "bocyl": "2026-12-31",
+  "boc-canarias": "2026-12-31",
+  "web": "2026-12-31",
+  "docm": "2026-12-31",
+  "dogv": "2026-12-31",
+  "bop-18": "2026-12-31",
+  "bome": "2026-12-29",
+  "boa": "2026-12-31",
+  "bon": "2026-12-17",
+  "cido": "2026-12-17",
+  "dog": "2026-12-31",
+  "bog": "2026-12-31",
+  "boja": "2026-12-31",
+  "bop-15": "2026-12-31",
+  "boib": "2026-12-31",
+  "doe": "2026-12-31"
+ }
+}
